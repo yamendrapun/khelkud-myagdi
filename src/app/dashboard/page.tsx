@@ -45,7 +45,7 @@ export default async function Overview() {
           {t(lang, "fNew")}
         </Link>
         {org ? (
-          <Link href={`/events?q=${encodeURIComponent(org.name.en)}&when=all`} className={buttonVariants({ variant: "outline" })}>
+          <Link href={`/events?q=${encodeURIComponent(org.name.en)}`} className={buttonVariants({ variant: "outline" })}>
             {t(lang, "pfPublic")}
           </Link>
         ) : null}
