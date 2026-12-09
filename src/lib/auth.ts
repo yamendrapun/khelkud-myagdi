@@ -3,6 +3,7 @@ import crypto from "crypto";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { getData } from "./db";
+import { sessionStillValid } from "./permissions";
 import { tx, usePostgres } from "./pg";
 import type { Lang, Session } from "./types";
 
@@ -51,12 +52,9 @@ export async function getSession(): Promise<Session | null> {
   const c = await cookies();
   const s = unsign<Session>(c.get(SESSION_COOKIE)?.value);
   if (!s) return null;
-  if (s.role === "org") {
-    // The account must still exist.
-    const d = await getData();
-    if (!d.organizers.some((o) => o.id === s.orgId)) return null;
-  }
-  return s;
+  // The cookie only says who someone was at login. Check their role again, so removing or demoting
+  // a team member, or deleting an organizer, takes effect straight away.
+  return sessionStillValid(await getData(), s, ownerPhones()) ? s : null;
 }
 
 export async function requireSession(): Promise<Session> {
@@ -88,14 +86,16 @@ export async function getVerifiedPhone(): Promise<string | null> {
   return unsign<{ phone: string }>(c.get(PHONE_COOKIE)?.value)?.phone ?? null;
 }
 
-/* ---------------- Admins ---------------- */
-export function isAdminPhone(phone: string): boolean {
-  const list = (process.env.ADMIN_PHONES ?? (process.env.NODE_ENV === "production" ? "" : "9800000000"))
+/* ---------------- Owners ---------------- */
+/** The site owners: always admins, set with the ADMIN_PHONES setting (9800000000 by default outside production). */
+export function ownerPhones(): string[] {
+  return (process.env.ADMIN_PHONES ?? (process.env.NODE_ENV === "production" ? "" : "9800000000"))
     .split(",")
     .map((x) => x.trim())
     .filter(Boolean);
-  return list.includes(phone);
 }
+
+export const isOwnerPhone = (phone: string) => ownerPhones().includes(phone);
 
 /* ---------------- One-time codes ----------------
  * A code is valid for 5 minutes with 5 tries, and a new one can be sent after 30 s.

@@ -103,6 +103,9 @@ export type Organizer = {
   createdAt: string;
 };
 
+/** A site staff member added by an admin in the Team tab. Owners (ADMIN_PHONES) are not listed here. */
+export type StaffMember = { phone: string; role: "admin" | "editor"; name: Text; addedAt: string };
+
 export type AdPlace = "home" | "list" | "side";
 export const AD_PLACES: AdPlace[] = ["home", "list", "side"];
 
@@ -124,6 +127,8 @@ export type Data = {
   organizers: Organizer[];
   ads: Ad[];
   places: Record<string, Text>;
+  /** Admins and editors added in the dashboard. Missing in data saved before the Team tab existed. */
+  staff?: StaffMember[];
   nextEventId: number;
   nextAdId: number;
 };

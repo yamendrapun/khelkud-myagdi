@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { makeEvent } from "../../test/factories";
-import { can, ownOrgId, type Action } from "./permissions";
+import { can, ownOrgId, sessionForPhone, sessionStillValid, type Action } from "./permissions";
 import type { Session } from "./types";
 
 const admin: Session = { role: "admin", phone: "9800000000" };
@@ -55,5 +55,42 @@ describe("ownOrgId", () => {
     expect(ownOrgId(orgA)).toBe("org-a");
     expect(ownOrgId(admin)).toBeUndefined();
     expect(ownOrgId(editor)).toBeUndefined();
+  });
+});
+
+describe("sessionForPhone", () => {
+  const T = (x: string) => ({ ne: x, en: x });
+  const data = {
+    staff: [
+      { phone: "9800000001", role: "editor" as const, name: T("Ed"), addedAt: "" },
+      { phone: "9800000004", role: "admin" as const, name: T("Ad"), addedAt: "" },
+    ],
+    organizers: [{ id: "org-a", name: T("Org A"), phone: "9800000002", verified: true, createdAt: "" }],
+  };
+  const owners = ["9800000000"];
+
+  it("gives each kind of phone number its role", () => {
+    expect(sessionForPhone(data, "9800000000", owners)).toEqual({ role: "admin", phone: "9800000000" });
+    expect(sessionForPhone(data, "9800000001", owners)).toEqual({ role: "editor", phone: "9800000001" });
+    expect(sessionForPhone(data, "9800000004", owners)).toEqual({ role: "admin", phone: "9800000004" });
+    expect(sessionForPhone(data, "9800000002", owners)).toEqual({ role: "org", phone: "9800000002", orgId: "org-a" });
+    expect(sessionForPhone(data, "9811111111", owners)).toBeNull();
+  });
+
+  it("lets owners win over a team entry for the same number", () => {
+    expect(sessionForPhone(data, "9800000001", ["9800000001"])?.role).toBe("admin");
+  });
+
+  it("works with data saved before the team existed", () => {
+    expect(sessionForPhone({ organizers: [] }, "9800000001", owners)).toBeNull();
+  });
+
+  it("ends a session when the person is demoted, removed or deleted", () => {
+    expect(sessionStillValid(data, { role: "editor", phone: "9800000001" }, owners)).toBe(true);
+    expect(sessionStillValid(data, { role: "admin", phone: "9800000001" }, owners)).toBe(false); // was admin, now editor
+    expect(sessionStillValid({ ...data, staff: [] }, { role: "editor", phone: "9800000001" }, owners)).toBe(false); // removed
+    expect(sessionStillValid(data, { role: "org", phone: "9800000002", orgId: "org-a" }, owners)).toBe(true);
+    expect(sessionStillValid({ ...data, organizers: [] }, { role: "org", phone: "9800000002", orgId: "org-a" }, owners)).toBe(false); // deleted
+    expect(sessionStillValid(data, { role: "admin", phone: "9800000000" }, [])).toBe(false); // no longer an owner
   });
 });

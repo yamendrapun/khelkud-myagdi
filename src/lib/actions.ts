@@ -11,8 +11,9 @@ import {
   demoOtp,
   getSession,
   getVerifiedPhone,
-  isAdminPhone,
+  isOwnerPhone,
   normalizePhone,
+  ownerPhones,
   setSession,
   setVerifiedPhone,
   validPhone,
@@ -22,8 +23,8 @@ import { t } from "./i18n";
 import { isTeamSport } from "./squad";
 import { applyDraw, checkSets, clearDownstream, makeBracket, resolveBracket, usesSets } from "./bracket";
 import { getData, mutate } from "./db";
-import { can, ownOrgId, type Action } from "./permissions";
-import { AD_PLACES, CATEGORIES, type AdPlace, type Award, type Category, type EventItem, type MatchResult, type Session, type Text } from "./types";
+import { can, ownOrgId, sessionForPhone, type Action } from "./permissions";
+import { AD_PLACES, CATEGORIES, type AdPlace, type StaffMember, type Award, type Category, type EventItem, type MatchResult, type Session, type Text } from "./types";
 
 export type FormState = { ok?: boolean; error?: string; errorVars?: Record<string, string | number>; at?: number };
 
@@ -60,14 +61,9 @@ export async function requestCode(_: LoginState, f: FormData): Promise<LoginStat
 export async function verifyCode(_: LoginState, f: FormData): Promise<LoginState> {
   const phone = normalizePhone(str(f, "phone"));
   if (!(await checkOtp(phone, str(f, "code")))) return { step: "code", phone, error: "badCode" };
-  if (isAdminPhone(phone)) {
-    await setSession({ role: "admin", phone });
-    redirect("/dashboard");
-  }
-  const d = await getData();
-  const org = d.organizers.find((o) => o.phone === phone);
-  if (org) {
-    await setSession({ role: "org", phone, orgId: org.id });
+  const session = sessionForPhone(await getData(), phone, ownerPhones());
+  if (session) {
+    await setSession(session);
     redirect("/dashboard");
   }
   await setVerifiedPhone(phone);
@@ -443,4 +439,47 @@ export async function toggleVerify(orgId: string) {
     if (o) o.verified = !o.verified;
   });
   refreshPublic();
+}
+
+/* ---------------- Team ---------------- */
+const STAFF_ROLES: StaffMember["role"][] = ["admin", "editor"];
+
+export async function addStaff(_: FormState, f: FormData): Promise<FormState> {
+  await needCan("team:manage");
+  const phone = normalizePhone(str(f, "phone"));
+  const role = str(f, "role") as StaffMember["role"];
+  const name = both(str(f, "name"), "");
+  if (!validPhone(phone)) return { error: "badPhone" };
+  if (!STAFF_ROLES.includes(role) || !name.ne) return { error: "tRequired" };
+  if (isOwnerPhone(phone)) return { error: "tOwner" };
+  const err = await mutate((d): FormState | null => {
+    d.staff ??= [];
+    if (d.staff.some((m) => m.phone === phone)) return { error: "tStaffExists" };
+    if (d.organizers.some((o) => o.phone === phone)) return { error: "tPhoneIsOrg" };
+    d.staff.push({ phone, role, name, addedAt: new Date().toISOString() });
+    return null;
+  });
+  if (err) return err;
+  revalidatePath("/dashboard/team");
+  return { ok: true, at: Date.now() };
+}
+
+export async function setStaffRole(phone: string, role: StaffMember["role"]) {
+  const s = await needCan("team:manage");
+  if (phone === s.phone) throw new Error("tSelf");
+  if (!STAFF_ROLES.includes(role)) throw new Error("forbidden");
+  await mutate((d) => {
+    const m = d.staff?.find((x) => x.phone === phone);
+    if (m) m.role = role;
+  });
+  revalidatePath("/dashboard/team");
+}
+
+export async function removeStaff(phone: string) {
+  const s = await needCan("team:manage");
+  if (phone === s.phone) throw new Error("tSelf");
+  await mutate((d) => {
+    d.staff = (d.staff ?? []).filter((m) => m.phone !== phone);
+  });
+  revalidatePath("/dashboard/team");
 }

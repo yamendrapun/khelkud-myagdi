@@ -1,4 +1,4 @@
-import type { EventItem, Session } from "./types";
+import type { Data, EventItem, Session } from "./types";
 
 /**
  * Everything a logged-in person can do, in one place.
@@ -47,3 +47,22 @@ export function can(s: Session | null, action: Action, event?: EventItem | null)
 
 /** The organizer a new event belongs to when its creator can't choose one (organizers create for themselves). */
 export const ownOrgId = (s: Session) => (s.role === "org" ? s.orgId : undefined);
+
+/**
+ * The session a phone number gets at login, or null when it isn't known yet (it can then register as an organizer).
+ * Order of precedence: owners (the ADMIN_PHONES setting), then team members added in the dashboard, then organizers.
+ */
+export function sessionForPhone(d: Pick<Data, "staff" | "organizers">, phone: string, owners: string[]): Session | null {
+  if (owners.includes(phone)) return { role: "admin", phone };
+  const staff = d.staff?.find((m) => m.phone === phone);
+  if (staff) return { role: staff.role, phone };
+  const org = d.organizers.find((o) => o.phone === phone);
+  if (org) return { role: "org", phone, orgId: org.id };
+  return null;
+}
+
+/** True when a session still matches what the data says about that phone number (a demoted or removed person is logged out). */
+export const sessionStillValid = (d: Pick<Data, "staff" | "organizers">, s: Session, owners: string[]) => {
+  const now = sessionForPhone(d, s.phone, owners);
+  return !!now && now.role === s.role && (now.role !== "org" || (s.role === "org" && now.orgId === s.orgId));
+};
