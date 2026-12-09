@@ -170,6 +170,7 @@ const ne = {
   orgNameEn: "संस्थाको नाम (अंग्रेजीमा, ऐच्छिक)",
   newOrgBtn: "खाता खोल्नुहोस्",
   logout: "लगआउट",
+  logoutAll: "सबै डिभाइसबाट लगआउट",
   changeNumber: "अर्को नम्बर",
 
   /* Dashboard */
@@ -525,6 +526,7 @@ const en: Dict = {
   orgNameEn: "Organisation name (English, optional)",
   newOrgBtn: "Create account",
   logout: "Log out",
+  logoutAll: "Log out everywhere",
   changeNumber: "Use another number",
 
   adminTitle: "Admin dashboard",

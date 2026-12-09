@@ -24,7 +24,7 @@ import { isTeamSport } from "./squad";
 import { applyDraw, checkSets, clearDownstream, makeBracket, resolveBracket, usesSets } from "./bracket";
 import { getData, mutate } from "./db";
 import { can, ownOrgId, sessionForPhone, type Action } from "./permissions";
-import { AD_PLACES, CATEGORIES, type AdPlace, type StaffMember, type Award, type Category, type EventItem, type MatchResult, type Session, type Text } from "./types";
+import { AD_PLACES, CATEGORIES, type AdPlace, type Data, type StaffMember, type Award, type Category, type EventItem, type MatchResult, type Session, type Text } from "./types";
 
 export type FormState = { ok?: boolean; error?: string; errorVars?: Record<string, string | number>; at?: number };
 
@@ -106,6 +106,19 @@ export async function loginAction(prev: LoginState, f: FormData): Promise<LoginS
 export async function logout() {
   await clearSession();
   redirect("/");
+}
+
+/** Cancel this person's session version, so they are logged out on every device (see lib/jwt.ts). */
+const bumpSessionVersion = (d: Data, phone: string) => {
+  d.sessionVersions ??= {};
+  d.sessionVersions[phone] = (d.sessionVersions[phone] ?? 0) + 1;
+};
+
+export async function logoutEverywhere() {
+  const s = await need();
+  await mutate((d) => bumpSessionVersion(d, s.phone));
+  await clearSession();
+  redirect("/login");
 }
 
 /* ---------------- Permission helpers ---------------- */
@@ -471,6 +484,7 @@ export async function setStaffRole(phone: string, role: StaffMember["role"]) {
   await mutate((d) => {
     const m = d.staff?.find((x) => x.phone === phone);
     if (m) m.role = role;
+    bumpSessionVersion(d, phone);
   });
   revalidatePath("/dashboard/team");
 }
@@ -480,6 +494,7 @@ export async function removeStaff(phone: string) {
   if (phone === s.phone) throw new Error("tSelf");
   await mutate((d) => {
     d.staff = (d.staff ?? []).filter((m) => m.phone !== phone);
+    bumpSessionVersion(d, phone);
   });
   revalidatePath("/dashboard/team");
 }

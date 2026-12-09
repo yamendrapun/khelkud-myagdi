@@ -1,7 +1,7 @@
 import { DashTabs } from "@/components/dash-tabs";
 import { Icon } from "@/components/icon";
 import { Button } from "@/components/ui/button";
-import { logout } from "@/lib/actions";
+import { logout, logoutEverywhere } from "@/lib/actions";
 import { getLang, requireSession } from "@/lib/auth";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
@@ -31,11 +31,18 @@ export default async function DashboardLayout({ children }: { children: React.Re
           </h1>
           <p className="text-muted-foreground">{t(lang, s.role === "org" ? "orgDashSub" : s.role === "editor" ? "editorSub" : "adminSub")}</p>
         </div>
-        <form action={logout}>
-          <Button variant="outline" size="sm">
-            {t(lang, "logout")}
-          </Button>
-        </form>
+        <div className="flex gap-2">
+          <form action={logoutEverywhere}>
+            <Button variant="ghost" size="sm">
+              {t(lang, "logoutAll")}
+            </Button>
+          </form>
+          <form action={logout}>
+            <Button variant="outline" size="sm">
+              {t(lang, "logout")}
+            </Button>
+          </form>
+        </div>
       </div>
       <DashTabs tabs={tabs} />
       <div className="mt-6">{children}</div>
