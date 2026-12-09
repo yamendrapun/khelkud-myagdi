@@ -25,12 +25,14 @@ Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-
 - Results page with champions, runners-up and individual awards
 - Share links with generated Open Graph preview images for Facebook, Viber and WhatsApp
 
-**For organizers and admins**
+**For organizers and staff**
 - Login with **phone number + one-time code**, no passwords
+- **Three roles**: admin, editor and organizer, each with its own dashboard (see [Roles](#roles))
 - Event form with a **live preview** of the public page
 - **Tie sheet editor**: drag teams into the draw, enter scores and man of the match
 - Prizes and awards that fit the sport (e.g. top scorer for football, best spiker for volleyball)
-- Admin tools: verify organizers, manage sponsor ads and see their views and clicks
+- Admin tools: a **Team** tab to add editors and admins, organizer verification, and sponsor ads with their views and clicks
+- **Log out everywhere** from any device
 
 ## Screenshots
 
@@ -50,8 +52,9 @@ Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-
 - **Bikram Sambat dates** (`src/lib/dates.ts`). Dates are stored as AD `YYYY-MM-DD` and converted with a month-length table, because BS months don't follow a formula. Event status (live / upcoming / finished) uses Nepal time (UTC+5:45).
 - **Compact bracket model** (`src/lib/bracket.ts`). A tie sheet stores only the first-round slots and each match result. Later rounds, winners and the champion are worked out every time from those, so they can never get out of sync. When an earlier result changes, results that depended on it are cleared.
 - **Type-safe i18n** (`src/lib/i18n.ts`). Translation keys are typed from the Nepali dictionary, so a key missing from the English one is a compile error. User content is stored as `{ ne, en }` and falls back to the other language when one is blank.
-- **Server actions with permission checks** (`src/lib/actions.ts`). Every change is a React server action that checks the session itself: admin, or the organizer who owns that event.
-- **Stateless sessions** (`src/lib/auth.ts`). HMAC-signed cookies, plus rate-limited one-time codes (5-minute expiry, 5 tries, 30 s before a new code can be sent).
+- **Role-based permissions in one place** (`src/lib/permissions.ts`). A single `can(session, action, event)` function holds the whole permission table, with a unit test for every role and action. Pages use it to show or hide things; every server action calls it again before changing data.
+- **JWT sessions** (`src/lib/jwt.ts`). Standard HS256 JWTs signed with [`jose`](https://github.com/panva/jose), in `httpOnly` cookies (never readable by page scripts). They last 7 days and are renewed once a day while in use by `src/proxy.ts`, which also turns away roles that can't use a section. The token is only a claim: each request re-checks the person's role and session version against the data, so demoting someone or **logging out everywhere** takes effect immediately.
+- **One-time codes** (`src/lib/auth.ts`). 5-minute expiry, 5 tries, 30 s before a new code can be sent; only a keyed hash is stored.
 - **Two storage backends behind one interface** (`src/lib/db.ts`). The whole app reads through `getData()` and writes through `mutate()`. With `DATABASE_URL` set, the data lives in **PostgreSQL** as one `jsonb` row, and `mutate()` locks that row for the length of a change, so writes from many serverless instances queue up instead of overwriting each other (tested with 50 concurrent writes). Without it, a **JSON file** is used, saved atomically (temp file + rename), so `npm run dev` needs no setup.
 - **Serverless-safe login codes.** With Postgres, one-time codes live in a table, so any instance can check them. Only an HMAC of each code is stored, and the try counter is updated before comparing, so parallel guesses can't get around the 5-try limit.
 - **Hidden until it's time.** While registration is still open, visitors don't see the draw. The final's score and the winners stay hidden until the event has finished.
@@ -72,9 +75,23 @@ Open http://localhost:3000.
 
 1. Click **Organizers** (top right).
 2. In demo mode the login page lists sample accounts and shows the one-time code on screen.
-   - **Admin** `9800000000`: every event, ads and organizer verification
+   - **Admin** `9800000000`: everything, including ads and the Team tab
+   - **Editor** `9800000001`: edit any event and verify organizers
    - **Any organizer**: only that organizer's events and tie sheets
 3. A new phone number can register as a new organizer.
+
+### Roles
+
+| Action | Admin | Editor | Organizer |
+|---|---|---|---|
+| Create events | ✅ for any organizer | ✅ for any organizer | ✅ own only |
+| Edit events, tie sheets, scores, awards | ✅ all | ✅ all | ✅ own only |
+| Delete events | ✅ | ❌ | ✅ own only |
+| Verify organizers | ✅ | ✅ | ❌ |
+| Manage sponsor ads | ✅ | ❌ | ❌ |
+| Manage the team (add or remove editors and admins) | ✅ | ❌ | ❌ |
+
+Owners are the phone numbers in the `ADMIN_PHONES` setting. They are always admins and can't be removed from the dashboard, so the site can't be locked out.
 
 Run `npm run reset-data` (with the server stopped) to restore the sample data.
 
@@ -117,7 +134,10 @@ src/
   components/          UI components; ui/ holds the primitives
   lib/
     actions.ts         Server actions (all data changes)
+    permissions.ts     Roles and what each can do
+    jwt.ts             JWT session tokens
     auth.ts            Sessions and one-time codes
+  proxy.ts             Quick token check and renewal for /dashboard
     bracket.ts         Tie sheet logic
     awards.ts          Prizes and awards for each event type
     dates.ts           Bikram Sambat conversion and formatting
