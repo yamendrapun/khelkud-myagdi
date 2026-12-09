@@ -19,16 +19,17 @@ export default async function DashboardLayout({ children }: { children: React.Re
     { href: "/dashboard/events", label: t(lang, "tabEvents") },
     ...(can(s, "ad:manage") ? [{ href: "/dashboard/ads", label: t(lang, "tabAds") }] : []),
     ...(can(s, "organizer:verify") ? [{ href: "/dashboard/organizers", label: t(lang, "tabOrgs") }] : []),
+    ...(can(s, "team:manage") ? [{ href: "/dashboard/team", label: t(lang, "tabTeam") }] : []),
   ];
   return (
     <div className="container-page py-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="flex items-center gap-2 text-2xl font-extrabold text-secondary md:text-3xl">
-            {org ? L(org.name, lang) : t(lang, "adminTitle")}
+            {org ? L(org.name, lang) : t(lang, s.role === "editor" ? "editorTitle" : "adminTitle")}
             {org?.verified ? <Icon name="verified" className="size-6 text-verified" /> : null}
           </h1>
-          <p className="text-muted-foreground">{s.role === "org" ? t(lang, "orgDashSub") : t(lang, "adminSub")}</p>
+          <p className="text-muted-foreground">{t(lang, s.role === "org" ? "orgDashSub" : s.role === "editor" ? "editorSub" : "adminSub")}</p>
         </div>
         <form action={logout}>
           <Button variant="outline" size="sm">

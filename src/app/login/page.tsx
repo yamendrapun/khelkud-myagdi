@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { LoginForm } from "@/components/login-form";
-import { demoOtp, getLang, getSession } from "@/lib/auth";
+import { demoOtp, getLang, getSession, ownerPhones } from "@/lib/auth";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
 
@@ -15,7 +15,8 @@ export default async function LoginPage() {
   // In test mode, list the sample accounts so anyone can try the dashboards.
   const demo = demoOtp()
     ? [
-        { phone: (process.env.ADMIN_PHONES ?? "9800000000").split(",")[0].trim(), name: lang === "ne" ? "प्रशासक (साइट सञ्चालक)" : "Admin (site owner)" },
+        { phone: ownerPhones()[0] ?? "9800000000", name: lang === "ne" ? "प्रशासक (साइट सञ्चालक)" : "Admin (site owner)" },
+        ...((await getData()).staff ?? []).map((m) => ({ phone: m.phone, name: `${L(m.name, lang)} (${t(lang, m.role === "admin" ? "roleAdmin" : "roleEditor")})` })),
         ...(await getData()).organizers.map((o) => ({ phone: o.phone, name: L(o.name, lang) })),
       ]
     : [];
