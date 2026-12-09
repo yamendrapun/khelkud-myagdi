@@ -6,10 +6,11 @@ import { getLang, requireSession } from "@/lib/auth";
 import { money, num } from "@/lib/dates";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
+import { can } from "@/lib/permissions";
 
 export default async function OrganizersAdmin() {
   const s = await requireSession();
-  if (s.role !== "admin") notFound();
+  if (!can(s, "organizer:verify")) notFound();
   const lang = await getLang();
   const d = await getData();
   const rows = [...d.organizers].sort((a, b) => Number(a.verified) - Number(b.verified) || a.name.en.localeCompare(b.name.en));

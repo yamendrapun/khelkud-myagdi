@@ -7,7 +7,8 @@ import { CreateBracketForm, SheetEditor, TieEditor } from "@/components/tie-edit
 import { getLang, requireSession } from "@/lib/auth";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
-import { canManage, publicBracket } from "@/lib/queries";
+import { can } from "@/lib/permissions";
+import { publicBracket } from "@/lib/queries";
 import { dateMain } from "@/lib/dates";
 
 export default async function TieSheetEditorPage({ params }: { params: Promise<{ id: string }> }) {
@@ -16,7 +17,7 @@ export default async function TieSheetEditorPage({ params }: { params: Promise<{
   const lang = await getLang();
   const d = await getData();
   const e = d.events.find((x) => x.id === Number(id)) ?? null;
-  if (!canManage(s, e) || !e) notFound();
+  if (!e || !can(s, "event:edit", e)) notFound();
 
   return (
     <div className="grid grid-cols-1 gap-6">

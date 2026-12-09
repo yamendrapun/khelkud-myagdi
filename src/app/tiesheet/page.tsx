@@ -8,7 +8,8 @@ import { resolveBracket, roundKey } from "@/lib/bracket";
 import { dateMain, num, statusOf } from "@/lib/dates";
 import { getData } from "@/lib/db";
 import { L, t, type DictKey } from "@/lib/i18n";
-import { canManage, defaultTournament, finalHidden, publicBracket, regOpen, sortByDate } from "@/lib/queries";
+import { can } from "@/lib/permissions";
+import { defaultTournament, finalHidden, publicBracket, regOpen, sortByDate } from "@/lib/queries";
 import { cn } from "@/lib/utils";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -43,7 +44,7 @@ export default async function TieSheetPage({ searchParams }: { searchParams: Pro
     );
   }
 
-  const canEdit = canManage(await getSession(), sel);
+  const canEdit = can(await getSession(), "event:edit", sel);
   const R = resolveBracket(b);
   const all = R.rounds.flat().filter((m) => !m.bye);
   // In-play matches first, then matches still to be played.

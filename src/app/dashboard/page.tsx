@@ -7,6 +7,7 @@ import { getLang, requireSession } from "@/lib/auth";
 import { dateMain, money, statusOf } from "@/lib/dates";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
+import { can } from "@/lib/permissions";
 import { eventsFor } from "@/lib/queries";
 
 export default async function Overview() {
@@ -21,11 +22,11 @@ export default async function Overview() {
     { icon: "calendar", label: t(lang, "kEvents"), value: money(mine.length, lang) },
     { icon: "clock", label: t(lang, "kUpcoming"), value: money(mine.filter((e) => statusOf(e) !== "finished").length, lang) },
     { icon: "eye", label: t(lang, "kViews"), value: money(mine.reduce((n, e) => n + e.views, 0), lang) },
-    s.role === "admin"
+    can(s, "ad:manage")
       ? { icon: "megaphone", label: t(lang, "kAds"), value: money(d.ads.filter((a) => a.active).length, lang) }
       : { icon: "users", label: t(lang, "kTeams"), value: money(mine.reduce((n, e) => n + e.teams, 0), lang) },
   ];
-  const pending = s.role === "admin" ? d.organizers.filter((o) => !o.verified).length : 0;
+  const pending = can(s, "organizer:verify") ? d.organizers.filter((o) => !o.verified).length : 0;
 
   return (
     <div className="grid grid-cols-1 gap-6">

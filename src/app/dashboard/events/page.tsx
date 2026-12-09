@@ -7,6 +7,7 @@ import { getLang, requireSession } from "@/lib/auth";
 import { dateMain, money } from "@/lib/dates";
 import { getData } from "@/lib/db";
 import { CAT_INFO, L, t } from "@/lib/i18n";
+import { can } from "@/lib/permissions";
 import { eventsFor, orgMap } from "@/lib/queries";
 import { cn } from "@/lib/utils";
 
@@ -51,7 +52,7 @@ export default async function DashEvents({ searchParams }: { searchParams: Promi
               </Link>
               <p className="text-xs text-muted-foreground">
                 {dateMain(e, lang)} · {L(d.places[e.place], lang)}
-                {s.role === "admin" ? ` · ${L(orgs[e.organizerId]?.name, lang)}` : ""}
+                {can(s, "event:viewAll") ? ` · ${L(orgs[e.organizerId]?.name, lang)}` : ""}
               </p>
             </div>
             <div className="flex w-full items-start gap-1.5 text-xs md:w-52 md:shrink-0" title={t(lang, "dContact")}>
@@ -79,7 +80,7 @@ export default async function DashEvents({ searchParams }: { searchParams: Promi
                   {t(lang, "navTie")}
                 </Link>
               ) : null}
-              <DeleteEventButton id={e.id} label={t(lang, "del")} confirmText={t(lang, "delQ")} />
+              {can(s, "event:delete", e) ? <DeleteEventButton id={e.id} label={t(lang, "del")} confirmText={t(lang, "delQ")} /> : null}
             </div>
           </div>
         ))}

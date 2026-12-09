@@ -5,6 +5,7 @@ import { logout } from "@/lib/actions";
 import { getLang, requireSession } from "@/lib/auth";
 import { getData } from "@/lib/db";
 import { L, t } from "@/lib/i18n";
+import { can } from "@/lib/permissions";
 
 export const metadata = { robots: { index: false } };
 
@@ -16,12 +17,8 @@ export default async function DashboardLayout({ children }: { children: React.Re
   const tabs = [
     { href: "/dashboard", label: t(lang, "tabOverview") },
     { href: "/dashboard/events", label: t(lang, "tabEvents") },
-    ...(s.role === "admin"
-      ? [
-          { href: "/dashboard/ads", label: t(lang, "tabAds") },
-          { href: "/dashboard/organizers", label: t(lang, "tabOrgs") },
-        ]
-      : []),
+    ...(can(s, "ad:manage") ? [{ href: "/dashboard/ads", label: t(lang, "tabAds") }] : []),
+    ...(can(s, "organizer:verify") ? [{ href: "/dashboard/organizers", label: t(lang, "tabOrgs") }] : []),
   ];
   return (
     <div className="container-page py-8">
@@ -31,7 +28,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
             {org ? L(org.name, lang) : t(lang, "adminTitle")}
             {org?.verified ? <Icon name="verified" className="size-6 text-verified" /> : null}
           </h1>
-          <p className="text-muted-foreground">{s.role === "admin" ? t(lang, "adminSub") : t(lang, "orgDashSub")}</p>
+          <p className="text-muted-foreground">{s.role === "org" ? t(lang, "orgDashSub") : t(lang, "adminSub")}</p>
         </div>
         <form action={logout}>
           <Button variant="outline" size="sm">

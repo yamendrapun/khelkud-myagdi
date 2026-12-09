@@ -9,12 +9,13 @@ import { getLang, requireSession } from "@/lib/auth";
 import { money } from "@/lib/dates";
 import { getData } from "@/lib/db";
 import { L, t, type DictKey } from "@/lib/i18n";
+import { can } from "@/lib/permissions";
 
 const PL: Record<string, DictKey> = { home: "plHome", list: "plList", side: "plSide" };
 
 export default async function AdsAdmin({ searchParams }: { searchParams: Promise<{ edit?: string }> }) {
   const s = await requireSession();
-  if (s.role !== "admin") notFound();
+  if (!can(s, "ad:manage")) notFound();
   const lang = await getLang();
   const sp = await searchParams;
   const d = await getData();

@@ -128,8 +128,15 @@ export type Data = {
   nextAdId: number;
 };
 
+/**
+ * Who is logged in. Admins run the whole site; editors help manage events and organizers;
+ * organizers manage only their own events. See lib/permissions.ts for exactly what each can do.
+ */
 export type Session =
   | { role: "admin"; phone: string }
+  | { role: "editor"; phone: string }
   | { role: "org"; phone: string; orgId: string };
+
+export type Role = Session["role"];
 
 export type EventStatus = "live" | "upcoming" | "finished";

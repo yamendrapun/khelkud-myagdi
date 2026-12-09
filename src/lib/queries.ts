@@ -1,6 +1,7 @@
 import "server-only";
 import { getData } from "./db";
 import { regDaysLeft, statusOf, todayIso } from "./dates";
+import { can } from "./permissions";
 import type { Ad, AdPlace, Bracket, Data, EventItem, Organizer, Session } from "./types";
 
 /** Registration is still open, so the team list isn't final: visitors don't see the total teams or the tie sheet yet. */
@@ -51,11 +52,9 @@ export function activeAds(d: Data, place: AdPlace): Ad[] {
 
 /** Events this session may manage. */
 export function eventsFor(d: Data, s: Session) {
-  return sortByDate(s.role === "admin" ? d.events : d.events.filter((e) => e.organizerId === s.orgId));
+  return sortByDate(can(s, "event:viewAll") ? d.events : d.events.filter((e) => can(s, "event:edit", e)));
 }
 
-export const canManage = (s: Session | null, e: EventItem | null) =>
-  !!s && !!e && (s.role === "admin" || e.organizerId === s.orgId);
 
 /** The tournament to show first on the tie sheet: the most recently started live one, else the next one, else the latest. */
 export function defaultTournament(list: EventItem[], today = todayIso()) {

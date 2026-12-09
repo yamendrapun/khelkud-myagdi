@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { makeEvent, playedBracket } from "../../test/factories";
-import { canManage, finalHidden, publicBracket, regOpen, sortByDate } from "./queries";
+import { finalHidden, publicBracket, regOpen, sortByDate } from "./queries";
 
 // Event runs 10–12 Dec; registration closes 8 Dec.
 const event = () => makeEvent({ regDeadline: "2026-12-08", bracket: playedBracket() });
@@ -45,24 +45,6 @@ describe("publicBracket", () => {
 
   it("returns nothing for an event without a tie sheet", () => {
     expect(publicBracket(makeEvent(), "2026-12-13")).toBeUndefined();
-  });
-});
-
-describe("canManage", () => {
-  const e = makeEvent({ organizerId: "org-a" });
-
-  it("lets admins manage any event", () => {
-    expect(canManage({ role: "admin", phone: "9800000000" }, e)).toBe(true);
-  });
-
-  it("lets organizers manage only their own events", () => {
-    expect(canManage({ role: "org", phone: "9800000001", orgId: "org-a" }, e)).toBe(true);
-    expect(canManage({ role: "org", phone: "9800000002", orgId: "org-b" }, e)).toBe(false);
-  });
-
-  it("refuses when logged out or the event doesn't exist", () => {
-    expect(canManage(null, e)).toBe(false);
-    expect(canManage({ role: "admin", phone: "9800000000" }, null)).toBe(false);
   });
 });
 

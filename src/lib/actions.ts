@@ -22,7 +22,7 @@ import { t } from "./i18n";
 import { isTeamSport } from "./squad";
 import { applyDraw, checkSets, clearDownstream, makeBracket, resolveBracket, usesSets } from "./bracket";
 import { getData, mutate } from "./db";
-import { canManage } from "./queries";
+import { can, ownOrgId, type Action } from "./permissions";
 import { AD_PLACES, CATEGORIES, type AdPlace, type Award, type Category, type EventItem, type MatchResult, type Session, type Text } from "./types";
 
 export type FormState = { ok?: boolean; error?: string; errorVars?: Record<string, string | number>; at?: number };
@@ -119,16 +119,18 @@ async function need(): Promise<Session> {
   return s;
 }
 
-async function needAdmin(): Promise<Session> {
+/** The logged-in person, if they may do this; throws otherwise. */
+async function needCan(action: Action): Promise<Session> {
   const s = await need();
-  if (s.role !== "admin") throw new Error("forbidden");
+  if (!can(s, action)) throw new Error("forbidden");
   return s;
 }
 
-async function needEvent(id: number): Promise<Session> {
+/** The logged-in person, if they may do this to the event; throws otherwise. */
+async function needEvent(id: number, action: Action = "event:edit"): Promise<Session> {
   const s = await need();
   const d = await getData();
-  if (!canManage(s, d.events.find((e) => e.id === id) ?? null)) throw new Error("forbidden");
+  if (!can(s, action, d.events.find((e) => e.id === id) ?? null)) throw new Error("forbidden");
   return s;
 }
 
@@ -141,7 +143,7 @@ function squadFrom(f: FormData) {
 }
 
 export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
-  const s = await need();
+  const s = await needCan("event:create");
   const id = Number(str(f, "id")) || 0;
   const cat = str(f, "cat") as Category;
   const start = str(f, "start");
@@ -192,7 +194,7 @@ export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
     await mutate((d) => {
       if (id) {
         const e = d.events.find((x) => x.id === id);
-        if (!canManage(s, e ?? null) || !e) throw new Error("forbidden");
+        if (!e || !can(s, "event:edit", e)) throw new Error("forbidden");
         // Keep existing translations when the text in that language didn't change.
         const keep = (oldT: Text[] | undefined, newT: Text[]) => newT.map((n) => oldT?.find((o) => o.ne === n.ne) ?? n);
         const keepOne = (o: Text | undefined, n: Text | undefined) => (o && n && o.ne === n.ne ? o : n);
@@ -208,9 +210,9 @@ export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
           contacts: keepContacts,
           awards: merged,
         });
-        if (s.role === "admin" && str(f, "organizerId")) e.organizerId = str(f, "organizerId");
+        if (can(s, "event:createForAnyOrg") && d.organizers.some((o) => o.id === str(f, "organizerId"))) e.organizerId = str(f, "organizerId");
       } else {
-        const organizerId = s.role === "admin" ? str(f, "organizerId") : s.orgId;
+        const organizerId = (can(s, "event:createForAnyOrg") ? str(f, "organizerId") : ownOrgId(s)) ?? "";
         if (!d.organizers.some((o) => o.id === organizerId)) throw new Error("forbidden");
         newId = d.nextEventId++;
         const e: EventItem = { id: newId, organizerId, views: 0, createdAt: new Date().toISOString(), ...fields, awards };
@@ -225,7 +227,7 @@ export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
 }
 
 export async function deleteEvent(id: number) {
-  await needEvent(id);
+  await needEvent(id, "event:delete");
   await mutate((d) => {
     d.events = d.events.filter((e) => e.id !== id);
   });
@@ -390,9 +392,9 @@ export async function saveMatch(eventId: number, r: number, m: number, _: FormSt
   }
 }
 
-/* ---------------- Ads (admin) ---------------- */
+/* ---------------- Ads ---------------- */
 export async function saveAd(_: FormState, f: FormData): Promise<FormState> {
-  await needAdmin();
+  await needCan("ad:manage");
   const places = AD_PLACES.filter((p) => f.getAll("places").includes(p)) as AdPlace[];
   if (!places.length) return { error: "tNoPlace" };
   const biz = both(str(f, "bizNe"), str(f, "bizEn"));
@@ -417,7 +419,7 @@ export async function saveAd(_: FormState, f: FormData): Promise<FormState> {
 }
 
 export async function toggleAd(id: number) {
-  await needAdmin();
+  await needCan("ad:manage");
   await mutate((d) => {
     const ad = d.ads.find((a) => a.id === id);
     if (ad) ad.active = !ad.active;
@@ -426,16 +428,16 @@ export async function toggleAd(id: number) {
 }
 
 export async function deleteAd(id: number) {
-  await needAdmin();
+  await needCan("ad:manage");
   await mutate((d) => {
     d.ads = d.ads.filter((a) => a.id !== id);
   });
   refreshPublic();
 }
 
-/* ---------------- Organizers (admin) ---------------- */
+/* ---------------- Organizers ---------------- */
 export async function toggleVerify(orgId: string) {
-  await needAdmin();
+  await needCan("organizer:verify");
   await mutate((d) => {
     const o = d.organizers.find((x) => x.id === orgId);
     if (o) o.verified = !o.verified;
