@@ -1,0 +1,4335 @@
+{
+ "events": [
+  {
+   "id": 1,
+   "title": {
+    "en": "Mangsir Monthly Haat Mela",
+    "ne": "मंसिर मासिक हाट मेला"
+   },
+   "cat": "mela",
+   "place": "beni",
+   "start": "2026-11-18",
+   "end": "2026-11-20",
+   "time": "09:00",
+   "contact": "9857600001",
+   "entryFee": {
+    "en": "Free entry",
+    "ne": "निःशुल्क प्रवेश"
+   },
+   "desc": {
+    "en": "The monthly district mela at Beni Bazaar: local produce, Myagdi handicrafts, food stalls, rides for children and an evening cultural programme.",
+    "ne": "बेनी बजारमा हरेक महिना लाग्ने जिल्लास्तरीय मेला। स्थानीय उत्पादन, म्याग्दीका हस्तकला, खाद्य स्टल, बालबालिकाका लागि झुलुङ्गे र साँझ सांस्कृतिक कार्यक्रम।"
+   },
+   "sched": [
+    {
+     "en": "Day 1 · Opening & stall inauguration",
+     "ne": "पहिलो दिन · उद्घाटन तथा स्टल सञ्चालन"
+    },
+    {
+     "en": "Day 2 · Local produce fair & children's games",
+     "ne": "दोस्रो दिन · स्थानीय उत्पादन प्रदर्शनी र बाल खेलकुद"
+    },
+    {
+     "en": "Day 3 · Cultural evening & closing",
+     "ne": "तेस्रो दिन · सांस्कृतिक साँझ तथा समापन"
+    }
+   ],
+   "teams": 0,
+   "sponsors": [
+    {
+     "en": "Beni Traders' Association",
+     "ne": "बेनी व्यापारी संघ"
+    }
+   ],
+   "views": 1240,
+   "organizerId": "beni-municipality",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600001"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846511373"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": {
+    "en": "Myagdi Gold Cup Football",
+    "ne": "म्याग्दी गोल्ड कप फुटबल प्रतियोगिता"
+   },
+   "cat": "football",
+   "place": "beni",
+   "start": "2026-11-14",
+   "end": "2026-11-23",
+   "regDeadline": "2026-11-07",
+   "time": "13:00",
+   "contact": "9857600002",
+   "entryFee": {
+    "ne": "रु. ७,५०० (धरौटी नगद रु. ३,००० छुट्टै)",
+    "en": "Rs 7,500 (plus Rs 3,000 cash deposit)"
+   },
+   "desc": {
+    "en": "Knockout tournament for 16 club teams from across the district, played at the Beni football ground.",
+    "ne": "जिल्लाभरका १६ क्लब टोली सहभागी हुने नकआउट प्रतियोगिता, बेनी खेलमैदानमा।"
+   },
+   "sched": [
+    {
+     "ne": "कात्तिक २८, दिउँसो १२:०० बजे — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Kartik 28 (14 Nov), 12:00 PM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "कात्तिक २८ – मंसिर १ — अन्तिम १६",
+     "en": "Kartik 28 – Mangsir 1 (14 Nov – 17 Nov) — Round of 16"
+    },
+    {
+     "ne": "मंसिर २–३ — क्वार्टरफाइनल",
+     "en": "Mangsir 2–3 (18 Nov – 19 Nov) — Quarter-finals"
+    },
+    {
+     "ne": "मंसिर ५ — सेमिफाइनल",
+     "en": "Mangsir 5 (21 Nov) — Semi-finals"
+    },
+    {
+     "ne": "मंसिर ७, दिउँसो २:०० बजे — फाइनल तथा पुरस्कार वितरण",
+     "en": "Mangsir 7 (23 Nov), 2:00 PM — Final and prize-giving"
+    }
+   ],
+   "teams": 16,
+   "squad": {
+    "side": 7,
+    "players": 10,
+    "managers": 2
+   },
+   "bracket": {
+    "teams": [
+     {
+      "en": "Beni United",
+      "ne": "बेनी युनाइटेड"
+     },
+     {
+      "en": "Darbang FC",
+      "ne": "दरबाङ एफसी"
+     },
+     {
+      "en": "Tatopani Star",
+      "ne": "तातोपानी स्टार"
+     },
+     {
+      "en": "Rakhu Tigers",
+      "ne": "राखु टाइगर्स"
+     },
+     {
+      "en": "Galeshwor Youth Club",
+      "ne": "गलेश्वर युवा क्लब"
+     },
+     {
+      "en": "Babiyachaur FC",
+      "ne": "बबियाचौर एफसी"
+     },
+     {
+      "en": "Mangala Boys",
+      "ne": "मंगला ब्वाइज"
+     },
+     {
+      "en": "Takam Warriors",
+      "ne": "ताकम वारियर्स"
+     },
+     {
+      "en": "Dana Youth Club",
+      "ne": "दाना युवा क्लब"
+     },
+     {
+      "en": "Arthunge FC",
+      "ne": "अर्थुङ्गे एफसी"
+     },
+     {
+      "en": "Jaljala Club",
+      "ne": "जलजला क्लब"
+     },
+     {
+      "en": "Kaligandaki FC",
+      "ne": "कालीगण्डकी एफसी"
+     },
+     {
+      "en": "Dhaulagiri Boys",
+      "ne": "धौलागिरि ब्वाइज"
+     },
+     {
+      "en": "Annapurna Youth Club",
+      "ne": "अन्नपूर्ण युवा क्लब"
+     },
+     {
+      "en": "Malika United",
+      "ne": "मालिका युनाइटेड"
+     },
+     {
+      "en": "Raghuganga FC",
+      "ne": "रघुगंगा एफसी"
+     }
+    ],
+    "slots": [
+     0,
+     15,
+     7,
+     8,
+     3,
+     12,
+     4,
+     9,
+     1,
+     14,
+     6,
+     10,
+     2,
+     13,
+     5,
+     11
+    ],
+    "res": [
+     [
+      {
+       "sa": 3,
+       "sb": 1,
+       "w": 0,
+       "date": "2026-11-14",
+       "time": "13:00"
+      },
+      {
+       "sa": 1,
+       "sb": 2,
+       "w": 1,
+       "date": "2026-11-14",
+       "time": "15:00"
+      },
+      {
+       "sa": 2,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-11-15",
+       "time": "13:00"
+      },
+      {
+       "sa": 1,
+       "sb": 1,
+       "w": 0,
+       "date": "2026-11-15",
+       "time": "15:00",
+       "note": {
+        "en": "pens 4–3",
+        "ne": "पेनाल्टी ४–३"
+       }
+      },
+      {
+       "sa": 4,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-11-16",
+       "time": "13:00"
+      },
+      {
+       "sa": 0,
+       "sb": 1,
+       "w": 1,
+       "date": "2026-11-16",
+       "time": "15:00"
+      },
+      {
+       "sa": 2,
+       "sb": 2,
+       "w": 1,
+       "date": "2026-11-17",
+       "time": "13:00",
+       "note": {
+        "en": "pens 3–5",
+        "ne": "पेनाल्टी ३–५"
+       }
+      },
+      {
+       "sa": 2,
+       "sb": 1,
+       "w": 0,
+       "date": "2026-11-17",
+       "time": "15:00"
+      }
+     ],
+     [
+      {
+       "sa": 2,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-11-18",
+       "time": "13:00",
+       "motm": {
+        "ne": "सुमन पुन (बेनी युनाइटेड)",
+        "en": "Suman Pun (Beni United)"
+       }
+      },
+      {
+       "sa": 1,
+       "sb": 2,
+       "w": 1,
+       "date": "2026-11-18",
+       "time": "15:00",
+       "motm": {
+        "ne": "सुमन पुन (गलेश्वर युवा क्लब)",
+        "en": "Suman Pun (Galeshwor Youth Club)"
+       }
+      },
+      {
+       "date": "2026-11-19",
+       "time": "13:00"
+      },
+      {
+       "date": "2026-11-19",
+       "time": "15:00"
+      }
+     ],
+     [
+      {
+       "date": "2026-11-21",
+       "time": "13:00"
+      },
+      {
+       "date": "2026-11-21",
+       "time": "15:00"
+      }
+     ],
+     [
+      {
+       "date": "2026-11-23",
+       "time": "14:00"
+      }
+     ]
+    ]
+   },
+   "sponsors": [
+    {
+     "en": "Myagdi Savings Cooperative",
+     "ne": "म्याग्दी बचत सहकारी"
+    },
+    {
+     "en": "Beni Mobile Centre",
+     "ne": "बेनी मोबाइल सेन्टर"
+    },
+    {
+     "en": "Kali Gandaki Hardware",
+     "ne": "कालीगण्डकी हार्डवेयर"
+    }
+   ],
+   "views": 3860,
+   "organizerId": "myagdi-football-association",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १,११,१११ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 1,11,111 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ५५,५५५ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 55,555 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "रु. ११,१११ (प्रत्येक टिमलाई)",
+      "en": "Rs 11,111 (each team)"
+     }
+    },
+    {
+     "key": "bestPlayer",
+     "prize": {
+      "ne": "रु. ५,००० र ट्रफी",
+      "en": "Rs 5,000 + trophy"
+     }
+    },
+    {
+     "key": "topScorer",
+     "prize": {
+      "ne": "रु. ५,००० र ट्रफी",
+      "en": "Rs 5,000 + trophy"
+     }
+    },
+    {
+     "key": "bestGoalkeeper",
+     "prize": {
+      "ne": "रु. ५,००० र ट्रफी",
+      "en": "Rs 5,000 + trophy"
+     }
+    },
+    {
+     "key": "bestDefender",
+     "prize": {
+      "ne": "रु. ५,००० र ट्रफी",
+      "en": "Rs 5,000 + trophy"
+     }
+    },
+    {
+     "key": "bestMidfielder",
+     "prize": {
+      "ne": "रु. ५,००० र ट्रफी",
+      "en": "Rs 5,000 + trophy"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा रु. १,००० र ट्रफी",
+      "en": "Rs 1,000 + trophy each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "रु. ११,००० र ट्रफी",
+      "en": "Rs 11,000 + trophy"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600002"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846512746"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता अखिल नेपाल फुटबल संघ (ANFA) का प्रचलित नियम तथा प्रतियोगिता आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the All Nepal Football Association (ANFA) and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "सहभागी खेलाडीहरू म्याग्दी जिल्ला भित्रका हुनुपर्नेछ। आवश्यक कागजात सहित दर्ता गर्नुपर्नेछ।",
+     "en": "Players must be from Myagdi district and register with the required documents."
+    },
+    {
+     "ne": "खेलाडी परिवर्तन (Substitution) प्रतियोगिताको नियमअनुसार हुनेछ।",
+     "en": "Substitutions follow the competition rules."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the ground 15 minutes before kick-off."
+    },
+    {
+     "ne": "खेलको अवधि २०-२० मिनेट (कुल ४० मिनेट) हुनेछ।",
+     "en": "Matches are two halves of 20 minutes (40 minutes in total)."
+    },
+    {
+     "ne": "निर्धारित समयमा खेल बराबरी भएमा सीधा टाइब्रेकर मार्फत विजेता निर्धारण गरिनेछ।",
+     "en": "If a match is level at full time, the winner is decided directly by a tie-breaker."
+    },
+    {
+     "ne": "खेल अवधिभर पहेंलो र रातो कार्ड सम्बन्धी नियम लागू हुनेछ।",
+     "en": "Yellow and red card rules apply throughout the match."
+    },
+    {
+     "ne": "प्रतियोगिताभर २ वटा पहेंलो कार्ड प्राप्त गर्ने खेलाडी अर्को खेलमा स्वत: निलम्बित हुनेछ।",
+     "en": "A player who receives 2 yellow cards during the competition is automatically suspended for the next match."
+    },
+    {
+     "ne": "रातो कार्ड प्राप्त गर्ने खेलाडी कम्तीमा एक खेल निलम्बित हुनेछ।",
+     "en": "A player who receives a red card is suspended for at least one match."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा प्रतियोगिताको तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    },
+    {
+     "ne": "पहेंलो कार्ड: खेलका क्रममा कुनै खेलाडीले पहेंलो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. २५०/- जरिवाना बुझाउनुपर्नेछ।",
+     "en": "Yellow card: the team pays a Rs 250 fine for each yellow card its players receive."
+    },
+    {
+     "ne": "रातो कार्ड: खेलका क्रममा कुनै खेलाडीले रातो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. ५००/- जरिवाना बुझाउनुपर्नेछ। साथै, उक्त खेलाडी कम्तीमा एक खेलका लागि निलम्बित हुनेछ।",
+     "en": "Red card: the team pays a Rs 500 fine, and the player is suspended for at least one match."
+    },
+    {
+     "ne": "प्रोटेस्ट (विरोध) सम्बन्धी व्यवस्था: खेलाडीको योग्यता वा खेलसम्बन्धी विषयमा प्रोटेस्ट गर्नुपरेमा खेल सुरु हुनुभन्दा अगाडि वा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. ३,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ। तोकिएको समयपछि प्राप्त प्रोटेस्ट मान्य हुने छैन।",
+     "en": "Protests about a player's eligibility or a match must be made in writing before kick-off or within 15 minutes of the final whistle, with a Rs 3,000 protest fee. Late protests are not accepted."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": {
+    "en": "Rakhu Open Volleyball",
+    "ne": "राखु खुला भलिबल प्रतियोगिता"
+   },
+   "cat": "volleyball",
+   "place": "rakhu",
+   "start": "2026-11-24",
+   "end": "2026-11-26",
+   "regDeadline": "2026-11-22",
+   "time": "10:00",
+   "contact": "9857600003",
+   "entryFee": {
+    "ne": "रु. ३,००० (धरौटी नगद रु. २,००० छुट्टै)",
+    "en": "Rs 3,000 (plus Rs 2,000 cash deposit)"
+   },
+   "desc": {
+    "en": "Men's and women's open volleyball. Registration closes two days before the first match.",
+    "ne": "पुरुष तथा महिला खुला भलिबल प्रतियोगिता। पहिलो खेलभन्दा दुई दिनअघि दर्ता बन्द हुनेछ।"
+   },
+   "sched": [
+    {
+     "ne": "मंसिर ८, बिहान ९:०० बजे — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Mangsir 8 (24 Nov), 9:00 AM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "मंसिर ८ — पहिलो चरण",
+     "en": "Mangsir 8 (24 Nov) — First round"
+    },
+    {
+     "ne": "मंसिर ९ — क्वार्टरफाइनल",
+     "en": "Mangsir 9 (25 Nov) — Quarter-finals"
+    },
+    {
+     "ne": "मंसिर १० — सेमिफाइनल, फाइनल तथा पुरस्कार वितरण",
+     "en": "Mangsir 10 (26 Nov) — Semi-finals, final and prize-giving"
+    }
+   ],
+   "teams": 12,
+   "squad": {
+    "side": 6,
+    "players": 10,
+    "managers": 2
+   },
+   "bracket": {
+    "teams": [
+     {
+      "en": "Rakhu Youth Club",
+      "ne": "राखु युवा क्लब"
+     },
+     {
+      "en": "Beni Volleyball Club",
+      "ne": "बेनी भलिबल क्लब"
+     },
+     {
+      "en": "Darbang Smashers",
+      "ne": "दरबाङ स्म्यासर्स"
+     },
+     {
+      "en": "Tatopani VC",
+      "ne": "तातोपानी भलिबल क्लब"
+     },
+     {
+      "en": "Mangala Spikers",
+      "ne": "मंगला स्पाइकर्स"
+     },
+     {
+      "en": "Babiyachaur VC",
+      "ne": "बबियाचौर भलिबल क्लब"
+     },
+     {
+      "en": "Takam Youth Club",
+      "ne": "ताकम युवा क्लब"
+     },
+     {
+      "en": "Dana VC",
+      "ne": "दाना भलिबल क्लब"
+     },
+     {
+      "en": "Galeshwor VC",
+      "ne": "गलेश्वर भलिबल क्लब"
+     },
+     {
+      "en": "Arthunge Youth Club",
+      "ne": "अर्थुङ्गे युवा क्लब"
+     },
+     {
+      "en": "Jaljala VC",
+      "ne": "जलजला भलिबल क्लब"
+     },
+     {
+      "en": "Bhakimli Youth Club",
+      "ne": "भकिम्ली युवा क्लब"
+     }
+    ],
+    "slots": [
+     0,
+     11,
+     5,
+     null,
+     2,
+     10,
+     7,
+     null,
+     1,
+     9,
+     3,
+     null,
+     4,
+     8,
+     6,
+     null
+    ],
+    "res": [
+     [
+      {
+       "date": "2026-11-24",
+       "time": "10:00"
+      },
+      {},
+      {
+       "date": "2026-11-24",
+       "time": "11:30"
+      },
+      {},
+      {
+       "date": "2026-11-24",
+       "time": "13:00"
+      },
+      {},
+      {
+       "date": "2026-11-24",
+       "time": "14:30"
+      },
+      {}
+     ],
+     [
+      {
+       "date": "2026-11-25",
+       "time": "10:00"
+      },
+      {
+       "date": "2026-11-25",
+       "time": "11:30"
+      },
+      {
+       "date": "2026-11-25",
+       "time": "13:00"
+      },
+      {
+       "date": "2026-11-25",
+       "time": "14:30"
+      }
+     ],
+     [
+      {
+       "date": "2026-11-26",
+       "time": "10:00"
+      },
+      {
+       "date": "2026-11-26",
+       "time": "12:00"
+      }
+     ],
+     [
+      {
+       "date": "2026-11-26",
+       "time": "15:00"
+      }
+     ]
+    ],
+    "bestOf": 3
+   },
+   "views": 910,
+   "organizerId": "rakhu-youth-club",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ५१,१११ र शिल्ड, मेडल, प्रमाण-पत्र",
+      "en": "Rs 51,111 + shield, medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ३१,१११ र शिल्ड, मेडल, प्रमाण-पत्र",
+      "en": "Rs 31,111 + shield, medals & certificates"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "रु. ७,७७७ (प्रत्येक टिमलाई)",
+      "en": "Rs 7,777 (each team)"
+     }
+    },
+    {
+     "key": "bestSpiker",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     }
+    },
+    {
+     "key": "bestSetter",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा रु. १,००० र ट्रफी",
+      "en": "Rs 1,000 + trophy each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "रु. ५,५५५ र ट्रफी",
+      "en": "Rs 5,555 + trophy"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600003"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846514119"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता नेपाल भलिबल संघका प्रचलित नियम तथा आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the Nepal Volleyball Association and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "सहभागी खेलाडीहरू म्याग्दी जिल्ला भित्रका हुनुपर्नेछ। आवश्यक कागजात सहित दर्ता गर्नुपर्नेछ।",
+     "en": "Players must be from Myagdi district and register with the required documents."
+    },
+    {
+     "ne": "खेल ३ सेटमध्ये २ सेट जित्ने आधारमा हुनेछ; निर्णायक तेस्रो सेट १५ अंकको हुनेछ।",
+     "en": "Matches are best of 3 sets; a deciding third set is played to 15 points."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the court 15 minutes before the match starts."
+    },
+    {
+     "ne": "तोकिएको समयभन्दा १५ मिनेटसम्म टोली उपस्थित नभएमा विपक्षी टोलीलाई विजयी घोषित गरिनेछ।",
+     "en": "A team that is 15 minutes late loses the match by walkover."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्रोटेस्ट गर्नुपरेमा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. २,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ।",
+     "en": "Protests must be made in writing within 15 minutes of the end of the match, with a Rs 2,000 protest fee."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": {
+    "en": "Darbang Taro Khel Competition",
+    "ne": "दरबाङ तारो खेल प्रतियोगिता"
+   },
+   "cat": "taro",
+   "place": "darbang",
+   "start": "2026-11-28",
+   "end": "2026-11-28",
+   "regDeadline": "2026-11-25",
+   "time": "11:00",
+   "contact": "9857600004",
+   "entryFee": {
+    "ne": "प्रति खेलाडी रु. ३००",
+    "en": "Rs 300 per player"
+   },
+   "desc": {
+    "en": "Traditional bow-and-arrow target shooting. Bring your own bow; arrows are provided. Separate senior and youth categories.",
+    "ne": "परम्परागत धनुकाँड प्रतियोगिता। धनु आफैँ ल्याउनुहोला, काँड आयोजकले उपलब्ध गराउनेछ। ज्येष्ठ नागरिक र युवा गरी छुट्टाछुट्टै समूहमा प्रतियोगिता हुनेछ।"
+   },
+   "sched": [
+    {
+     "ne": "बिहान १०:३० बजे — दर्ता पुष्टि",
+     "en": "10:30 AM — Check-in"
+    },
+    {
+     "ne": "बिहान ११:०० बजे — पूजा तथा उद्घाटन",
+     "en": "11:00 AM — Puja and opening"
+    },
+    {
+     "ne": "दिउँसो १२:०० बजे — युवा चरण",
+     "en": "12:00 PM — Youth round"
+    },
+    {
+     "ne": "दिउँसो २:०० बजे — खुला (सिनियर) चरण",
+     "en": "2:00 PM — Open (senior) round"
+    },
+    {
+     "ne": "बेलुका ४:०० बजे — पुरस्कार वितरण",
+     "en": "4:00 PM — Prize-giving"
+    }
+   ],
+   "teams": 40,
+   "sponsors": [
+    {
+     "en": "Darbang Cooperative",
+     "ne": "दरबाङ सहकारी"
+    }
+   ],
+   "views": 640,
+   "organizerId": "magar-association-myagdi",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. २५,५५५, खसी र प्रमाण-पत्र",
+      "en": "Rs 25,555, a goat & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. १५,५५५ र प्रमाण-पत्र",
+      "en": "Rs 15,555 + certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ७,७७७ र प्रमाण-पत्र",
+      "en": "Rs 7,777 + certificate"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600004"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846515492"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रत्येक प्रतियोगीले आफ्नै धनुष ल्याउनुपर्नेछ; काँड आयोजकले उपलब्ध गराउनेछ।",
+     "en": "Each competitor brings their own bow; arrows are provided by the organizers."
+    },
+    {
+     "ne": "प्रत्येक प्रतियोगीले १० वटा काँड हान्न पाउनेछ; तारोमा लागेको काँडलाई मात्र अंक दिइनेछ।",
+     "en": "Each competitor shoots 10 arrows; only arrows that hit the target score."
+    },
+    {
+     "ne": "बराबरी भएमा थप ३ काँडबाट विजेता छुट्याइनेछ।",
+     "en": "Ties are decided by 3 extra arrows."
+    },
+    {
+     "ne": "सिनियर र युवा (१८ वर्षमुनि) समूह छुट्टाछुट्टै हुनेछन्।",
+     "en": "Senior and youth (under 18) groups compete separately."
+    },
+    {
+     "ne": "दर्ता गर्दा नागरिकता वा जन्मदर्ताको प्रतिलिपि अनिवार्य छ।",
+     "en": "A copy of a citizenship or birth certificate is required to register."
+    },
+    {
+     "ne": "मदिरा सेवन गरी प्रतियोगितामा सहभागी हुन पाइने छैन।",
+     "en": "Competitors may not take part under the influence of alcohol."
+    },
+    {
+     "ne": "निर्णायक मण्डलको निर्णय अन्तिम हुनेछ।",
+     "en": "The judges' decision is final."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": {
+    "en": "Tatopani Hot Spring Mela",
+    "ne": "तातोपानी कुण्ड मेला"
+   },
+   "cat": "mela",
+   "place": "tatopani",
+   "start": "2026-12-03",
+   "end": "2026-12-05",
+   "time": "08:00",
+   "contact": "9857600005",
+   "entryFee": {
+    "en": "Free entry",
+    "ne": "निःशुल्क प्रवेश"
+   },
+   "desc": {
+    "en": "Winter mela at the hot springs on the Annapurna trail: holy bath, local food and welcome stalls for trekkers.",
+    "ne": "अन्नपूर्ण पदमार्गमा पर्ने तातोपानी कुण्डमा लाग्ने हिउँदे मेला। पवित्र स्नान, स्थानीय परिकार र पदयात्रीका लागि स्वागत स्टल।"
+   },
+   "sched": [
+    {
+     "en": "Day 1 · Holy bath & puja",
+     "ne": "पहिलो दिन · स्नान तथा पूजा"
+    },
+    {
+     "en": "Day 2 · Local food festival",
+     "ne": "दोस्रो दिन · स्थानीय खाद्य महोत्सव"
+    },
+    {
+     "en": "Day 3 · Lok dohori evening",
+     "ne": "तेस्रो दिन · लोकदोहोरी साँझ"
+    }
+   ],
+   "teams": 0,
+   "views": 520,
+   "organizerId": "tatopani-tourism-committee",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600005"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846516865"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": {
+    "en": "Dhaulagiri Dance Competition",
+    "ne": "धौलागिरि नृत्य प्रतियोगिता"
+   },
+   "cat": "dance",
+   "place": "babiyachaur",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "regDeadline": "2026-12-01",
+   "time": "12:00",
+   "contact": "9857600006",
+   "entryFee": {
+    "ne": "प्रति समूह रु. १,०००; एकल रु. ३००",
+    "en": "Rs 1,000 per group; Rs 300 solo"
+   },
+   "desc": {
+    "en": "Solo and group categories: Magar folk (Sorathi, Kaura), Nepali lok and modern dance. Up to 8 dancers per group.",
+    "ne": "एकल र समूह गरी दुई विधामा प्रतियोगिता: मगर लोकनृत्य (सोरठी, कौरा), नेपाली लोकनृत्य र आधुनिक नृत्य। प्रत्येक समूहमा बढीमा ८ जना।"
+   },
+   "sched": [
+    {
+     "ne": "बिहान ११:०० बजे — उद्घाटन समारोह",
+     "en": "11:00 AM — Opening ceremony"
+    },
+    {
+     "ne": "दिउँसो १२:०० बजे — एकल चरण",
+     "en": "12:00 PM — Solo round"
+    },
+    {
+     "ne": "दिउँसो २:०० बजे — समूह लोक नृत्य",
+     "en": "2:00 PM — Group folk dance"
+    },
+    {
+     "ne": "बेलुका ४:०० बजे — आधुनिक नृत्य",
+     "en": "4:00 PM — Modern dance"
+    },
+    {
+     "ne": "बेलुका ५:३० बजे — नतिजा तथा पुरस्कार वितरण",
+     "en": "5:30 PM — Results and prize-giving"
+    }
+   ],
+   "teams": 22,
+   "views": 470,
+   "organizerId": "babiyachaur-youth-forum",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ३१,१११ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 31,111 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. २१,१११ र प्रमाण-पत्र",
+      "en": "Rs 21,111 + certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ११,१११ र प्रमाण-पत्र",
+      "en": "Rs 11,111 + certificate"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600006"
+    },
+    {
+     "role": {
+      "ne": "कार्यक्रम संयोजक",
+      "en": "Program coordinator"
+     },
+     "phone": "9846518238"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "एकल र समूह विधा छुट्टाछुट्टै हुनेछ; समूहमा बढीमा ८ जना सहभागी हुन पाउनेछन्।",
+     "en": "Solo and group categories are judged separately; a group may have up to 8 performers."
+    },
+    {
+     "ne": "प्रत्येक प्रस्तुति बढीमा ७ मिनेटको हुनेछ।",
+     "en": "Each performance may last up to 7 minutes."
+    },
+    {
+     "ne": "गीत/संगीत प्रतियोगिता सुरु हुनुभन्दा १ घण्टा अगाडि पेन ड्राइभमा बुझाउनुपर्नेछ।",
+     "en": "Music must be handed in on a pen drive 1 hour before the competition starts."
+    },
+    {
+     "ne": "पोसाक र प्रस्तुति लोक संस्कृतिअनुरूप हुनुपर्नेछ; अश्लील प्रस्तुति गरेमा अयोग्य मानिनेछ।",
+     "en": "Costumes and performances must suit local culture; indecent performances are disqualified."
+    },
+    {
+     "ne": "तोकिएको पालोमा उपस्थित नभएमा प्रस्तुति अन्तिममा राखिनेछ।",
+     "en": "A team that misses its turn performs at the end."
+    },
+    {
+     "ne": "निर्णायक मण्डलको निर्णय अन्तिम हुनेछ।",
+     "en": "The judges' decision is final."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": {
+    "en": "Inter-School Volleyball",
+    "ne": "अन्तरविद्यालय भलिबल प्रतियोगिता"
+   },
+   "cat": "volleyball",
+   "place": "mangala",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "regDeadline": "2026-12-07",
+   "time": "10:00",
+   "contact": "9857600008",
+   "entryFee": {
+    "ne": "विद्यालयका लागि निःशुल्क",
+    "en": "Free for schools"
+   },
+   "desc": {
+    "en": "Secondary school teams from all six local levels of the district.",
+    "ne": "जिल्लाका छवटै स्थानीय तहका माध्यमिक विद्यालयका टोली सहभागी हुनेछन्।"
+   },
+   "sched": [
+    {
+     "ne": "मंसिर २८, बिहान ९:०० बजे — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Mangsir 28 (14 Dec), 9:00 AM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "मंसिर २८ — पहिलो चरण",
+     "en": "Mangsir 28 (14 Dec) — First round"
+    },
+    {
+     "ne": "मंसिर २९ — अन्तिम १६ र क्वार्टरफाइनल",
+     "en": "Mangsir 29 (15 Dec) — Round of 16 and quarter-finals"
+    },
+    {
+     "ne": "पुस १ — सेमिफाइनल, फाइनल तथा पुरस्कार वितरण",
+     "en": "Poush 1 (16 Dec) — Semi-finals, final and prize-giving"
+    }
+   ],
+   "teams": 18,
+   "squad": {
+    "side": 6,
+    "players": 10,
+    "managers": 2
+   },
+   "views": 380,
+   "organizerId": "education-development-coordination-unit-myagdi",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "शिल्ड, स्वर्ण पदक र प्रमाण-पत्र",
+      "en": "Shield, gold medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "शिल्ड, रजत पदक र प्रमाण-पत्र",
+      "en": "Shield, silver medals & certificates"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "कांस्य पदक र प्रमाण-पत्र (प्रत्येक टिमलाई)",
+      "en": "Bronze medals & certificates (each team)"
+     }
+    },
+    {
+     "key": "bestSpiker",
+     "prize": {
+      "ne": "पदक र प्रमाण-पत्र",
+      "en": "Medal & certificate"
+     }
+    },
+    {
+     "key": "bestSetter",
+     "prize": {
+      "ne": "पदक र प्रमाण-पत्र",
+      "en": "Medal & certificate"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा प्रमाण-पत्र",
+      "en": "Certificate each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "शिल्ड र प्रमाण-पत्र",
+      "en": "Shield & certificate"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600008"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846519611"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता नेपाल भलिबल संघका प्रचलित नियम तथा आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the Nepal Volleyball Association and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "खेलाडी सम्बन्धित विद्यालयमा कक्षा ८–१२ मा अध्ययनरत हुनुपर्नेछ; विद्यालयको परिचयपत्र अनिवार्य छ।",
+     "en": "Players must be students in grades 8–12 at their school and carry a school ID card."
+    },
+    {
+     "ne": "खेल ३ सेटमध्ये २ सेट जित्ने आधारमा हुनेछ; निर्णायक तेस्रो सेट १५ अंकको हुनेछ।",
+     "en": "Matches are best of 3 sets; a deciding third set is played to 15 points."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the court 15 minutes before the match starts."
+    },
+    {
+     "ne": "तोकिएको समयभन्दा १५ मिनेटसम्म टोली उपस्थित नभएमा विपक्षी टोलीलाई विजयी घोषित गरिनेछ।",
+     "en": "A team that is 15 minutes late loses the match by walkover."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्रोटेस्ट गर्नुपरेमा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. २,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ।",
+     "en": "Protests must be made in writing within 15 minutes of the end of the match, with a Rs 2,000 protest fee."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": {
+    "en": "Poush Monthly Haat Mela",
+    "ne": "पुस मासिक हाट मेला"
+   },
+   "cat": "mela",
+   "place": "beni",
+   "start": "2026-12-17",
+   "end": "2026-12-19",
+   "time": "09:00",
+   "contact": "9857600001",
+   "entryFee": {
+    "en": "Free entry",
+    "ne": "निःशुल्क प्रवेश"
+   },
+   "desc": {
+    "en": "The monthly district mela at Beni Bazaar: local produce, Myagdi handicrafts, food stalls, rides for children and an evening cultural programme.",
+    "ne": "बेनी बजारमा हरेक महिना लाग्ने जिल्लास्तरीय मेला। स्थानीय उत्पादन, म्याग्दीका हस्तकला, खाद्य स्टल, बालबालिकाका लागि झुलुङ्गे र साँझ सांस्कृतिक कार्यक्रम।"
+   },
+   "sched": [
+    {
+     "en": "Day 1 · Opening & stall inauguration",
+     "ne": "पहिलो दिन · उद्घाटन तथा स्टल सञ्चालन"
+    },
+    {
+     "en": "Day 2 · Local produce fair & children's games",
+     "ne": "दोस्रो दिन · स्थानीय उत्पादन प्रदर्शनी र बाल खेलकुद"
+    },
+    {
+     "en": "Day 3 · Cultural evening & closing",
+     "ne": "तेस्रो दिन · सांस्कृतिक साँझ तथा समापन"
+    }
+   ],
+   "teams": 0,
+   "views": 300,
+   "organizerId": "beni-municipality",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600001"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846520984"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": {
+    "en": "Kaura Dance Evening",
+    "ne": "कौरा नाच साँझ"
+   },
+   "cat": "cultural",
+   "place": "takam",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "regDeadline": "2026-12-14",
+   "time": "17:00",
+   "contact": "9857600009",
+   "entryFee": {
+    "en": "Donation entry",
+    "ne": "स्वैच्छिक सहयोग"
+   },
+   "desc": {
+    "en": "An evening of Kaura, Sorathi and Ghatu performances by village groups. Proceeds go to the community hall.",
+    "ne": "गाउँका समूहहरूद्वारा कौरा, सोरठी र घाटु नृत्य प्रस्तुति। संकलित रकम सामुदायिक भवन निर्माणमा खर्च गरिनेछ।"
+   },
+   "sched": [
+    {
+     "en": "17:00 · Welcome",
+     "ne": "बेलुका ५ बजे · स्वागत"
+    },
+    {
+     "en": "17:30 · Performances",
+     "ne": "साँझ ५:३० बजे · नृत्य प्रस्तुति"
+    },
+    {
+     "en": "20:00 · Community feast",
+     "ne": "राति ८ बजे · सामूहिक भोज"
+    }
+   ],
+   "teams": 9,
+   "views": 210,
+   "organizerId": "takam-mothers-group",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600009"
+    },
+    {
+     "role": {
+      "ne": "कार्यक्रम संयोजक",
+      "en": "Program coordinator"
+     },
+     "phone": "9846522357"
+    }
+   ],
+   "regDeadlineTime": "16:00"
+  },
+  {
+   "id": 10,
+   "title": {
+    "en": "Maghe Sankranti Galeshwor Mela",
+    "ne": "माघे संक्रान्ति गलेश्वर मेला"
+   },
+   "cat": "mela",
+   "place": "galeshwor",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "time": "06:00",
+   "contact": "9857600007",
+   "entryFee": {
+    "en": "Free entry",
+    "ne": "निःशुल्क प्रवेश"
+   },
+   "desc": {
+    "en": "Pilgrims gather at Galeshwor Dham on the Kali Gandaki for Maghe Sankranti: holy dip, ghee-chaku and yam stalls, and bhajan.",
+    "ne": "माघे संक्रान्तिका अवसरमा कालीगण्डकी किनारको गलेश्वर धाममा श्रद्धालु भक्तजनको भेला हुन्छ। पवित्र स्नान, घ्यू–चाकु र तरुलका स्टल तथा भजनकीर्तन।"
+   },
+   "sched": [
+    {
+     "en": "Dawn · Holy dip in the river",
+     "ne": "बिहानै · नदीमा पवित्र स्नान"
+    },
+    {
+     "en": "All day · Food & craft stalls",
+     "ne": "दिनभर · खाद्य तथा हस्तकला स्टल"
+    },
+    {
+     "en": "Evening · Bhajan kirtan",
+     "ne": "साँझ · भजनकीर्तन"
+    }
+   ],
+   "teams": 0,
+   "sponsors": [
+    {
+     "en": "Galeshwor Sweets",
+     "ne": "गलेश्वर मिठाई पसल"
+    },
+    {
+     "en": "Beni Pharmacy",
+     "ne": "बेनी फार्मेसी"
+    }
+   ],
+   "views": 150,
+   "organizerId": "galeshwor-dham-management-committee",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600007"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846523730"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": {
+    "en": "Dashain Cup Football",
+    "ne": "दसैँ कप फुटबल प्रतियोगिता"
+   },
+   "cat": "football",
+   "place": "darbang",
+   "start": "2026-10-14",
+   "end": "2026-10-20",
+   "regDeadline": "2026-10-07",
+   "time": "13:00",
+   "contact": "9857600010",
+   "entryFee": {
+    "ne": "रु. ५,००० (धरौटी नगद रु. २,००० छुट्टै)",
+    "en": "Rs 5,000 (plus Rs 2,000 cash deposit)"
+   },
+   "desc": {
+    "en": "Annual Dashain football tournament.",
+    "ne": "वार्षिक दसैँ फुटबल प्रतियोगिता।"
+   },
+   "sched": [
+    {
+     "ne": "असोज २८, दिउँसो १२:०० बजे — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Asoj 28 (14 Oct), 12:00 PM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "असोज २८–३१ — क्वार्टरफाइनल",
+     "en": "Asoj 28–31 (14 Oct – 17 Oct) — Quarter-finals"
+    },
+    {
+     "ne": "कात्तिक १ — सेमिफाइनल",
+     "en": "Kartik 1 (18 Oct) — Semi-finals"
+    },
+    {
+     "ne": "कात्तिक ३, दिउँसो २:०० बजे — फाइनल तथा पुरस्कार वितरण",
+     "en": "Kartik 3 (20 Oct), 2:00 PM — Final and prize-giving"
+    }
+   ],
+   "teams": 8,
+   "squad": {
+    "side": 7,
+    "players": 10,
+    "managers": 2
+   },
+   "bracket": {
+    "teams": [
+     {
+      "en": "Darbang FC",
+      "ne": "दरबाङ एफसी"
+     },
+     {
+      "en": "Beni United",
+      "ne": "बेनी युनाइटेड"
+     },
+     {
+      "en": "Tatopani Star",
+      "ne": "तातोपानी स्टार"
+     },
+     {
+      "en": "Rakhu Tigers",
+      "ne": "राखु टाइगर्स"
+     },
+     {
+      "en": "Galeshwor Youth Club",
+      "ne": "गलेश्वर युवा क्लब"
+     },
+     {
+      "en": "Mangala Boys",
+      "ne": "मंगला ब्वाइज"
+     },
+     {
+      "en": "Takam Warriors",
+      "ne": "ताकम वारियर्स"
+     },
+     {
+      "en": "Jaljala Club",
+      "ne": "जलजला क्लब"
+     }
+    ],
+    "slots": [
+     0,
+     7,
+     3,
+     4,
+     2,
+     5,
+     1,
+     6
+    ],
+    "res": [
+     [
+      {
+       "sa": 2,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-10-14",
+       "time": "13:00",
+       "motm": {
+        "ne": "दिपक शेरचन (दरबाङ एफसी)",
+        "en": "Dipak Sherchan (Darbang FC)"
+       }
+      },
+      {
+       "sa": 1,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-10-15",
+       "time": "13:00",
+       "motm": {
+        "ne": "राजेश छन्त्याल (राखु टाइगर्स)",
+        "en": "Rajesh Chhantyal (Rakhu Tigers)"
+       }
+      },
+      {
+       "sa": 3,
+       "sb": 1,
+       "w": 0,
+       "date": "2026-10-16",
+       "time": "13:00",
+       "motm": {
+        "ne": "प्रकाश बुढा (तातोपानी स्टार)",
+        "en": "Prakash Budha (Tatopani Star)"
+       }
+      },
+      {
+       "sa": 2,
+       "sb": 2,
+       "w": 0,
+       "date": "2026-10-17",
+       "time": "13:00",
+       "note": {
+        "en": "pens 5–4",
+        "ne": "पेनाल्टी ५–४"
+       },
+       "motm": {
+        "ne": "रोशन घर्ती (बेनी युनाइटेड)",
+        "en": "Roshan Gharti (Beni United)"
+       }
+      }
+     ],
+     [
+      {
+       "sa": 3,
+       "sb": 0,
+       "w": 0,
+       "date": "2026-10-18",
+       "time": "13:00",
+       "motm": {
+        "ne": "अनिल थापा मगर (दरबाङ एफसी)",
+        "en": "Anil Thapa Magar (Darbang FC)"
+       }
+      },
+      {
+       "sa": 0,
+       "sb": 1,
+       "w": 1,
+       "date": "2026-10-18",
+       "time": "15:00",
+       "motm": {
+        "ne": "विकास गर्बुजा (बेनी युनाइटेड)",
+        "en": "Bikash Garbuja (Beni United)"
+       }
+      }
+     ],
+     [
+      {
+       "sa": 2,
+       "sb": 1,
+       "w": 0,
+       "date": "2026-10-20",
+       "time": "14:00",
+       "motm": {
+        "ne": "राजन गर्बुजा (दरबाङ एफसी)",
+        "en": "Rajan Garbuja (Darbang FC)"
+       }
+      }
+     ]
+    ]
+   },
+   "sponsors": [
+    {
+     "en": "Darbang Hotel",
+     "ne": "दरबाङ होटल"
+    }
+   ],
+   "views": 2950,
+   "organizerId": "darbang-fc",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ६१,१११ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 61,111 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ३१,१११ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 31,111 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "रु. ५,५५५ (प्रत्येक टिमलाई)",
+      "en": "Rs 5,555 (each team)"
+     }
+    },
+    {
+     "key": "bestPlayer",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Bikash Pun (Darbang FC)",
+      "ne": "विकास पुन (दरबाङ एफसी)"
+     }
+    },
+    {
+     "key": "topScorer",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Suman Chhantyal — 6 goals",
+      "ne": "सुमन छन्त्याल — ६ गोल"
+     }
+    },
+    {
+     "key": "bestGoalkeeper",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "ne": "बिजय पौडेल (दरबाङ एफसी)",
+      "en": "Bijay Paudel (Darbang FC)"
+     }
+    },
+    {
+     "key": "bestDefender",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "ne": "रोशन घर्ती (बेनी युनाइटेड)",
+      "en": "Roshan Gharti (Beni United)"
+     }
+    },
+    {
+     "key": "bestMidfielder",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "ne": "प्रकाश बुढा (दरबाङ एफसी)",
+      "en": "Prakash Budha (Darbang FC)"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा रु. १,००० र ट्रफी",
+      "en": "Rs 1,000 + trophy each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "रु. ५,५५५ र ट्रफी",
+      "en": "Rs 5,555 + trophy"
+     },
+     "who": {
+      "en": "Rakhu Tigers",
+      "ne": "राखु टाइगर्स"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600010"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846525103"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता अखिल नेपाल फुटबल संघ (ANFA) का प्रचलित नियम तथा प्रतियोगिता आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the All Nepal Football Association (ANFA) and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "सहभागी खेलाडीहरू म्याग्दी जिल्ला भित्रका हुनुपर्नेछ। आवश्यक कागजात सहित दर्ता गर्नुपर्नेछ।",
+     "en": "Players must be from Myagdi district and register with the required documents."
+    },
+    {
+     "ne": "खेलाडी परिवर्तन (Substitution) प्रतियोगिताको नियमअनुसार हुनेछ।",
+     "en": "Substitutions follow the competition rules."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the ground 15 minutes before kick-off."
+    },
+    {
+     "ne": "खेलको अवधि २०-२० मिनेट (कुल ४० मिनेट) हुनेछ।",
+     "en": "Matches are two halves of 20 minutes (40 minutes in total)."
+    },
+    {
+     "ne": "निर्धारित समयमा खेल बराबरी भएमा सीधा टाइब्रेकर मार्फत विजेता निर्धारण गरिनेछ।",
+     "en": "If a match is level at full time, the winner is decided directly by a tie-breaker."
+    },
+    {
+     "ne": "खेल अवधिभर पहेंलो र रातो कार्ड सम्बन्धी नियम लागू हुनेछ।",
+     "en": "Yellow and red card rules apply throughout the match."
+    },
+    {
+     "ne": "प्रतियोगिताभर २ वटा पहेंलो कार्ड प्राप्त गर्ने खेलाडी अर्को खेलमा स्वत: निलम्बित हुनेछ।",
+     "en": "A player who receives 2 yellow cards during the competition is automatically suspended for the next match."
+    },
+    {
+     "ne": "रातो कार्ड प्राप्त गर्ने खेलाडी कम्तीमा एक खेल निलम्बित हुनेछ।",
+     "en": "A player who receives a red card is suspended for at least one match."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा प्रतियोगिताको तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    },
+    {
+     "ne": "पहेंलो कार्ड: खेलका क्रममा कुनै खेलाडीले पहेंलो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. २५०/- जरिवाना बुझाउनुपर्नेछ।",
+     "en": "Yellow card: the team pays a Rs 250 fine for each yellow card its players receive."
+    },
+    {
+     "ne": "रातो कार्ड: खेलका क्रममा कुनै खेलाडीले रातो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. ५००/- जरिवाना बुझाउनुपर्नेछ। साथै, उक्त खेलाडी कम्तीमा एक खेलका लागि निलम्बित हुनेछ।",
+     "en": "Red card: the team pays a Rs 500 fine, and the player is suspended for at least one match."
+    },
+    {
+     "ne": "प्रोटेस्ट (विरोध) सम्बन्धी व्यवस्था: खेलाडीको योग्यता वा खेलसम्बन्धी विषयमा प्रोटेस्ट गर्नुपरेमा खेल सुरु हुनुभन्दा अगाडि वा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. ३,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ। तोकिएको समयपछि प्राप्त प्रोटेस्ट मान्य हुने छैन।",
+     "en": "Protests about a player's eligibility or a match must be made in writing before kick-off or within 15 minutes of the final whistle, with a Rs 3,000 protest fee. Late protests are not accepted."
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": {
+    "en": "Arthunge Taro Khel",
+    "ne": "अर्थुङ्गे तारो खेल"
+   },
+   "cat": "taro",
+   "place": "arthunge",
+   "start": "2026-11-06",
+   "end": "2026-11-06",
+   "regDeadline": "2026-11-02",
+   "time": "11:00",
+   "contact": "9857600012",
+   "entryFee": {
+    "ne": "प्रति खेलाडी रु. १००",
+    "en": "Rs 100 per player"
+   },
+   "desc": {
+    "en": "Village-level taro khel competition.",
+    "ne": "गाउँस्तरीय तारो खेल प्रतियोगिता।"
+   },
+   "sched": [
+    {
+     "ne": "बिहान १०:०० बजे — पूजा तथा उद्घाटन",
+     "en": "10:00 AM — Puja and opening"
+    },
+    {
+     "ne": "बिहान ११:०० बजे — खुला चरण",
+     "en": "11:00 AM — Open round"
+    },
+    {
+     "ne": "दिउँसो ३:०० बजे — पुरस्कार वितरण",
+     "en": "3:00 PM — Prize-giving"
+    }
+   ],
+   "teams": 28,
+   "views": 410,
+   "organizerId": "arthunge-ward-office",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "खसी र प्रमाण-पत्र",
+      "en": "A goat & certificate"
+     },
+     "who": {
+      "en": "Dhan Bahadur Pun — 9/10",
+      "ne": "धनबहादुर पुन — ९/१०"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ५,५५५ र प्रमाण-पत्र",
+      "en": "Rs 5,555 + certificate"
+     },
+     "who": {
+      "en": "Min Kumari Garbuja — 8/10",
+      "ne": "मिनकुमारी गर्बुजा — ८/१०"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ३,३३३ र प्रमाण-पत्र",
+      "en": "Rs 3,333 + certificate"
+     },
+     "who": {
+      "en": "Hari Chhantyal — 8/10",
+      "ne": "हरि छन्त्याल — ८/१०"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600012"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846526476"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रत्येक प्रतियोगीले आफ्नै धनुष ल्याउनुपर्नेछ; काँड आयोजकले उपलब्ध गराउनेछ।",
+     "en": "Each competitor brings their own bow; arrows are provided by the organizers."
+    },
+    {
+     "ne": "प्रत्येक प्रतियोगीले १० वटा काँड हान्न पाउनेछ; तारोमा लागेको काँडलाई मात्र अंक दिइनेछ।",
+     "en": "Each competitor shoots 10 arrows; only arrows that hit the target score."
+    },
+    {
+     "ne": "बराबरी भएमा थप ३ काँडबाट विजेता छुट्याइनेछ।",
+     "en": "Ties are decided by 3 extra arrows."
+    },
+    {
+     "ne": "दर्ता गर्दा नागरिकता वा जन्मदर्ताको प्रतिलिपि अनिवार्य छ।",
+     "en": "A copy of a citizenship or birth certificate is required to register."
+    },
+    {
+     "ne": "मदिरा सेवन गरी प्रतियोगितामा सहभागी हुन पाइने छैन।",
+     "en": "Competitors may not take part under the influence of alcohol."
+    },
+    {
+     "ne": "निर्णायक मण्डलको निर्णय अन्तिम हुनेछ।",
+     "en": "The judges' decision is final."
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": {
+    "en": "Tihar Deusi-Bhailo Competition",
+    "ne": "तिहार देउसी–भैलो प्रतियोगिता"
+   },
+   "cat": "dance",
+   "place": "beni",
+   "start": "2026-11-09",
+   "end": "2026-11-09",
+   "regDeadline": "2026-11-04",
+   "time": "18:00",
+   "contact": "9857600011",
+   "entryFee": {
+    "ne": "प्रति समूह रु. ५००",
+    "en": "Rs 500 per group"
+   },
+   "desc": {
+    "en": "Deusi-bhailo groups from every ward compete.",
+    "ne": "सबै वडाका देउसी–भैलो टोलीबीच प्रतिस्पर्धा।"
+   },
+   "sched": [
+    {
+     "ne": "बेलुका ५:०० बजे — उद्घाटन समारोह",
+     "en": "5:00 PM — Opening ceremony"
+    },
+    {
+     "ne": "बेलुका ६:०० बजे — देउसी–भैलो प्रस्तुति",
+     "en": "6:00 PM — Deusi–bhailo performances"
+    },
+    {
+     "ne": "राति ९:०० बजे — नतिजा तथा पुरस्कार वितरण",
+     "en": "9:00 PM — Results and prize-giving"
+    }
+   ],
+   "teams": 14,
+   "views": 1320,
+   "organizerId": "beni-youth-club",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. २१,१११ र ट्रफी",
+      "en": "Rs 21,111 + trophy"
+     },
+     "who": {
+      "en": "Ward 4 Group",
+      "ne": "वडा नं. ४ समूह"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ११,१११ र प्रमाण-पत्र",
+      "en": "Rs 11,111 + certificate"
+     },
+     "who": {
+      "en": "Jaljala Group",
+      "ne": "जलजला टोली"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ५,५५५ र प्रमाण-पत्र",
+      "en": "Rs 5,555 + certificate"
+     },
+     "who": {
+      "en": "Ward 9 Group",
+      "ne": "वडा नं. ९ समूह"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600011"
+    },
+    {
+     "role": {
+      "ne": "कार्यक्रम संयोजक",
+      "en": "Program coordinator"
+     },
+     "phone": "9846527849"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "एकल र समूह विधा छुट्टाछुट्टै हुनेछ; समूहमा बढीमा १२ जना सहभागी हुन पाउनेछन्।",
+     "en": "Solo and group categories are judged separately; a group may have up to 12 performers."
+    },
+    {
+     "ne": "प्रत्येक प्रस्तुति बढीमा १० मिनेटको हुनेछ।",
+     "en": "Each performance may last up to 10 minutes."
+    },
+    {
+     "ne": "गीत/संगीत प्रतियोगिता सुरु हुनुभन्दा १ घण्टा अगाडि पेन ड्राइभमा बुझाउनुपर्नेछ।",
+     "en": "Music must be handed in on a pen drive 1 hour before the competition starts."
+    },
+    {
+     "ne": "पोसाक र प्रस्तुति लोक संस्कृतिअनुरूप हुनुपर्नेछ; अश्लील प्रस्तुति गरेमा अयोग्य मानिनेछ।",
+     "en": "Costumes and performances must suit local culture; indecent performances are disqualified."
+    },
+    {
+     "ne": "तोकिएको पालोमा उपस्थित नभएमा प्रस्तुति अन्तिममा राखिनेछ।",
+     "en": "A team that misses its turn performs at the end."
+    },
+    {
+     "ne": "निर्णायक मण्डलको निर्णय अन्तिम हुनेछ।",
+     "en": "The judges' decision is final."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": {
+    "en": "Babiyachaur Volleyball Cup",
+    "ne": "बबियाचौर भलिबल कप"
+   },
+   "cat": "volleyball",
+   "place": "babiyachaur",
+   "start": "2026-11-18",
+   "end": "2026-11-19",
+   "regDeadline": "2026-11-12",
+   "time": "10:00",
+   "contact": "9857600014",
+   "entryFee": {
+    "ne": "रु. २,५०० (धरौटी नगद रु. १,००० छुट्टै)",
+    "en": "Rs 2,500 (plus Rs 1,000 cash deposit)"
+   },
+   "desc": {
+    "en": "Eight-team men's knockout, best of three sets; the third set is played to 15.",
+    "ne": "आठ टोलीबीच पुरुष नकआउट प्रतियोगिता, तीन सेटको खेल; तेस्रो सेट १५ अंकसम्म।"
+   },
+   "sched": [
+    {
+     "ne": "मंसिर २, बिहान ९:०० बजे — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Mangsir 2 (18 Nov), 9:00 AM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "मंसिर २ — क्वार्टरफाइनल र सेमिफाइनल",
+     "en": "Mangsir 2 (18 Nov) — Quarter-finals and semi-finals"
+    },
+    {
+     "ne": "मंसिर ३, दिउँसो २:०० बजे — फाइनल तथा पुरस्कार वितरण",
+     "en": "Mangsir 3 (19 Nov), 2:00 PM — Final and prize-giving"
+    }
+   ],
+   "teams": 8,
+   "squad": {
+    "side": 6,
+    "players": 10,
+    "managers": 2
+   },
+   "bracket": {
+    "bestOf": 3,
+    "teams": [
+     {
+      "en": "Babiyachaur VC",
+      "ne": "बबियाचौर भलिबल क्लब"
+     },
+     {
+      "en": "Beni Volleyball Club",
+      "ne": "बेनी भलिबल क्लब"
+     },
+     {
+      "en": "Darbang Smashers",
+      "ne": "दरबाङ स्म्यासर्स"
+     },
+     {
+      "en": "Mangala Spikers",
+      "ne": "मंगला स्पाइकर्स"
+     },
+     {
+      "en": "Rakhu Youth Club",
+      "ne": "राखु युवा क्लब"
+     },
+     {
+      "en": "Takam Youth Club",
+      "ne": "ताकम युवा क्लब"
+     },
+     {
+      "en": "Galeshwor VC",
+      "ne": "गलेश्वर भलिबल क्लब"
+     },
+     {
+      "en": "Dana VC",
+      "ne": "दाना भलिबल क्लब"
+     }
+    ],
+    "slots": [
+     0,
+     7,
+     3,
+     4,
+     2,
+     5,
+     1,
+     6
+    ],
+    "res": [
+     [
+      {
+       "sa": 2,
+       "sb": 0,
+       "w": 0,
+       "sets": [
+        [
+         25,
+         18
+        ],
+        [
+         25,
+         21
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "10:00",
+       "motm": {
+        "ne": "कमल श्रीस (बबियाचौर भलिबल क्लब)",
+        "en": "Kamal Shris (Babiyachaur VC)"
+       }
+      },
+      {
+       "sa": 2,
+       "sb": 1,
+       "w": 0,
+       "sets": [
+        [
+         22,
+         25
+        ],
+        [
+         25,
+         23
+        ],
+        [
+         15,
+         11
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "11:30",
+       "motm": {
+        "ne": "प्रकाश बुढा (मंगला स्पाइकर्स)",
+        "en": "Prakash Budha (Mangala Spikers)"
+       }
+      },
+      {
+       "sa": 1,
+       "sb": 2,
+       "w": 1,
+       "sets": [
+        [
+         25,
+         20
+        ],
+        [
+         19,
+         25
+        ],
+        [
+         13,
+         15
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "13:00",
+       "motm": {
+        "ne": "राजेश छन्त्याल (ताकम युवा क्लब)",
+        "en": "Rajesh Chhantyal (Takam Youth Club)"
+       }
+      },
+      {
+       "sa": 2,
+       "sb": 0,
+       "w": 0,
+       "sets": [
+        [
+         25,
+         16
+        ],
+        [
+         25,
+         19
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "14:30",
+       "motm": {
+        "ne": "सन्तोष रोका (बेनी भलिबल क्लब)",
+        "en": "Santosh Roka (Beni Volleyball Club)"
+       }
+      }
+     ],
+     [
+      {
+       "sa": 2,
+       "sb": 1,
+       "w": 0,
+       "sets": [
+        [
+         25,
+         23
+        ],
+        [
+         21,
+         25
+        ],
+        [
+         15,
+         13
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "16:00",
+       "motm": {
+        "ne": "अनिल थापा मगर (बबियाचौर भलिबल क्लब)",
+        "en": "Anil Thapa Magar (Babiyachaur VC)"
+       }
+      },
+      {
+       "sa": 1,
+       "sb": 1,
+       "sets": [
+        [
+         25,
+         21
+        ],
+        [
+         23,
+         25
+        ]
+       ],
+       "date": "2026-11-18",
+       "time": "17:30"
+      }
+     ],
+     [
+      {
+       "date": "2026-11-19",
+       "time": "14:00"
+      }
+     ]
+    ]
+   },
+   "views": 690,
+   "organizerId": "babiyachaur-youth-forum",
+   "createdAt": "2026-09-01T00:00:00.000Z",
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ३१,१११ र शिल्ड",
+      "en": "Rs 31,111 + shield"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. १५,५५५ र शिल्ड",
+      "en": "Rs 15,555 + shield"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "रु. ५,००० (प्रत्येक टिमलाई)",
+      "en": "Rs 5,000 (each team)"
+     }
+    },
+    {
+     "key": "bestSpiker",
+     "prize": {
+      "ne": "रु. २,००० र ट्रफी",
+      "en": "Rs 2,000 + trophy"
+     }
+    },
+    {
+     "key": "bestSetter",
+     "prize": {
+      "ne": "रु. २,००० र ट्रफी",
+      "en": "Rs 2,000 + trophy"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा रु. ५००",
+      "en": "Rs 500 each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     }
+    }
+   ],
+   "regDeadlineTime": "16:00",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600014"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846529222"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता नेपाल भलिबल संघका प्रचलित नियम तथा आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the Nepal Volleyball Association and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "सहभागी खेलाडीहरू म्याग्दी जिल्ला भित्रका हुनुपर्नेछ। आवश्यक कागजात सहित दर्ता गर्नुपर्नेछ।",
+     "en": "Players must be from Myagdi district and register with the required documents."
+    },
+    {
+     "ne": "खेल ३ सेटमध्ये २ सेट जित्ने आधारमा हुनेछ; निर्णायक तेस्रो सेट १५ अंकको हुनेछ।",
+     "en": "Matches are best of 3 sets; a deciding third set is played to 15 points."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the court 15 minutes before the match starts."
+    },
+    {
+     "ne": "तोकिएको समयभन्दा १५ मिनेटसम्म टोली उपस्थित नभएमा विपक्षी टोलीलाई विजयी घोषित गरिनेछ।",
+     "en": "A team that is 15 minutes late loses the match by walkover."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्रोटेस्ट गर्नुपरेमा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. २,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ।",
+     "en": "Protests must be made in writing within 15 minutes of the end of the match, with a Rs 2,000 protest fee."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "organizerId": "paschim-myagdi-darbang-youth-club",
+   "title": {
+    "ne": "८औं पश्चिम म्याग्दी 7A Side कप-२०८३",
+    "en": "8th Paschim Myagdi 7A Side Cup 2083"
+   },
+   "cat": "football",
+   "place": "darbang",
+   "start": "2026-10-24",
+   "end": "2026-10-28",
+   "regDeadline": "2026-10-23",
+   "regDeadlineTime": "16:00",
+   "time": "09:00",
+   "contact": "",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600013"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846536087"
+    }
+   ],
+   "entryFee": {
+    "ne": "रु. ११,००० (धरौटी नगद रु. ५,००० छुट्टै)",
+    "en": "Rs 11,000 (plus Rs 5,000 cash deposit)"
+   },
+   "desc": {
+    "ne": "आठौं पश्चिम म्याग्दी कप तथा जिल्ला स्तरीय पुरुष फुटबल प्रतियोगिता-२०८३ (७ A साइड)। २५ टोलीबीच नकआउट प्रतियोगिता।\n“स्वास्थ्यको लागि खेलकुद, राष्ट्रको लागि खेलकुद”",
+    "en": "8th Paschim Myagdi Cup and district-level men's football competition 2083 (7-a-side). A knockout tournament between 25 teams.\n“Sports for health, sports for the nation.”"
+   },
+   "sched": [
+    {
+     "ne": "कार्तिक ६, बेलुका ४:०० — उद्घाटन समारोह (सबै सहभागी टोलीका प्रतिनिधि समयमै उपस्थित हुनुपर्ने)",
+     "en": "Kartik 6 (23 Oct), 4:00 PM — Opening ceremony (representatives of every team must attend on time)"
+    },
+    {
+     "ne": "कार्तिक ७–८ — पहिलो चरण",
+     "en": "Kartik 7–8 (24–25 Oct) — First round"
+    },
+    {
+     "ne": "कार्तिक ८–९ — अन्तिम १६",
+     "en": "Kartik 8–9 (25–26 Oct) — Round of 16"
+    },
+    {
+     "ne": "कार्तिक १० — क्वार्टरफाइनल",
+     "en": "Kartik 10 (27 Oct) — Quarter-finals"
+    },
+    {
+     "ne": "कार्तिक ११ — सेमिफाइनल र फाइनल",
+     "en": "Kartik 11 (28 Oct) — Semi-finals and final"
+    }
+   ],
+   "rules": [
+    {
+     "ne": "प्रतियोगिता अखिल नेपाल फुटबल संघ (ANFA) का प्रचलित नियम तथा प्रतियोगिता आयोजक समितिले तोकेका नियमअनुसार सञ्चालन हुनेछ।",
+     "en": "The competition follows the current rules of the All Nepal Football Association (ANFA) and the rules set by the organizing committee."
+    },
+    {
+     "ne": "प्रत्येक टोलीले अधिकतम १० जना खेलाडी र २ जना कोच/अफिसियल दर्ता गर्न पाउनेछ।",
+     "en": "Each team may register up to 10 players and 2 coaches/officials."
+    },
+    {
+     "ne": "सहभागी खेलाडीहरू म्याग्दी जिल्ला भित्रका हुनुपर्नेछ। आवश्यक कागजात सहित दर्ता गर्नुपर्नेछ।",
+     "en": "Players must be from Myagdi district and register with the required documents."
+    },
+    {
+     "ne": "खेलाडी परिवर्तन (Substitution) प्रतियोगिताको नियमअनुसार हुनेछ।",
+     "en": "Substitutions follow the competition rules."
+    },
+    {
+     "ne": "खेल सुरु हुनुभन्दा १५ मिनेट अगाडि टोली मैदानमा उपस्थित भइसक्नुपर्नेछ।",
+     "en": "Teams must be at the ground 15 minutes before kick-off."
+    },
+    {
+     "ne": "खेलको अवधि २०-२० मिनेट (कुल ४० मिनेट) हुनेछ।",
+     "en": "Matches are two halves of 20 minutes (40 minutes in total)."
+    },
+    {
+     "ne": "निर्धारित समयमा खेल बराबरी भएमा सीधा टाइब्रेकर मार्फत विजेता निर्धारण गरिनेछ।",
+     "en": "If a match is level at full time, the winner is decided directly by a tie-breaker."
+    },
+    {
+     "ne": "खेल अवधिभर पहेंलो र रातो कार्ड सम्बन्धी नियम लागू हुनेछ।",
+     "en": "Yellow and red card rules apply throughout the match."
+    },
+    {
+     "ne": "प्रतियोगिताभर २ वटा पहेंलो कार्ड प्राप्त गर्ने खेलाडी अर्को खेलमा स्वत: निलम्बित हुनेछ।",
+     "en": "A player who receives 2 yellow cards during the competition is automatically suspended for the next match."
+    },
+    {
+     "ne": "रातो कार्ड प्राप्त गर्ने खेलाडी कम्तीमा एक खेल निलम्बित हुनेछ।",
+     "en": "A player who receives a red card is suspended for at least one match."
+    },
+    {
+     "ne": "कुनै टोलीले नक्कली वा अयोग्य खेलाडी खेलाएको प्रमाणित भएमा उक्त टोली प्रतियोगिताबाट निष्कासन गरिनेछ।",
+     "en": "A team proven to have fielded a fake or ineligible player is expelled from the competition."
+    },
+    {
+     "ne": "प्राकृतिक विपत्ति वा अन्य विशेष परिस्थितिमा प्रतियोगिताको तालिका परिवर्तन गर्ने अधिकार आयोजक समितिमा रहनेछ।",
+     "en": "In a natural disaster or other special circumstances, the organizing committee may change the schedule."
+    },
+    {
+     "ne": "पहेंलो कार्ड: खेलका क्रममा कुनै खेलाडीले पहेंलो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. २५०/- जरिवाना बुझाउनुपर्नेछ।",
+     "en": "Yellow card: the team pays a Rs 250 fine for each yellow card its players receive."
+    },
+    {
+     "ne": "रातो कार्ड: खेलका क्रममा कुनै खेलाडीले रातो कार्ड प्राप्त गरेमा सम्बन्धित टोलीले रु. ५००/- जरिवाना बुझाउनुपर्नेछ। साथै, उक्त खेलाडी कम्तीमा एक खेलका लागि निलम्बित हुनेछ।",
+     "en": "Red card: the team pays a Rs 500 fine, and the player is suspended for at least one match."
+    },
+    {
+     "ne": "प्रोटेस्ट (विरोध) सम्बन्धी व्यवस्था: खेलाडीको योग्यता वा खेलसम्बन्धी विषयमा प्रोटेस्ट गर्नुपरेमा खेल सुरु हुनुभन्दा अगाडि वा खेल समाप्त भएको १५ मिनेटभित्र लिखित निवेदनसहित रु. ३,०००/- प्रोटेस्ट शुल्क बुझाउनुपर्नेछ। तोकिएको समयपछि प्राप्त प्रोटेस्ट मान्य हुने छैन।",
+     "en": "Protests about a player's eligibility or a match must be made in writing before kick-off or within 15 minutes of the final whistle, with a Rs 3,000 protest fee. Late protests are not accepted."
+    }
+   ],
+   "teams": 25,
+   "squad": {
+    "side": 7,
+    "players": 10,
+    "managers": 2
+   },
+   "sponsors": [],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १,११,१११ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 1,11,111 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ७७,७७७ र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 77,777 + trophy, medals & certificates"
+     }
+    },
+    {
+     "key": "semis",
+     "prize": {
+      "ne": "रु. ११,००० (प्रत्येक टिमलाई)",
+      "en": "Rs 11,000 (each team)"
+     }
+    },
+    {
+     "key": "bestPlayer",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Aashish Thapa (Sirjansil Youth Club, Dharapani)",
+      "ne": "आशिष थापा (सिर्जनसिल युथ क्लब धारापानी)"
+     }
+    },
+    {
+     "key": "topScorer",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Sandesh Pun (Niskot Besi Youth Club 'B') — 7 goals",
+      "ne": "सन्देश पुन (निस्कोट बेसी युथ क्लब 'B') — ७ गोल"
+     }
+    },
+    {
+     "key": "bestGoalkeeper",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Ramesh Gurung (Sirjansil Youth Club, Dharapani)",
+      "ne": "रमेश गुरुङ (सिर्जनसिल युथ क्लब धारापानी)"
+     }
+    },
+    {
+     "key": "bestDefender",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Dinesh Rai (Niskot Besi Youth Club 'B')",
+      "ne": "दिनेश राई (निस्कोट बेसी युथ क्लब 'B')"
+     }
+    },
+    {
+     "key": "bestMidfielder",
+     "prize": {
+      "ne": "रु. ३,००० र ट्रफी",
+      "en": "Rs 3,000 + trophy"
+     },
+     "who": {
+      "en": "Sagar Shrestha (Himali Youth Club, Bim Dadagaun)",
+      "ne": "सागर श्रेष्ठ (हिमाली युवा क्लब विम डाडाँगाउँ)"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा रु. १,००० र ट्रफी",
+      "en": "Rs 1,000 + trophy each match from the quarter-finals"
+     }
+    },
+    {
+     "key": "fairPlay",
+     "prize": {
+      "ne": "रु. ११,००० र ट्रफी",
+      "en": "Rs 11,000 + trophy"
+     },
+     "who": {
+      "ne": "निस्कोट बेसी युथ क्लब निस्कोट 'A'",
+      "en": "Niskot Besi Youth Club, Niskot 'A'"
+     }
+    }
+   ],
+   "bracket": {
+    "teams": [
+     {
+      "ne": "नव सिर्जना युवा क्लब रुम्मा",
+      "en": "Nava Sirjana Youth Club, Rumma"
+     },
+     {
+      "ne": "साइनिङ युथ क्लब ढुनोट",
+      "en": "Shining Youth Club, Dhunot"
+     },
+     {
+      "ne": "पश्चिम म्याग्दी Yellow",
+      "en": "Paschim Myagdi Yellow"
+     },
+     {
+      "ne": "छहारी युथ क्लब फुलबारी",
+      "en": "Chhahari Youth Club, Phulbari"
+     },
+     {
+      "ne": "पश्चिम म्याग्दी 'A'",
+      "en": "Paschim Myagdi 'A'"
+     },
+     {
+      "ne": "सनसाइन युथ क्लब छिस्बाङ",
+      "en": "Sunshine Youth Club, Chhisbang"
+     },
+     {
+      "ne": "हिमाली युवा क्लब विम डाडाँगाउँ",
+      "en": "Himali Youth Club, Bim Dadagaun"
+     },
+     {
+      "ne": "मालिका युथ क्लब दुखुलेक",
+      "en": "Malika Youth Club, Dukhulek"
+     },
+     {
+      "ne": "मनसुन युथ क्लब चुत्रेनी",
+      "en": "Monsoon Youth Club, Chutreni"
+     },
+     {
+      "ne": "सिद्ध मर्स्याङडी युथ क्लब धारखर्क",
+      "en": "Siddha Marsyangdi Youth Club, Dharkharka"
+     },
+     {
+      "ne": "सिर्जनसिल युथ क्लब धारापानी",
+      "en": "Sirjansil Youth Club, Dharapani"
+     },
+     {
+      "ne": "निस्कोट बेसी युथ क्लब निस्कोट 'A'",
+      "en": "Niskot Besi Youth Club, Niskot 'A'"
+     },
+     {
+      "ne": "बौद्ध युथ क्लब बेनी",
+      "en": "Bauddha Youth Club, Beni"
+     },
+     {
+      "ne": "पश्चिम म्याग्दी जुनियर",
+      "en": "Paschim Myagdi Junior"
+     },
+     {
+      "ne": "म्याग्दी युथ क्लब पोखरा",
+      "en": "Myagdi Youth Club, Pokhara"
+     },
+     {
+      "ne": "निस्कोट बेसी युथ क्लब 'B'",
+      "en": "Niskot Besi Youth Club 'B'"
+     },
+     {
+      "ne": "हिराजित स्मृती युथ क्लब विम",
+      "en": "Hirajit Smriti Youth Club, Bim"
+     },
+     {
+      "ne": "मनसुन युथ क्लब चुक्रेनी 'B'",
+      "en": "Monsoon Youth Club, Chukreni 'B'"
+     },
+     {
+      "ne": "पश्चिम म्याग्दी 'B'",
+      "en": "Paschim Myagdi 'B'"
+     },
+     {
+      "ne": "विमबाङ युथ क्लब विम",
+      "en": "Bimbang Youth Club, Bim"
+     },
+     {
+      "ne": "एभरग्रिन युथ क्लब बेनी",
+      "en": "Evergreen Youth Club, Beni"
+     },
+     {
+      "ne": "दिच्याम युथ क्लब दिच्याम",
+      "en": "Dichyam Youth Club, Dichyam"
+     },
+     {
+      "ne": "पश्चिम म्याग्दी 'Blue'",
+      "en": "Paschim Myagdi 'Blue'"
+     },
+     {
+      "ne": "सुर्केमेला युथ क्लब",
+      "en": "Surkemela Youth Club"
+     },
+     {
+      "ne": "रिभर साइड बगरफाट",
+      "en": "River Side, Bagarphat"
+     }
+    ],
+    "slots": [
+     0,
+     null,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     null,
+     8,
+     9,
+     10,
+     11,
+     null,
+     12,
+     13,
+     null,
+     14,
+     15,
+     16,
+     17,
+     null,
+     18,
+     19,
+     null,
+     20,
+     21,
+     22,
+     23,
+     null,
+     24
+    ],
+    "res": [
+     [
+      {},
+      {
+       "date": "2026-10-24",
+       "time": "09:00",
+       "sa": 3,
+       "sb": 2,
+       "w": 0
+      },
+      {
+       "date": "2026-10-24",
+       "time": "10:30",
+       "sa": 1,
+       "sb": 3,
+       "w": 1
+      },
+      {
+       "date": "2026-10-24",
+       "time": "12:00",
+       "sa": 0,
+       "sb": 2,
+       "w": 1
+      },
+      {},
+      {
+       "date": "2026-10-24",
+       "time": "13:30",
+       "sa": 2,
+       "sb": 2,
+       "w": 1,
+       "note": {
+        "ne": "टाइब्रेकर ४–५",
+        "en": "Tie-breaker 4–5"
+       }
+      },
+      {
+       "date": "2026-10-24",
+       "time": "15:00",
+       "sa": 4,
+       "sb": 2,
+       "w": 0
+      },
+      {},
+      {},
+      {
+       "date": "2026-10-25",
+       "time": "09:00",
+       "sa": 1,
+       "sb": 3,
+       "w": 1
+      },
+      {
+       "date": "2026-10-25",
+       "time": "10:30",
+       "sa": 2,
+       "sb": 1,
+       "w": 0
+      },
+      {},
+      {},
+      {
+       "date": "2026-10-25",
+       "time": "12:00",
+       "sa": 3,
+       "sb": 1,
+       "w": 0
+      },
+      {
+       "date": "2026-10-25",
+       "time": "13:30",
+       "sa": 0,
+       "sb": 0,
+       "w": 1,
+       "note": {
+        "ne": "टाइब्रेकर ३–४",
+        "en": "Tie-breaker 3–4"
+       }
+      },
+      {}
+     ],
+     [
+      {
+       "date": "2026-10-25",
+       "time": "15:00",
+       "sa": 2,
+       "sb": 0,
+       "w": 0
+      },
+      {
+       "date": "2026-10-25",
+       "time": "16:30",
+       "sa": 1,
+       "sb": 4,
+       "w": 1
+      },
+      {
+       "date": "2026-10-26",
+       "time": "09:00",
+       "sa": 3,
+       "sb": 0,
+       "w": 0
+      },
+      {
+       "date": "2026-10-26",
+       "time": "10:30",
+       "sa": 4,
+       "sb": 2,
+       "w": 0
+      },
+      {
+       "date": "2026-10-26",
+       "time": "12:00",
+       "sa": 2,
+       "sb": 2,
+       "w": 1,
+       "note": {
+        "ne": "टाइब्रेकर ३–४",
+        "en": "Tie-breaker 3–4"
+       }
+      },
+      {
+       "date": "2026-10-26",
+       "time": "13:30",
+       "sa": 3,
+       "sb": 0,
+       "w": 0
+      },
+      {
+       "date": "2026-10-26",
+       "time": "15:00",
+       "sa": 3,
+       "sb": 3,
+       "w": 0,
+       "note": {
+        "ne": "टाइब्रेकर ५–३",
+        "en": "Tie-breaker 5–3"
+       }
+      },
+      {
+       "date": "2026-10-26",
+       "time": "16:30",
+       "sa": 1,
+       "sb": 3,
+       "w": 1
+      }
+     ],
+     [
+      {
+       "date": "2026-10-27",
+       "time": "10:00",
+       "sa": 1,
+       "sb": 2,
+       "w": 1,
+       "motm": {
+        "en": "Kiran Magar (Himali Youth Club, Bim Dadagaun)",
+        "ne": "किरण मगर (हिमाली युवा क्लब विम डाडाँगाउँ)"
+       }
+      },
+      {
+       "date": "2026-10-27",
+       "time": "11:30",
+       "sa": 2,
+       "sb": 2,
+       "w": 1,
+       "note": {
+        "ne": "टाइब्रेकर २–४",
+        "en": "Tie-breaker 2–4"
+       },
+       "motm": {
+        "en": "Kiran Magar (Sirjansil Youth Club, Dharapani)",
+        "ne": "किरण मगर (सिर्जनसिल युथ क्लब धारापानी)"
+       }
+      },
+      {
+       "date": "2026-10-27",
+       "time": "13:30",
+       "sa": 4,
+       "sb": 2,
+       "w": 0,
+       "motm": {
+        "en": "Bibek KC (Niskot Besi Youth Club 'B')",
+        "ne": "बिबेक केसी (निस्कोट बेसी युथ क्लब 'B')"
+       }
+      },
+      {
+       "date": "2026-10-27",
+       "time": "15:00",
+       "sa": 1,
+       "sb": 1,
+       "w": 0,
+       "note": {
+        "ne": "टाइब्रेकर ५–४",
+        "en": "Tie-breaker 5–4"
+       },
+       "motm": {
+        "en": "Dinesh Rai (Bimbang Youth Club, Bim)",
+        "ne": "दिनेश राई (विमबाङ युथ क्लब विम)"
+       }
+      }
+     ],
+     [
+      {
+       "date": "2026-10-28",
+       "time": "10:00",
+       "sa": 0,
+       "sb": 3,
+       "w": 1,
+       "motm": {
+        "en": "Sujan Rana (Sirjansil Youth Club, Dharapani)",
+        "ne": "सुजन राना (सिर्जनसिल युथ क्लब धारापानी)"
+       }
+      },
+      {
+       "date": "2026-10-28",
+       "time": "12:00",
+       "sa": 4,
+       "sb": 2,
+       "w": 0,
+       "motm": {
+        "en": "Ramesh Gurung (Niskot Besi Youth Club 'B')",
+        "ne": "रमेश गुरुङ (निस्कोट बेसी युथ क्लब 'B')"
+       }
+      }
+     ],
+     [
+      {
+       "date": "2026-10-28",
+       "time": "15:00",
+       "sa": 3,
+       "sb": 2,
+       "w": 0,
+       "motm": {
+        "en": "Prabin Tamang (Sirjansil Youth Club, Dharapani)",
+        "ne": "प्रबिन तामाङ (सिर्जनसिल युथ क्लब धारापानी)"
+       }
+      }
+     ]
+    ]
+   },
+   "views": 2417,
+   "createdAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+   "id": 16,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [
+    {
+     "ne": "पौष १५ — पुरुष फुटसल सुरु",
+     "en": "Poush 15 (30 Dec) — Men's futsal begins"
+    },
+    {
+     "ne": "पौष १७ — Individual तारो खेल",
+     "en": "Poush 17 (1 Jan) — Individual taro khel"
+    },
+    {
+     "ne": "पौष १८ — पुरुष भलिबल, तारो खेल र आमा समूह नृत्य प्रतियोगिता",
+     "en": "Poush 18 (2 Jan) — Men's volleyball, taro khel and mothers' group dance"
+    },
+    {
+     "ne": "पौष १८ — सांस्कृतिक कार्यक्रम (आमा समूह नृत्य)",
+     "en": "Poush 18 (2 Jan) — Cultural programme (mothers' group dance)"
+    },
+    {
+     "ne": "पौष २२ — छेलो, आमा समूह लठ्ठो र खुल्ला नृत्य प्रतियोगिता",
+     "en": "Poush 22 (6 Jan) — Chhelo, mothers' group latho and open dance competitions"
+    }
+   ],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ तथा विविध खेलकुद एवम् सांस्कृतिक कार्यक्रम",
+    "en": "8th Miteri Cup 2083 — Sports & Cultural Festival"
+   },
+   "cat": "mela",
+   "start": "2026-12-30",
+   "end": "2027-01-06",
+   "entryFee": {
+    "ne": "निःशुल्क प्रवेश",
+    "en": "Free entry"
+   },
+   "desc": {
+    "ne": "पौष १५ गतेदेखि आठौं मितेरी कप तथा विविध खेलकुद एवम् सांस्कृतिक कार्यक्रमको आयोजना गरिएको छ। मेलामा पाल्नुहुने सम्पूर्ण खेलप्रेमी, कलाप्रेमी, मेलाप्रेमी महानुभावहरूलाई हार्दिक निमन्त्रणा।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "The 8th Miteri Cup with sports and cultural programmes runs from Poush 15. Every sports, arts and mela lover is warmly invited.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   }
+  },
+  {
+   "id": 17,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — पुरुष फुटसल",
+    "en": "8th Miteri Cup 2083 — Men's Futsal"
+   },
+   "cat": "football",
+   "start": "2026-12-30",
+   "end": "2027-01-06",
+   "regDeadline": "2026-12-29",
+   "entryFee": {
+    "ne": "रु. १०,००० (प्रति टोली; धरौटी रु. २,००० छुट्टै)",
+    "en": "Rs 10,000 per team (plus Rs 2,000 deposit)"
+   },
+   "squad": {
+    "side": 5,
+    "players": 8,
+    "managers": 2
+   },
+   "desc": {
+    "ne": "गाउँ स्तरीय पुरुष फुटसल प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Village-level men's futsal competition.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "पुरुष फुटसल गाउँ स्तरीय खेलाइनेछ।",
+     "en": "Men's futsal is a village-level competition."
+    },
+    {
+     "ne": "८ जना खेलाडी, १ जना टिम कोच र १ जना टिम म्यानेजर गरी १० जनाको नाम दर्ता गर्नुपर्नेछ।",
+     "en": "Register 10 names: 8 players, 1 team coach and 1 team manager."
+    },
+    {
+     "ne": "क्वार्टरफाइनलबाट म्यान अफ द म्याचको व्यवस्था छ।",
+     "en": "Man of the match is awarded from the quarter-finals."
+    },
+    {
+     "ne": "पुरुष फुटसलमा रु. २,००० धरौटी राख्नुपर्नेछ।",
+     "en": "Men's futsal teams must leave a Rs 2,000 deposit."
+    },
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १,०५,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 1,05,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ६०,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 60,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "motm",
+     "prize": {
+      "ne": "क्वार्टरफाइनलदेखि प्रत्येक खेलमा",
+      "en": "Each match from the quarter-finals"
+     }
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — पुरुष भलिबल",
+    "en": "8th Miteri Cup 2083 — Men's Volleyball"
+   },
+   "cat": "volleyball",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "regDeadline": "2027-01-01",
+   "entryFee": {
+    "ne": "रु. १०,००० (प्रति टोली)",
+    "en": "Rs 10,000 per team"
+   },
+   "squad": {
+    "side": 6,
+    "players": 10,
+    "managers": 2
+   },
+   "desc": {
+    "ne": "वडा स्तरीय पुरुष भलिबल प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Ward-level men's volleyball competition.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "पुरुष भलिबल वडा स्तरीय खेलाइनेछ।",
+     "en": "Men's volleyball is a ward-level competition."
+    },
+    {
+     "ne": "१० जना खेलाडी, १ जना टिम कोच र १ जना टिम म्यानेजर गरी १२ जनाको नाम दर्ता गर्नुपर्नेछ।",
+     "en": "Register 12 names: 10 players, 1 team coach and 1 team manager."
+    },
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १,०५,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 1,05,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ६०,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 60,000 + trophy, medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — तारो खेल",
+    "en": "8th Miteri Cup 2083 — Taro Khel"
+   },
+   "cat": "taro",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "regDeadline": "2027-01-01",
+   "entryFee": {
+    "ne": "रु. ८,०००",
+    "en": "Rs 8,000"
+   },
+   "desc": {
+    "ne": "गाउँ स्तरीय तारो खेल (२१ दोर)।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Village-level taro khel (21 rounds).\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "तारो खेल २१ दोरको हुनेछ।",
+     "en": "Taro khel is played over 21 rounds."
+    },
+    {
+     "ne": "तारो खेल गाउँ स्तरीय खेलाइनेछ।",
+     "en": "Taro khel is a village-level competition."
+    },
+    {
+     "ne": "धनुष साधा हुनुपर्नेछ र तिरमा मात्र नक राख्न पाइनेछ।",
+     "en": "Bows must be plain; only arrows may have a nock."
+    },
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १,०५,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 1,05,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ५५,५०० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 55,500 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ३५,५०० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 35,500 + trophy, medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — Individual तारो खेल",
+    "en": "8th Miteri Cup 2083 — Individual Taro Khel"
+   },
+   "cat": "taro",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "regDeadline": "2026-12-31",
+   "entryFee": {
+    "ne": "रु. १,५०० (प्रति खेलाडी)",
+    "en": "Rs 1,500 per player"
+   },
+   "desc": {
+    "ne": "व्यक्तिगत तारो खेल प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Individual taro khel competition.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "धनुष साधा हुनुपर्नेछ र तिरमा मात्र नक राख्न पाइनेछ।",
+     "en": "Bows must be plain; only arrows may have a nock."
+    },
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 15,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. १०,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 10,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 5,000 + medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — आमा समूह नृत्य प्रतियोगिता",
+    "en": "8th Miteri Cup 2083 — Mothers' Group Dance Competition"
+   },
+   "cat": "dance",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "regDeadline": "2027-01-01",
+   "entryFee": {
+    "ne": "रु. १,००० (प्रति समूह)",
+    "en": "Rs 1,000 per group"
+   },
+   "desc": {
+    "ne": "आमा समूहहरूबीच नृत्य प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Dance competition between mothers' groups.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. २०,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 20,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. १५,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 15,000 + trophy, medal & certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. १०,००० र ट्रफी, मेडल, प्रमाण-पत्र",
+      "en": "Rs 10,000 + trophy, medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — खुल्ला नृत्य प्रतियोगिता",
+    "en": "8th Miteri Cup 2083 — Open Dance Competition"
+   },
+   "cat": "dance",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "regDeadline": "2027-01-05",
+   "entryFee": {
+    "ne": "रु. १,०००",
+    "en": "Rs 1,000"
+   },
+   "desc": {
+    "ne": "खुल्ला नृत्य प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Open dance competition.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "गीतको व्यवस्था र भेषभूषा अनुसारको पोशाक आफैंले व्यवस्था गर्नुपर्नेछ।",
+     "en": "Bring your own music and costumes to suit the dance."
+    },
+    {
+     "ne": "जजहरूको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "The judges' decision is final."
+    },
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 15,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ८,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 8,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 5,000 + medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — छेलो प्रतियोगिता",
+    "en": "8th Miteri Cup 2083 — Chhelo Competition"
+   },
+   "cat": "cultural",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "regDeadline": "2027-01-05",
+   "entryFee": {
+    "ne": "रु. १,०००",
+    "en": "Rs 1,000"
+   },
+   "desc": {
+    "ne": "परम्परागत छेलो प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Traditional chhelo competition.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १०,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 10,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 5,000 + medal & certificate"
+     }
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "organizerId": "miteri-youth-club-dukhubesi",
+   "place": "dukhubesi",
+   "time": "10:00",
+   "contact": "9857600015",
+   "contacts": [
+    {
+     "role": {
+      "ne": "क्लब अध्यक्ष",
+      "en": "Club president"
+     },
+     "phone": "9857600015"
+    },
+    {
+     "role": {
+      "ne": "क्लब सचिव",
+      "en": "Club secretary"
+     },
+     "phone": "9846530595"
+    },
+    {
+     "role": {
+      "ne": "खेलकुद संयोजक",
+      "en": "Sports coordinator"
+     },
+     "phone": "9846531968"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846533341"
+    },
+    {
+     "role": {
+      "ne": "आर्थिक संयोजक",
+      "en": "Finance coordinators"
+     },
+     "phone": "9846534714"
+    }
+   ],
+   "sponsors": [
+    {
+     "ne": "जनहित आमा समूह (सह-आयोजक)",
+     "en": "Janahit Mothers' Group (co-organizer)"
+    }
+   ],
+   "views": 0,
+   "createdAt": "2026-12-09T00:00:00.000Z",
+   "teams": 0,
+   "sched": [],
+   "title": {
+    "ne": "८औं मितेरी कप-२०८३ — आमा समूह लठ्ठो प्रतियोगिता",
+    "en": "8th Miteri Cup 2083 — Mothers' Group Latho Competition"
+   },
+   "cat": "cultural",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "regDeadline": "2027-01-05",
+   "entryFee": {
+    "ne": "रु. १,०००",
+    "en": "Rs 1,000"
+   },
+   "desc": {
+    "ne": "आमा समूहहरूबीच लठ्ठो प्रतियोगिता।\nआयोजक: मितेरी युवा क्लब, मालिका गाउँपालिका-६, दुखुबेसी, म्याग्दी। सह-आयोजक: जनहित आमा समूह।\n“खेल स्वास्थ्यको लागि, खेलाडी राष्ट्रको लागि”",
+    "en": "Latho competition between mothers' groups.\nOrganizer: Miteri Youth Club, Malika Rural Municipality-6, Dukhubesi, Myagdi. Co-organizer: Janahit Mothers' Group.\n“Sport for health, players for the nation.”"
+   },
+   "rules": [
+    {
+     "ne": "खेलहरू पोल र टिटी सिस्टम अनुसार खेलाइनेछ।",
+     "en": "Games are played by draw (pool) and tie-sheet system."
+    },
+    {
+     "ne": "खेलमा विवाद आएमा आयोजक र अफिसियलको निर्णय नै अन्तिम निर्णय हुनेछ।",
+     "en": "In any dispute, the decision of the organizers and officials is final."
+    },
+    {
+     "ne": "खेलाडी आयोजकले तोकेको समयभित्र उपस्थित हुनुपर्नेछ।",
+     "en": "Players must be present within the time set by the organizers."
+    },
+    {
+     "ne": "कुनै खेलमा उजुरी (पोटास) हाल्नुपरेमा खेल सकिएको ३० मिनेटभित्र रु. ५,००० दस्तुरसहित आयोजकलाई बुझाउनुपर्नेछ।",
+     "en": "Any protest must be lodged with the organizers within 30 minutes of the game ending, with a Rs 5,000 fee."
+    },
+    {
+     "ne": "सबै खेलमा विधागत पुरस्कार हुनेछ।",
+     "en": "Every game has category awards."
+    },
+    {
+     "ne": "खेलमा प्रवेश गर्नुभन्दा पहिले दर्ता शुल्क बुझाएर मात्र प्रवेश गर्नुपर्नेछ।",
+     "en": "The registration fee must be paid before taking part."
+    },
+    {
+     "ne": "खेलमा रातो कार्ड पाएमा रु. ५०० र पहेंलो कार्ड पाएमा रु. २५० लाग्नेछ; रातो कार्ड पाएमा कुनै एक खेलमा समावेश हुन पाइने छैन।",
+     "en": "Red card: Rs 500 fine; yellow card: Rs 250. A red card also means a one-match ban."
+    }
+   ],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १०,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 10,000 + medal & certificate"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ५,०००, मेडल र प्रमाण-पत्र",
+      "en": "Rs 5,000 + medal & certificate"
+     }
+    }
+   ]
+  }
+ ],
+ "organizers": [
+  {
+   "id": "beni-municipality",
+   "name": {
+    "en": "Beni Municipality",
+    "ne": "बेनी नगरपालिका"
+   },
+   "phone": "9857600001",
+   "verified": true,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "myagdi-football-association",
+   "name": {
+    "en": "Myagdi Football Association",
+    "ne": "म्याग्दी फुटबल संघ"
+   },
+   "phone": "9857600002",
+   "verified": true,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "rakhu-youth-club",
+   "name": {
+    "en": "Rakhu Youth Club",
+    "ne": "राखु युवा क्लब"
+   },
+   "phone": "9857600003",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "magar-association-myagdi",
+   "name": {
+    "en": "Magar Association, Myagdi",
+    "ne": "मगर संघ, म्याग्दी"
+   },
+   "phone": "9857600004",
+   "verified": true,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "tatopani-tourism-committee",
+   "name": {
+    "en": "Tatopani Tourism Committee",
+    "ne": "तातोपानी पर्यटन समिति"
+   },
+   "phone": "9857600005",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "babiyachaur-youth-forum",
+   "name": {
+    "en": "Babiyachaur Youth Forum",
+    "ne": "बबियाचौर युवा मञ्च"
+   },
+   "phone": "9857600006",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "education-development-coordination-unit-myagdi",
+   "name": {
+    "en": "Education Development & Coordination Unit, Myagdi",
+    "ne": "शिक्षा विकास तथा समन्वय इकाइ, म्याग्दी"
+   },
+   "phone": "9857600008",
+   "verified": true,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "takam-mothers-group",
+   "name": {
+    "en": "Takam Mothers' Group",
+    "ne": "ताकम आमा समूह"
+   },
+   "phone": "9857600009",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "galeshwor-dham-management-committee",
+   "name": {
+    "en": "Galeshwor Dham Management Committee",
+    "ne": "गलेश्वर धाम व्यवस्थापन समिति"
+   },
+   "phone": "9857600007",
+   "verified": true,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "darbang-fc",
+   "name": {
+    "en": "Darbang FC",
+    "ne": "दरबाङ एफसी"
+   },
+   "phone": "9857600010",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "arthunge-ward-office",
+   "name": {
+    "en": "Arthunge Ward Office",
+    "ne": "अर्थुङ्गे वडा कार्यालय"
+   },
+   "phone": "9857600012",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "beni-youth-club",
+   "name": {
+    "en": "Beni Youth Club",
+    "ne": "बेनी युवा क्लब"
+   },
+   "phone": "9857600011",
+   "verified": false,
+   "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+   "id": "paschim-myagdi-darbang-youth-club",
+   "name": {
+    "ne": "पश्चिम म्याग्दी दरबाङ युथ क्लब",
+    "en": "Paschim Myagdi Darbang Youth Club"
+   },
+   "phone": "9857600013",
+   "verified": true,
+   "createdAt": "2026-09-20T00:00:00.000Z"
+  },
+  {
+   "id": "miteri-youth-club-dukhubesi",
+   "name": {
+    "ne": "मितेरी युवा क्लब",
+    "en": "Miteri Youth Club"
+   },
+   "phone": "9857600015",
+   "verified": true,
+   "createdAt": "2026-12-09T00:00:00.000Z"
+  }
+ ],
+ "ads": [
+  {
+   "id": 1,
+   "biz": {
+    "en": "Dhaulagiri Sports, Beni",
+    "ne": "धौलागिरि स्पोर्ट्स, बेनी"
+   },
+   "tag": {
+    "en": "Tournament discounts on footballs, volleyballs and jerseys",
+    "ne": "फुटबल, भलिबल र जर्सीमा प्रतियोगिता विशेष छुट"
+   },
+   "phone": "9857611111",
+   "link": "",
+   "places": [
+    "home",
+    "list"
+   ],
+   "active": true,
+   "color": "#1f7a4d",
+   "views": 5400,
+   "clicks": 182
+  },
+  {
+   "id": 2,
+   "biz": {
+    "en": "Tatopani Riverside Lodge",
+    "ne": "तातोपानी रिभरसाइड लज"
+   },
+   "tag": {
+    "en": "Special rates on rooms and meals during the mela",
+    "ne": "मेला अवधिभर बास र खानामा विशेष छुट"
+   },
+   "phone": "9857622222",
+   "link": "",
+   "places": [
+    "home",
+    "side"
+   ],
+   "active": true,
+   "color": "#1d5fbf",
+   "views": 4100,
+   "clicks": 96
+  },
+  {
+   "id": 3,
+   "biz": {
+    "en": "Myagdi Hill Honey",
+    "ne": "म्याग्दी पहाडी मह"
+   },
+   "tag": {
+    "en": "Pure hill honey from Myagdi — now delivered to your door",
+    "ne": "म्याग्दीको शुद्ध पहाडी मह, अब घरमै डेलिभरी"
+   },
+   "phone": "9857633333",
+   "link": "",
+   "places": [
+    "home",
+    "list"
+   ],
+   "active": true,
+   "color": "#c07a12",
+   "views": 3200,
+   "clicks": 71
+  },
+  {
+   "id": 4,
+   "biz": {
+    "en": "Beni Digital Print",
+    "ne": "बेनी डिजिटल प्रिन्ट"
+   },
+   "tag": {
+    "en": "Banners, flex and jersey printing — same day",
+    "ne": "ब्यानर, फ्लेक्स र जर्सी प्रिन्ट — एकै दिनमा"
+   },
+   "phone": "9857644444",
+   "link": "",
+   "places": [
+    "list",
+    "side"
+   ],
+   "active": true,
+   "color": "#b3261e",
+   "views": 2600,
+   "clicks": 58
+  }
+ ],
+ "places": {
+  "beni": {
+   "en": "Beni",
+   "ne": "बेनी"
+  },
+  "galeshwor": {
+   "en": "Galeshwor",
+   "ne": "गलेश्वर"
+  },
+  "tatopani": {
+   "en": "Tatopani",
+   "ne": "तातोपानी"
+  },
+  "darbang": {
+   "en": "Darbang",
+   "ne": "दरबाङ"
+  },
+  "rakhu": {
+   "en": "Rakhu",
+   "ne": "राखु"
+  },
+  "babiyachaur": {
+   "en": "Babiyachaur",
+   "ne": "बबियाचौर"
+  },
+  "dana": {
+   "en": "Dana",
+   "ne": "दाना"
+  },
+  "mangala": {
+   "en": "Mangala",
+   "ne": "मंगला"
+  },
+  "arthunge": {
+   "en": "Arthunge",
+   "ne": "अर्थुङ्गे"
+  },
+  "takam": {
+   "en": "Takam",
+   "ne": "ताकम"
+  },
+  "jaljala": {
+   "en": "Jaljala",
+   "ne": "जलजला"
+  },
+  "dukhubesi": {
+   "ne": "दुखुबेसी, मालिका",
+   "en": "Dukhubesi, Malika"
+  }
+ },
+ "nextEventId": 25,
+ "nextAdId": 5
+}
