@@ -1,0 +1,46 @@
+import { DashTabs } from "@/components/dash-tabs";
+import { Icon } from "@/components/icon";
+import { Button } from "@/components/ui/button";
+import { logout } from "@/lib/actions";
+import { getLang, requireSession } from "@/lib/auth";
+import { getData } from "@/lib/db";
+import { L, t } from "@/lib/i18n";
+
+export const metadata = { robots: { index: false } };
+
+export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
+  const s = await requireSession();
+  const lang = await getLang();
+  const d = await getData();
+  const org = s.role === "org" ? d.organizers.find((o) => o.id === s.orgId) : null;
+  const tabs = [
+    { href: "/dashboard", label: t(lang, "tabOverview") },
+    { href: "/dashboard/events", label: t(lang, "tabEvents") },
+    ...(s.role === "admin"
+      ? [
+          { href: "/dashboard/ads", label: t(lang, "tabAds") },
+          { href: "/dashboard/organizers", label: t(lang, "tabOrgs") },
+        ]
+      : []),
+  ];
+  return (
+    <div className="container-page py-8">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="flex items-center gap-2 text-2xl font-extrabold text-secondary md:text-3xl">
+            {org ? L(org.name, lang) : t(lang, "adminTitle")}
+            {org?.verified ? <Icon name="verified" className="size-6 text-verified" /> : null}
+          </h1>
+          <p className="text-muted-foreground">{s.role === "admin" ? t(lang, "adminSub") : t(lang, "orgDashSub")}</p>
+        </div>
+        <form action={logout}>
+          <Button variant="outline" size="sm">
+            {t(lang, "logout")}
+          </Button>
+        </form>
+      </div>
+      <DashTabs tabs={tabs} />
+      <div className="mt-6">{children}</div>
+    </div>
+  );
+}
