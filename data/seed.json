@@ -4811,5 +4811,16 @@
   }
  },
  "nextEventId": 30,
- "nextAdId": 5
+ "nextAdId": 5,
+ "staff": [
+  {
+   "phone": "9800000001",
+   "role": "editor",
+   "name": {
+    "ne": "नमुना सम्पादक",
+    "en": "Sample editor"
+   },
+   "addedAt": "2026-12-09T00:00:00.000Z"
+  }
+ ]
 }
