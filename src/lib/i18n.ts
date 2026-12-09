@@ -8,7 +8,8 @@ const ne = {
   navCal: "खेल तालिका",
   navTie: "टाइ सिट",
   navResults: "नतिजा",
-  navManage: "आयोजक",
+  navLogin: "लगइन",
+  navDash: "ड्यासबोर्ड",
   langSwitch: "English",
   todayIs: "आज",
 
@@ -154,8 +155,8 @@ const ne = {
   footCopy: "© २०८३ खेलकुद म्याग्दी",
 
   /* Login */
-  loginTitle: "आयोजक लगइन",
-  loginSub: "आफ्ना कार्यक्रम, टाइ सिट र प्रायोजक रिपोर्ट व्यवस्थापन गर्न लगइन गर्नुहोस्।",
+  loginTitle: "लगइन",
+  loginSub: "मोबाइल नम्बर र एक पटकको कोडबाट लगइन गर्नुहोस्। आयोजक, सम्पादक र प्रशासक सबैका लागि।",
   phone: "मोबाइल नम्बर",
   sendCode: "कोड पठाउनुहोस्",
   code: "६ अङ्कको कोड",
@@ -365,7 +366,8 @@ const en: Dict = {
   navCal: "Calendar",
   navTie: "Tie sheets",
   navResults: "Results",
-  navManage: "Organizers",
+  navLogin: "Log in",
+  navDash: "Dashboard",
   langSwitch: "नेपाली",
   todayIs: "Today",
 
@@ -510,8 +512,8 @@ const en: Dict = {
   footAdvertise: "Advertise with us",
   footCopy: "© 2026 Khelkud Myagdi",
 
-  loginTitle: "Organizer login",
-  loginSub: "Log in to manage your events, tie sheets and sponsor reports.",
+  loginTitle: "Log in",
+  loginSub: "Log in with your mobile number and a one-time code. For organizers, editors and admins.",
   phone: "Mobile number",
   sendCode: "Send code",
   code: "6-digit code",

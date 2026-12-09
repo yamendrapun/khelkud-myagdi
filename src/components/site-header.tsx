@@ -41,8 +41,8 @@ export function SiteHeader({ lang, loggedIn }: { lang: Lang; loggedIn: boolean }
             href={loggedIn ? "/dashboard" : "/login"}
             className="inline-flex h-9 items-center gap-1.5 rounded-md bg-secondary px-3 text-sm font-semibold text-white hover:bg-secondary/90"
           >
-            <Icon name="users" />
-            <span className="hidden sm:inline">{t(lang, "navManage")}</span>
+            <Icon name={loggedIn ? "grid" : "login"} />
+            <span className="sr-only sm:not-sr-only">{t(lang, loggedIn ? "navDash" : "navLogin")}</span>
           </Link>
         </div>
       </div>

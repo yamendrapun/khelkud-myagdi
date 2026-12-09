@@ -73,7 +73,7 @@ Open http://localhost:3000.
 
 ### Try the dashboard
 
-1. Click **Organizers** (top right).
+1. Click **Log in** (top right).
 2. In demo mode the login page lists sample accounts and shows the one-time code on screen.
    - **Admin** `9800000000`: everything, including ads and the Team tab
    - **Editor** `9800000001`: edit any event and verify organizers

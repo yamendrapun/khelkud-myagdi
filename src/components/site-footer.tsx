@@ -45,7 +45,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           <Link href="/results" className="hover:text-white">{t(lang, "navResults")}</Link>
         </nav>
         <nav className="grid content-start gap-2 text-sm">
-          <Link href="/login" className="hover:text-white">{t(lang, "navManage")}</Link>
+          <Link href="/login" className="hover:text-white">{t(lang, "navLogin")}</Link>
           <Link href="/login" className="hover:text-white">{t(lang, "addEvent")}</Link>
           <a href="mailto:ads@example.com" className="hover:text-white">{t(lang, "footAdvertise")}</a>
         </nav>
