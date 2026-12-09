@@ -1,5 +1,7 @@
 # Khelkud Myagdi (खेलकुद म्याग्दी)
 
+[![CI](https://github.com/yamendrapun/khelkud-myagdi/actions/workflows/ci.yml/badge.svg)](https://github.com/yamendrapun/khelkud-myagdi/actions/workflows/ci.yml)
+
 A bilingual (Nepali / English) listings site for **melas, sports tournaments and cultural events** in Myagdi district, Nepal. Visitors can see what's on, when (in the Nepali Bikram Sambat calendar), live tie sheets and results. Organizers log in with their phone number to publish events, run knockout brackets and record prizes.
 
 Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-style components, in TypeScript.
