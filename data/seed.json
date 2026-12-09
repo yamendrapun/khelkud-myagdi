@@ -4050,6 +4050,486 @@
      }
     }
    ]
+  },
+  {
+   "id": 25,
+   "title": {
+    "ne": "दसैँ कप फुटबल प्रतियोगिता २०८२",
+    "en": "Dashain Cup Football 2082"
+   },
+   "cat": "football",
+   "place": "darbang",
+   "start": "2025-09-27",
+   "end": "2025-10-01",
+   "regDeadline": "2025-09-20",
+   "time": "13:00",
+   "organizerId": "darbang-fc",
+   "contact": "9857600010",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600010"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846525103"
+    }
+   ],
+   "entryFee": {
+    "ne": "रु. ५,०००",
+    "en": "Rs 5,000"
+   },
+   "teams": 4,
+   "squad": {
+    "side": 7,
+    "players": 10,
+    "managers": 2
+   },
+   "desc": {
+    "ne": "गत वर्षको दसैँ कप। चार टोलीबीच नकआउट प्रतियोगिता।",
+    "en": "Last year's Dashain Cup: a knockout between four teams."
+   },
+   "sched": [
+    {
+     "ne": "असोज ११ — सेमिफाइनल",
+     "en": "Asoj 11 (27 Sep) — Semi-finals"
+    },
+    {
+     "ne": "असोज १५ — फाइनल",
+     "en": "Asoj 15 (1 Oct) — Final"
+    }
+   ],
+   "bracket": {
+    "teams": [
+     {
+      "ne": "दरबाङ एफसी",
+      "en": "Darbang FC"
+     },
+     {
+      "ne": "बेनी युनाइटेड",
+      "en": "Beni United"
+     },
+     {
+      "ne": "राखु टाइगर्स",
+      "en": "Rakhu Tigers"
+     },
+     {
+      "ne": "तातोपानी स्टार",
+      "en": "Tatopani Star"
+     }
+    ],
+    "slots": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "res": [
+     [
+      {
+       "date": "2025-09-27",
+       "time": "13:00",
+       "sa": 2,
+       "sb": 1,
+       "w": 0
+      },
+      {
+       "date": "2025-09-28",
+       "time": "13:00",
+       "sa": 0,
+       "sb": 1,
+       "w": 1
+      }
+     ],
+     [
+      {
+       "date": "2025-10-01",
+       "time": "14:00",
+       "sa": 3,
+       "sb": 1,
+       "w": 0
+      }
+     ]
+    ]
+   },
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ५१,१११ र ट्रफी",
+      "en": "Rs 51,111 + trophy"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. २५,५५५ र ट्रफी",
+      "en": "Rs 25,555 + trophy"
+     }
+    },
+    {
+     "key": "topScorer",
+     "prize": {
+      "ne": "रु. २,००० र ट्रफी",
+      "en": "Rs 2,000 + trophy"
+     },
+     "who": {
+      "ne": "दीपक शेरचन (दरबाङ एफसी) — ४ गोल",
+      "en": "Dipak Sherchan (Darbang FC) — 4 goals"
+     }
+    }
+   ],
+   "views": 1840,
+   "createdAt": "2025-09-01T00:00:00.000Z"
+  },
+  {
+   "id": 26,
+   "title": {
+    "ne": "तिहार देउसी–भैलो प्रतियोगिता २०८२",
+    "en": "Tihar Deusi-Bhailo Competition 2082"
+   },
+   "cat": "dance",
+   "place": "beni",
+   "start": "2025-10-21",
+   "end": "2025-10-21",
+   "regDeadline": "2025-10-17",
+   "time": "18:00",
+   "organizerId": "beni-youth-club",
+   "contact": "9857600011",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600011"
+    },
+    {
+     "role": {
+      "ne": "कार्यक्रम संयोजक",
+      "en": "Program coordinator"
+     },
+     "phone": "9846527849"
+    }
+   ],
+   "entryFee": {
+    "ne": "प्रति समूह रु. ५००",
+    "en": "Rs 500 per group"
+   },
+   "teams": 11,
+   "desc": {
+    "ne": "गत वर्षको देउसी–भैलो प्रतियोगिता।",
+    "en": "Last year's Deusi-Bhailo competition."
+   },
+   "sched": [],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. २१,१११ र ट्रफी",
+      "en": "Rs 21,111 + trophy"
+     },
+     "who": {
+      "ne": "जलजला टोली",
+      "en": "Jaljala Group"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ११,१११",
+      "en": "Rs 11,111"
+     },
+     "who": {
+      "ne": "वडा नं. ४ समूह",
+      "en": "Ward 4 Group"
+     }
+    },
+    {
+     "key": "third",
+     "prize": {
+      "ne": "रु. ५,५५५",
+      "en": "Rs 5,555"
+     },
+     "who": {
+      "ne": "वडा नं. २ समूह",
+      "en": "Ward 2 Group"
+     }
+    }
+   ],
+   "views": 980,
+   "createdAt": "2025-09-01T00:00:00.000Z"
+  },
+  {
+   "id": 27,
+   "title": {
+    "ne": "अर्थुङ्गे तारो खेल २०८२",
+    "en": "Arthunge Taro Khel 2082"
+   },
+   "cat": "taro",
+   "place": "arthunge",
+   "start": "2025-11-05",
+   "end": "2025-11-05",
+   "regDeadline": "2025-11-01",
+   "time": "11:00",
+   "organizerId": "arthunge-ward-office",
+   "contact": "9857600012",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600012"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846526476"
+    }
+   ],
+   "entryFee": {
+    "ne": "प्रति खेलाडी रु. ३००",
+    "en": "Rs 300 per player"
+   },
+   "teams": 32,
+   "desc": {
+    "ne": "गत वर्षको परम्परागत तारो खेल।",
+    "en": "Last year's traditional taro khel."
+   },
+   "sched": [],
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. १५,५५५ र खसी",
+      "en": "Rs 15,555 + a goat"
+     },
+     "who": {
+      "ne": "हरि छन्त्याल — ९/१०",
+      "en": "Hari Chhantyal — 9/10"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ७,७७७",
+      "en": "Rs 7,777"
+     },
+     "who": {
+      "ne": "मीन कुमारी गर्बुजा — ८/१०",
+      "en": "Min Kumari Garbuja — 8/10"
+     }
+    }
+   ],
+   "views": 520,
+   "createdAt": "2025-09-01T00:00:00.000Z"
+  },
+  {
+   "id": 28,
+   "title": {
+    "ne": "राखु खुला भलिबल प्रतियोगिता २०८२",
+    "en": "Rakhu Open Volleyball 2082"
+   },
+   "cat": "volleyball",
+   "place": "rakhu",
+   "start": "2025-11-25",
+   "end": "2025-11-27",
+   "regDeadline": "2025-11-22",
+   "time": "10:00",
+   "organizerId": "rakhu-youth-club",
+   "contact": "9857600003",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600003"
+    },
+    {
+     "role": {
+      "ne": "खेल संयोजक",
+      "en": "Game coordinator"
+     },
+     "phone": "9846514119"
+    }
+   ],
+   "entryFee": {
+    "ne": "रु. ३,०००",
+    "en": "Rs 3,000"
+   },
+   "teams": 4,
+   "squad": {
+    "side": 6,
+    "players": 10,
+    "managers": 2
+   },
+   "desc": {
+    "ne": "गत वर्षको राखु खुला भलिबल।",
+    "en": "Last year's Rakhu Open Volleyball."
+   },
+   "sched": [],
+   "bracket": {
+    "teams": [
+     {
+      "ne": "राखु भलिबल क्लब",
+      "en": "Rakhu Volleyball Club"
+     },
+     {
+      "ne": "मंगला स्पाइकर्स",
+      "en": "Mangala Spikers"
+     },
+     {
+      "ne": "बबियाचौर भीसी",
+      "en": "Babiyachaur VC"
+     },
+     {
+      "ne": "बेनी भलिबल क्लब",
+      "en": "Beni Volleyball Club"
+     }
+    ],
+    "slots": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "bestOf": 3,
+    "res": [
+     [
+      {
+       "date": "2025-11-25",
+       "time": "10:00",
+       "sets": [
+        [
+         25,
+         20
+        ],
+        [
+         25,
+         22
+        ]
+       ],
+       "sa": 2,
+       "sb": 0,
+       "w": 0
+      },
+      {
+       "date": "2025-11-26",
+       "time": "10:00",
+       "sets": [
+        [
+         22,
+         25
+        ],
+        [
+         25,
+         23
+        ],
+        [
+         13,
+         15
+        ]
+       ],
+       "sa": 1,
+       "sb": 2,
+       "w": 1
+      }
+     ],
+     [
+      {
+       "date": "2025-11-27",
+       "time": "14:00",
+       "sets": [
+        [
+         25,
+         21
+        ],
+        [
+         23,
+         25
+        ],
+        [
+         15,
+         12
+        ]
+       ],
+       "sa": 2,
+       "sb": 1,
+       "w": 0
+      }
+     ]
+    ]
+   },
+   "awards": [
+    {
+     "key": "first",
+     "prize": {
+      "ne": "रु. ५१,१११ र शिल्ड",
+      "en": "Rs 51,111 + shield"
+     }
+    },
+    {
+     "key": "second",
+     "prize": {
+      "ne": "रु. ३१,१११ र शिल्ड",
+      "en": "Rs 31,111 + shield"
+     }
+    }
+   ],
+   "views": 760,
+   "createdAt": "2025-09-01T00:00:00.000Z"
+  },
+  {
+   "id": 29,
+   "title": {
+    "ne": "माघे संक्रान्ति गलेश्वर मेला २०८२",
+    "en": "Maghe Sankranti Galeshwor Mela 2082"
+   },
+   "cat": "mela",
+   "place": "galeshwor",
+   "start": "2026-01-15",
+   "end": "2026-01-17",
+   "time": "06:00",
+   "organizerId": "galeshwor-dham-management-committee",
+   "contact": "9857600007",
+   "contacts": [
+    {
+     "role": {
+      "ne": "सचिव",
+      "en": "Secretary"
+     },
+     "phone": "9857600007"
+    },
+    {
+     "role": {
+      "ne": "मेला संयोजक",
+      "en": "Mela coordinator"
+     },
+     "phone": "9846523730"
+    }
+   ],
+   "entryFee": {
+    "ne": "निःशुल्क प्रवेश",
+    "en": "Free entry"
+   },
+   "teams": 0,
+   "desc": {
+    "ne": "गत वर्षको माघे संक्रान्ति मेला।",
+    "en": "Last year's Maghe Sankranti mela."
+   },
+   "sched": [],
+   "views": 2210,
+   "createdAt": "2025-09-01T00:00:00.000Z"
   }
  ],
  "organizers": [
@@ -4330,6 +4810,6 @@
    "en": "Dukhubesi, Malika"
   }
  },
- "nextEventId": 25,
+ "nextEventId": 30,
  "nextAdId": 5
 }
