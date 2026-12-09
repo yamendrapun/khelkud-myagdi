@@ -1,0 +1,23 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Demo deployment. The free plan has no persistent disk, so data/db.json is
+# reset to data/seed.json on every restart or redeploy.
+services:
+  - type: web
+    name: khelkud-myagdi
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_PHONES
+        value: "9800000000"
+      - key: DEMO_OTP
+        value: "true"
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://khelkud-myagdi.onrender.com
