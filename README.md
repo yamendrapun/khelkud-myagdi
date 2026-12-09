@@ -4,7 +4,7 @@ A bilingual (Nepali / English) listings site for **melas, sports tournaments and
 
 Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-style components, in TypeScript.
 
-**Live demo: [khelkud-myagdi.onrender.com](https://khelkud-myagdi.onrender.com)**. To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. The demo runs on a free plan: the first visit after a quiet spell can take up to a minute to wake up, and any changes reset to the sample data when the server restarts.
+**Live demo: [khelkudmyagdi.vercel.app](https://khelkudmyagdi.vercel.app)** (Vercel + Neon Postgres). To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. It's a shared demo, so other visitors may have changed the data.
 
 ![Home page](docs/screenshots/home-en.png)
 
@@ -92,8 +92,8 @@ Set `SESSION_SECRET`, `POSTGRES_PASSWORD` and `NEXT_PUBLIC_SITE_URL` in the envi
 
 | Host | Storage | Notes |
 |---|---|---|
-| **Vercel + Neon** | PostgreSQL | Import the repo in Vercel, then add a Neon database under **Storage** (it sets `DATABASE_URL`). Also set `SESSION_SECRET`, `ADMIN_PHONES`, `DEMO_OTP` and `NEXT_PUBLIC_SITE_URL`. Tables are created on the first request. |
-| **Render** | JSON file | `render.yaml` sets up a free web service. The free plan has no persistent disk, so data resets to the sample data on restart. Add `DATABASE_URL` to keep changes. |
+| **Vercel + Neon** (live demo) | PostgreSQL | Import the repo in Vercel, then add a Neon database under **Storage** (it sets `DATABASE_URL`). Also set `SESSION_SECRET`, `ADMIN_PHONES`, `DEMO_OTP` and `NEXT_PUBLIC_SITE_URL`. Tables are created on the first request. |
+| **Render** (optional) | JSON file | `render.yaml` sets up a free web service. The free plan has no persistent disk, so data resets to the sample data on restart. Add `DATABASE_URL` to keep changes. |
 | **Any VPS** | PostgreSQL | `docker compose up -d --build` behind a reverse proxy with HTTPS. |
 
 ## Project structure
