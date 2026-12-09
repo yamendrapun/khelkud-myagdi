@@ -1,0 +1,40 @@
+# App + Postgres for local use or a single server.
+#   docker compose up --build        then open http://localhost:3000
+#   docker compose exec app node scripts/db-reset.mjs   restore the sample data
+#   docker compose down -v           stop and delete the database volume
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: khelkud
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-khelkud}
+      POSTGRES_DB: khelkud
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U khelkud -d khelkud"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://khelkud:${POSTGRES_PASSWORD:-khelkud}@db:5432/khelkud
+      # Local default only. Set a long random value (openssl rand -hex 32) on a real server.
+      SESSION_SECRET: ${SESSION_SECRET:-local-docker-secret-change-me}
+      ADMIN_PHONES: ${ADMIN_PHONES:-9800000000}
+      DEMO_OTP: ${DEMO_OTP:-true}
+    ports:
+      - "${APP_PORT:-3000}:3000"
+
+volumes:
+  pgdata:
