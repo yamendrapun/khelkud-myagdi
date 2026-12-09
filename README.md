@@ -47,7 +47,8 @@ Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-
 - **Type-safe i18n** (`src/lib/i18n.ts`). Translation keys are typed from the Nepali dictionary, so a key missing from the English one is a compile error. User content is stored as `{ ne, en }` and falls back to the other language when one is blank.
 - **Server actions with permission checks** (`src/lib/actions.ts`). Every change is a React server action that checks the session itself: admin, or the organizer who owns that event.
 - **Stateless sessions** (`src/lib/auth.ts`). HMAC-signed cookies, plus rate-limited one-time codes (5-minute expiry, 5 tries, 30 s before a new code can be sent).
-- **Simple, swappable storage** (`src/lib/db.ts`). Data is one JSON document kept in memory. Writes are queued one at a time and saved atomically (write to a temp file, then rename). Moving to PostgreSQL only means rewriting `db.ts` and `queries.ts`.
+- **Two storage backends behind one interface** (`src/lib/db.ts`). The whole app reads through `getData()` and writes through `mutate()`. With `DATABASE_URL` set, the data lives in **PostgreSQL** as one `jsonb` row, and `mutate()` locks that row for the length of a change, so writes from many serverless instances queue up instead of overwriting each other (tested with 50 concurrent writes). Without it, a **JSON file** is used, saved atomically (temp file + rename), so `npm run dev` needs no setup.
+- **Serverless-safe login codes.** With Postgres, one-time codes live in a table, so any instance can check them. Only an HMAC of each code is stored, and the try counter is updated before comparing, so parallel guesses can't get around the 5-try limit.
 - **Hidden until it's time.** While registration is still open, visitors don't see the draw. The final's score and the winners stay hidden until the event has finished.
 
 ## Run it locally
@@ -72,6 +73,29 @@ Open http://localhost:3000.
 
 Run `npm run reset-data` (with the server stopped) to restore the sample data.
 
+### Run with Docker (app + PostgreSQL)
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:3000. Compose starts PostgreSQL with a persistent volume and the app (Next.js standalone build, non-root, about 240 MB image). Tables and sample data are created on first start.
+
+```bash
+docker compose exec app node scripts/db-reset.mjs   # restore the sample data
+docker compose down -v                              # stop and delete the database
+```
+
+Set `SESSION_SECRET`, `POSTGRES_PASSWORD` and `NEXT_PUBLIC_SITE_URL` in the environment (or a `.env` file next to `docker-compose.yml`) before using it on a real server.
+
+## Deploy
+
+| Host | Storage | Notes |
+|---|---|---|
+| **Vercel + Neon** | PostgreSQL | Import the repo in Vercel, then add a Neon database under **Storage** (it sets `DATABASE_URL`). Also set `SESSION_SECRET`, `ADMIN_PHONES`, `DEMO_OTP` and `NEXT_PUBLIC_SITE_URL`. Tables are created on the first request. |
+| **Render** | JSON file | `render.yaml` sets up a free web service. The free plan has no persistent disk, so data resets to the sample data on restart. Add `DATABASE_URL` to keep changes. |
+| **Any VPS** | PostgreSQL | `docker compose up -d --build` behind a reverse proxy with HTTPS. |
+
 ## Project structure
 
 ```
@@ -93,8 +117,12 @@ src/
     awards.ts          Prizes and awards for each event type
     dates.ts           Bikram Sambat conversion and formatting
     i18n.ts            Nepali and English text
-    db.ts, queries.ts  Storage and queries
+    db.ts              getData() / mutate(): Postgres or JSON file
+    pg.ts              Postgres pool, schema and transactions
+    queries.ts         Read helpers
 data/seed.json         Sample data
+scripts/db-reset.mjs   Restore the sample data in Postgres
+Dockerfile, docker-compose.yml
 ```
 
 ## Scripts
@@ -104,14 +132,13 @@ npm run dev         # development server
 npm run build       # production build
 npm start           # run the production build
 npm run typecheck   # TypeScript check
-npm run reset-data  # restore the sample data
+npm run reset-data  # restore the sample data (JSON file)
+npm run db:reset    # restore the sample data (Postgres, uses DATABASE_URL)
 ```
 
 ## Next steps
 
-- Move storage to PostgreSQL (only `db.ts` and `queries.ts` change)
+- Split the data document into proper tables (events, organizers, ads) as the data grows
 - Send login codes through a Nepali SMS gateway (e.g. Sparrow SMS)
 - Add the BS 2084 calendar and later years
 - Let organizers upload banners (e.g. to Cloudflare R2)
-
-Data is saved to a local file, so the app needs a host with a writable disk (a VPS, Render, Railway or Fly.io), not serverless hosting.
