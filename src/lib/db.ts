@@ -36,12 +36,15 @@ export function mutate<T>(fn: (d: Data) => T | Promise<T>): Promise<T> {
 const pgGet = cache(async (): Promise<Data> => {
   await ready();
   const { rows } = await pool().query<{ doc: Data }>("SELECT doc FROM app_data WHERE id = 1");
-  return rows[0].doc;
+  if (rows[0]) return rows[0].doc;
+  await ready(true); // the row was deleted while the server was running: re-seed
+  return (await pool().query<{ doc: Data }>("SELECT doc FROM app_data WHERE id = 1")).rows[0].doc;
 });
 
 function pgMutate<T>(fn: (d: Data) => T | Promise<T>): Promise<T> {
   return tx(async (c) => {
     const { rows } = await c.query<{ doc: Data }>("SELECT doc FROM app_data WHERE id = 1 FOR UPDATE");
+    if (!rows[0]) throw new Error("app_data is empty; reload the page to re-seed it");
     const d = rows[0].doc;
     const out = await fn(d);
     await c.query("UPDATE app_data SET doc = $1, updated_at = now() WHERE id = 1", [JSON.stringify(d)]);

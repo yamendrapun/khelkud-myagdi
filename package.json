@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "reset-data": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('Sample data restored on next start')\""
+    "reset-data": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('Sample data restored on next start')\"",
+    "db:reset": "node scripts/db-reset.mjs"
   },
   "engines": {
     "node": ">=20.9"

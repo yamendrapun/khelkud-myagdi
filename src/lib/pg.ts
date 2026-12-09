@@ -40,7 +40,8 @@ const SCHEMA = `
  * Creates the tables and loads the sample data the first time, once per process.
  * An advisory lock stops two cold starts from doing it at the same moment.
  */
-export function ready(): Promise<void> {
+export function ready(again = false): Promise<void> {
+  if (again) g.__melaSchema = undefined;
   return (g.__melaSchema ??= (async () => {
     const c = await pool().connect();
     try {
