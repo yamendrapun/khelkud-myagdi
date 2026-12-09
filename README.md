@@ -6,7 +6,7 @@ A bilingual (Nepali / English) listings site for **melas, sports tournaments and
 
 Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-style components, in TypeScript.
 
-**Live demo: [khelkudmyagdi.vercel.app](https://khelkudmyagdi.vercel.app)** (Vercel + Neon Postgres). To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. It's a shared demo, so other visitors may have changed the data.
+**Live demo: [khelkud-myagdi.vercel.app](https://khelkud-myagdi.vercel.app)** (Vercel + Neon Postgres). To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. It's a shared demo, so other visitors may have changed the data.
 
 ![Home page](docs/screenshots/home-en.png)
 
