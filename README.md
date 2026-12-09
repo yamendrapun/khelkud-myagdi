@@ -132,6 +132,8 @@ npm run dev         # development server
 npm run build       # production build
 npm start           # run the production build
 npm run typecheck   # TypeScript check
+npm test            # unit and component tests (Vitest)
+npm run test:watch  # tests in watch mode
 npm run reset-data  # restore the sample data (JSON file)
 npm run db:reset    # restore the sample data (Postgres, uses DATABASE_URL)
 ```
