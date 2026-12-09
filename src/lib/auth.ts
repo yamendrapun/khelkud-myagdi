@@ -5,7 +5,8 @@ import { redirect } from "next/navigation";
 import { getData } from "./db";
 import { sessionStillValid } from "./permissions";
 import { tx, usePostgres } from "./pg";
-import type { Lang, Session } from "./types";
+import { PHONE_COOKIE, SESSION_COOKIE, SESSION_DAYS, sessionSecret, signPhoneProof, signSession, verifyPhoneProof, verifySession } from "./jwt";
+import type { Data, Lang, Session } from "./types";
 
 /* ---------------- Language ---------------- */
 export async function getLang(): Promise<Lang> {
@@ -13,48 +14,21 @@ export async function getLang(): Promise<Lang> {
   return c.get("lang")?.value === "en" ? "en" : "ne";
 }
 
-/* ---------------- Signed cookies ---------------- */
-function secret(): string {
-  const s = process.env.SESSION_SECRET;
-  if (s) return s;
-  if (process.env.NODE_ENV === "production") throw new Error("Set SESSION_SECRET in your environment before running in production.");
-  return "dev-only-secret-change-me";
-}
-
-function sign(payload: object): string {
-  const body = Buffer.from(JSON.stringify(payload)).toString("base64url");
-  const mac = crypto.createHmac("sha256", secret()).update(body).digest("base64url");
-  return `${body}.${mac}`;
-}
-
-function unsign<T>(token: string | undefined): T | null {
-  if (!token) return null;
-  const [body, mac] = token.split(".");
-  if (!body || !mac) return null;
-  const want = crypto.createHmac("sha256", secret()).update(body).digest("base64url");
-  const a = Buffer.from(mac);
-  const b = Buffer.from(want);
-  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
-  try {
-    const p = JSON.parse(Buffer.from(body, "base64url").toString()) as T & { exp: number };
-    return p.exp > Date.now() ? p : null;
-  } catch {
-    return null;
-  }
-}
-
-const SESSION_COOKIE = "mm_session";
-const PHONE_COOKIE = "mm_phone_ok";
+/* ---------------- Sessions (JWT cookies, see jwt.ts) ---------------- */
 const cookieOpts = { httpOnly: true, sameSite: "lax" as const, secure: process.env.NODE_ENV === "production", path: "/" };
 
-/* ---------------- Sessions ---------------- */
+/** Someone's current session version; tokens with an older version are no longer accepted. */
+export const sessionVersion = (d: Pick<Data, "sessionVersions">, phone: string) => d.sessionVersions?.[phone] ?? 0;
+
 export async function getSession(): Promise<Session | null> {
   const c = await cookies();
-  const s = unsign<Session>(c.get(SESSION_COOKIE)?.value);
-  if (!s) return null;
-  // The cookie only says who someone was at login. Check their role again, so removing or demoting
-  // a team member, or deleting an organizer, takes effect straight away.
-  return sessionStillValid(await getData(), s, ownerPhones()) ? s : null;
+  const tok = await verifySession(c.get(SESSION_COOKIE)?.value);
+  if (!tok) return null;
+  // The token only says who someone was at login. Check it against the data on every request, so
+  // logging out everywhere, removing or demoting a team member, or deleting an organizer takes effect straight away.
+  const d = await getData();
+  if (tok.ver !== sessionVersion(d, tok.session.phone)) return null;
+  return sessionStillValid(d, tok.session, ownerPhones()) ? tok.session : null;
 }
 
 export async function requireSession(): Promise<Session> {
@@ -65,8 +39,8 @@ export async function requireSession(): Promise<Session> {
 
 export async function setSession(s: Session) {
   const c = await cookies();
-  const days = 30;
-  c.set(SESSION_COOKIE, sign({ ...s, exp: Date.now() + days * 864e5 }), { ...cookieOpts, maxAge: days * 86400 });
+  const token = await signSession(s, sessionVersion(await getData(), s.phone));
+  c.set(SESSION_COOKIE, token, { ...cookieOpts, maxAge: SESSION_DAYS * 86400 });
   c.delete(PHONE_COOKIE);
 }
 
@@ -78,12 +52,12 @@ export async function clearSession() {
 /** After a correct code for a new number, remember the number for 15 minutes so the person can register. */
 export async function setVerifiedPhone(phone: string) {
   const c = await cookies();
-  c.set(PHONE_COOKIE, sign({ phone, exp: Date.now() + 15 * 60e3 }), { ...cookieOpts, maxAge: 15 * 60 });
+  c.set(PHONE_COOKIE, await signPhoneProof(phone), { ...cookieOpts, maxAge: 15 * 60 });
 }
 
 export async function getVerifiedPhone(): Promise<string | null> {
   const c = await cookies();
-  return unsign<{ phone: string }>(c.get(PHONE_COOKIE)?.value)?.phone ?? null;
+  return verifyPhoneProof(c.get(PHONE_COOKIE)?.value);
 }
 
 /* ---------------- Owners ---------------- */
@@ -112,7 +86,7 @@ type Otp = { hash: string; exp: number; tries: number; sentAt: number };
 const g = globalThis as unknown as { __melaOtp?: Map<string, Otp> };
 const otps: Map<string, Otp> = (g.__melaOtp ??= new Map());
 
-const hashCode = (phone: string, code: string) => crypto.createHmac("sha256", secret()).update(`${phone}:${code}`).digest("base64url");
+const hashCode = (phone: string, code: string) => crypto.createHmac("sha256", sessionSecret()).update(`${phone}:${code}`).digest("base64url");
 const sameHash = (a: string, b: string) => a.length === b.length && crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b));
 
 export const demoOtp = () => (process.env.DEMO_OTP ?? (process.env.NODE_ENV === "production" ? "false" : "true")) === "true";

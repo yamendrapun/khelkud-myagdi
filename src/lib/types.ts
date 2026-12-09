@@ -129,6 +129,8 @@ export type Data = {
   places: Record<string, Text>;
   /** Admins and editors added in the dashboard. Missing in data saved before the Team tab existed. */
   staff?: StaffMember[];
+  /** Session version per phone number; raising it logs that person out on every device (see lib/jwt.ts). */
+  sessionVersions?: Record<string, number>;
   nextEventId: number;
   nextAdId: number;
 };
