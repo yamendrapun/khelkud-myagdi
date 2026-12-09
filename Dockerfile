@@ -16,7 +16,8 @@ ARG NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-RUN npm run build
+# public/ only holds optional banner images, so it may not exist in a fresh clone.
+RUN mkdir -p public && npm run build
 
 # ---- Runtime ------------------------------------------------------------
 FROM node:22-alpine AS run
