@@ -4,6 +4,8 @@ A bilingual (Nepali / English) listings site for **melas, sports tournaments and
 
 Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-style components, in TypeScript.
 
+**Live demo: [khelkud-myagdi.onrender.com](https://khelkud-myagdi.onrender.com)**. To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. The demo runs on a free plan: the first visit after a quiet spell can take up to a minute to wake up, and any changes reset to the sample data when the server restarts.
+
 ![Home page](docs/screenshots/home-en.png)
 
 | Event page (mobile) | Home in Nepali (mobile) |
