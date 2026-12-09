@@ -17,7 +17,8 @@ Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-
 ## Features
 
 **For visitors**
-- Home, event list with search and category filters, and a month calendar
+- Home page and a month calendar
+- Event list with **Upcoming / This month / Past** tabs, events grouped by month, search, place and category filters, a year filter for past events, and "Show more" paging
 - Every date shown in **Bikram Sambat** (Nepali calendar) as well as AD
 - Full **Nepali / English** switch, including Devanagari numerals (`२०८३`, `रु. १,०५,०००`)
 - Knockout **tie sheets** with byes, scores, tie-breakers and volleyball set scores
@@ -35,6 +36,8 @@ Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-
 
 | | |
 |---|---|
+| ![Event list](docs/screenshots/events-en.png) | <img src="docs/screenshots/mobile-events-past-ne.png" width="300"> |
+| Event list: tabs with counts, grouped by month | Past events with the year filter (phone, Nepali) |
 | ![Event detail](docs/screenshots/event-en.png) | ![Tie sheet](docs/screenshots/tiesheet-en.png) |
 | Event detail: schedule, prizes, rules, contacts | Public tie sheet |
 | ![Tie sheet editor](docs/screenshots/dashboard-tiesheet-en.png) | ![Event form](docs/screenshots/dashboard-event-form-en.png) |
