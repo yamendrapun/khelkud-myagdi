@@ -59,7 +59,7 @@ export async function requestCode(_: LoginState, f: FormData): Promise<LoginStat
 
 export async function verifyCode(_: LoginState, f: FormData): Promise<LoginState> {
   const phone = normalizePhone(str(f, "phone"));
-  if (!checkOtp(phone, str(f, "code"))) return { step: "code", phone, error: "badCode" };
+  if (!(await checkOtp(phone, str(f, "code")))) return { step: "code", phone, error: "badCode" };
   if (isAdminPhone(phone)) {
     await setSession({ role: "admin", phone });
     redirect("/dashboard");
