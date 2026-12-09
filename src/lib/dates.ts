@@ -46,6 +46,17 @@ export function adToBs(ms: number): BsDate | null {
   return null;
 }
 
+/**
+ * The BS year a date falls in. Uses the month table when it covers the date; otherwise estimates
+ * from the AD date (Baisakh 1 falls on 13 or 14 April), which can be one day off at the new year.
+ */
+export function bsYearOf(iso: string): number {
+  const b = adToBs(toMs(iso));
+  if (b) return b.y;
+  const y = Number(iso.slice(0, 4));
+  return iso.slice(5) >= "04-14" ? y + 57 : y + 56;
+}
+
 export function bsMonthStart(y: number, m: number): number {
   let cur = toMs(BS_YEARS[y].start);
   for (let i = 0; i < m; i++) cur += BS_YEARS[y].m[i] * DAY;

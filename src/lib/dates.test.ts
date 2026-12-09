@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   adToBs,
   bsStr,
+  bsYearOf,
   dateMain,
   daysUntil,
   fmtTime,
@@ -28,6 +29,20 @@ describe("adToBs (Bikram Sambat)", () => {
   it("returns null outside the years in the table", () => {
     expect(adToBs(toMs("2025-04-13"))).toBeNull(); // before 2082
     expect(adToBs(toMs("2027-04-14"))).toBeNull(); // 2084 is not added yet
+  });
+});
+
+describe("bsYearOf", () => {
+  it("uses the month table where it can", () => {
+    expect(bsYearOf("2026-04-13")).toBe(2082); // last day of 2082
+    expect(bsYearOf("2026-04-14")).toBe(2083); // Baisakh 1, 2083
+    expect(bsYearOf("2027-01-06")).toBe(2083); // still Poush 2083 in AD 2027
+  });
+
+  it("estimates years outside the table from the AD date", () => {
+    expect(bsYearOf("2024-12-01")).toBe(2081);
+    expect(bsYearOf("2027-05-01")).toBe(2084);
+    expect(bsYearOf("2028-01-10")).toBe(2084);
   });
 });
 
