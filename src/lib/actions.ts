@@ -54,6 +54,7 @@ export async function requestCode(_: LoginState, f: FormData): Promise<LoginStat
   const phone = normalizePhone(str(f, "phone"));
   if (!validPhone(phone)) return { step: "phone", error: "badPhone" };
   const r = await createOtp(phone);
+  if ("limited" in r) return { step: "phone", phone, error: "tooManyCodes" };
   if ("wait" in r) return { step: "code", phone, wait: r.wait };
   return { step: "code", phone, demoCode: demoOtp() ? r.code : undefined };
 }
