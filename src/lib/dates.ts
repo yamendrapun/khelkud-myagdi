@@ -28,6 +28,11 @@ export const toMs = (s: string) => {
 };
 export const toIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
+/** A real calendar date written as YYYY-MM-DD (so not 2026-02-30). */
+export const isDate = (s: string) => /^\d{4}-\d{2}-\d{2}$/.test(s) && Number(s.slice(5, 7)) <= 12 && Number(s.slice(8)) <= 31 && toIso(toMs(s)) === s;
+/** A real time written as HH:MM (24-hour). */
+export const isTime = (s: string) => /^([01]\d|2[0-3]):[0-5]\d$/.test(s);
+
 /** Today's date in Nepal (UTC+5:45), as YYYY-MM-DD. */
 export function todayIso(now = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kathmandu" }).format(now);

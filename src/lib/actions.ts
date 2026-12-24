@@ -19,6 +19,7 @@ import {
   validPhone,
 } from "./auth";
 import { awardKeys } from "./awards";
+import { isDate, isTime } from "./dates";
 import { t } from "./i18n";
 import { isTeamSport } from "./squad";
 import { applyDraw, checkSets, clearDownstream, makeBracket, resolveBracket, usesSets } from "./bracket";
@@ -33,8 +34,6 @@ const str = (f: FormData, k: string) => String(f.get(k) ?? "").replace(/\r\n?/g,
 const lines = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean);
 /** Text typed once is used for both languages until the English is filled in. */
 const both = (ne: string, en: string): Text => ({ ne: ne || en, en: en || ne });
-const isDate = (s: string) => /^\d{4}-\d{2}-\d{2}$/.test(s);
-const isTime = (s: string) => /^\d{2}:\d{2}$/.test(s);
 
 function refreshPublic() {
   revalidatePath("/", "layout");

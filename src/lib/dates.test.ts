@@ -6,6 +6,8 @@ import {
   dateMain,
   daysUntil,
   fmtTime,
+  isDate,
+  isTime,
   money,
   num,
   regDaysLeft,
@@ -34,6 +36,15 @@ describe("adToBs (Bikram Sambat)", () => {
   it("returns null outside the years in the table", () => {
     expect(adToBs(toMs("2025-04-13"))).toBeNull(); // before 2082
     expect(adToBs(toMs("2028-04-13"))).toBeNull(); // 2085 is not added yet
+  });
+});
+
+describe("isDate and isTime", () => {
+  it("accept only real dates and times", () => {
+    expect(["2026-12-24", "2028-02-29"].every(isDate)).toBe(true);
+    expect(["2026-99-99", "2026-02-30", "2027-02-29", "2026-1-1", "0000-00-00", ""].some(isDate)).toBe(false);
+    expect(["00:00", "23:59"].every(isTime)).toBe(true);
+    expect(["24:00", "10:60", "9:00", ""].some(isTime)).toBe(false);
   });
 });
 
