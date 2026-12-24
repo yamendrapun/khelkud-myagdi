@@ -34,6 +34,11 @@ const SCHEMA = `
     sent_at    timestamptz NOT NULL,
     tries      smallint    NOT NULL DEFAULT 0
   );
+  CREATE TABLE IF NOT EXISTS rate_limits (
+    key        text PRIMARY KEY,
+    count      integer     NOT NULL,
+    reset_at   timestamptz NOT NULL
+  );
 `;
 
 /**
