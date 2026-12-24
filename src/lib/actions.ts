@@ -40,6 +40,9 @@ const MAX_LINE = 300;
 const MAX_TEXT: Record<string, number> = { desc: 5000, descEn: 5000, sched: 5000, rules: 10_000, sponsors: 5000, contacts: 5000, teams: 5000, sheet: 20_000, bannerUrl: 2000, link: 2000 };
 const tooLong = (f: FormData) => [...f].some(([k, v]) => typeof v === "string" && v.length > (Object.hasOwn(MAX_TEXT, k) ? MAX_TEXT[k] : MAX_LINE));
 
+/** Thrown inside mutate() when someone may not make the change, to tell it apart from a failed save. */
+class Forbidden extends Error {}
+
 function refreshPublic() {
   revalidatePath("/", "layout");
 }
@@ -210,7 +213,7 @@ export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
     await mutate((d) => {
       if (id) {
         const e = d.events.find((x) => x.id === id);
-        if (!e || !can(s, "event:edit", e)) throw new Error("forbidden");
+        if (!e || !can(s, "event:edit", e)) throw new Forbidden();
         // Keep existing translations when the text in that language didn't change.
         const keep = (oldT: Text[] | undefined, newT: Text[]) => newT.map((n) => oldT?.find((o) => o.ne === n.ne) ?? n);
         const keepOne = (o: Text | undefined, n: Text | undefined) => (o && n && o.ne === n.ne ? o : n);
@@ -229,14 +232,16 @@ export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
         if (can(s, "event:createForAnyOrg") && d.organizers.some((o) => o.id === str(f, "organizerId"))) e.organizerId = str(f, "organizerId");
       } else {
         const organizerId = (can(s, "event:createForAnyOrg") ? str(f, "organizerId") : ownOrgId(s)) ?? "";
-        if (!d.organizers.some((o) => o.id === organizerId)) throw new Error("forbidden");
+        if (!d.organizers.some((o) => o.id === organizerId)) throw new Forbidden();
         newId = d.nextEventId++;
         const e: EventItem = { id: newId, organizerId, views: 0, createdAt: new Date().toISOString(), ...fields, awards };
         d.events.push(e);
       }
     });
-  } catch {
-    return { error: "forbidden" };
+  } catch (err) {
+    if (err instanceof Forbidden) return { error: "forbidden" };
+    console.error("saveEvent failed", err);
+    return { error: "tSaveFailed" };
   }
   refreshPublic();
   redirect(`/dashboard/events?saved=${newId}`);
