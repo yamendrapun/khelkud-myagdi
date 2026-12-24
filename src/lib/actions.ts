@@ -374,7 +374,10 @@ export async function saveMatch(eventId: number, r: number, m: number, _: FormSt
         const sa = n("sa");
         const sb = n("sb");
         if (sa !== null && sb !== null) {
-          let w = str(f, "w") === "" ? undefined : (Number(str(f, "w")) as 0 | 1);
+          const valid = (x: number) => Number.isInteger(x) && x >= 0 && x <= 999;
+          if (!valid(sa) || !valid(sb)) return { error: "tBadScore" };
+          const picked = str(f, "w");
+          let w: 0 | 1 | undefined = picked === "0" ? 0 : picked === "1" ? 1 : undefined;
           if (sa !== sb) w = sa > sb ? 0 : 1;
           if (w === undefined) return { error: "tTieDraw" };
           Object.assign(rec, { sa, sb, w });
