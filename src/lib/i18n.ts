@@ -165,6 +165,7 @@ const ne = {
   verifyBtn: "लगइन गर्नुहोस्",
   badPhone: "१० अङ्कको मोबाइल नम्बर राख्नुहोस्",
   badCode: "कोड मिलेन वा समय सकियो",
+  tooManyCodes: "धेरै पटक कोड मागियो। केही समयपछि फेरि प्रयास गर्नुहोस्।",
   newOrgTitle: "नयाँ आयोजक दर्ता",
   newOrgSub: "यो नम्बरमा खाता छैन। आफ्नो क्लब, समिति वा संस्थाको नाम राखेर खाता खोल्नुहोस्।",
   orgNameNe: "संस्थाको नाम (नेपालीमा)",
@@ -277,6 +278,9 @@ const ne = {
   tBadDate: "अन्तिम मिति सुरु मितिभन्दा अघि हुन सक्दैन",
   tBadRegDate: "दर्ताको अन्तिम मिति कार्यक्रम सुरु हुने मितिभन्दा पछि हुन सक्दैन",
   tRequired: "नाम, मिति र स्थान अनिवार्य छन्",
+  tTooLong: "कुनै एक ठाउँमा लेखिएको कुरा धेरै लामो भयो। छोटो बनाएर फेरि प्रयास गर्नुहोस्।",
+  tSaveFailed: "सुरक्षित गर्न सकिएन। फेरि प्रयास गर्नुहोस्।",
+  tBadScore: "स्कोर ० देखि ९९९ सम्मको पूर्ण सङ्ख्या हुनुपर्छ",
 
   /* Tie sheet editor */
   tsTeams: "सहभागी टोलीहरू (प्रत्येक लाइनमा एउटा टोली)",
@@ -522,6 +526,7 @@ const en: Dict = {
   verifyBtn: "Log in",
   badPhone: "Enter a 10-digit mobile number",
   badCode: "Wrong or expired code",
+  tooManyCodes: "Too many codes requested. Please try again later.",
   newOrgTitle: "Register as an organizer",
   newOrgSub: "There's no account for this number yet. Enter your club, committee or organisation's name to create one.",
   orgNameNe: "Organisation name (Nepali)",
@@ -632,6 +637,9 @@ const en: Dict = {
   tBadDate: "End date can't be before the start date",
   tBadRegDate: "The registration deadline can't be after the start date",
   tRequired: "Name, dates and place are required",
+  tTooLong: "Some of the text is too long. Shorten it and try again.",
+  tSaveFailed: "Could not save. Please try again.",
+  tBadScore: "Scores must be whole numbers from 0 to 999",
 
   tsTeams: "Teams (one per line)",
   tsTotal: "Total teams: {n} (from event details)",

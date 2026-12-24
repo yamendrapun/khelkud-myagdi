@@ -77,11 +77,13 @@ async function fileLoad(): Promise<Data> {
 
 function fileMutate<T>(fn: (d: Data) => T | Promise<T>): Promise<T> {
   const run = store.queue.then(async () => {
-    const d = await fileLoad();
+    // Change a copy, so a failed change or save leaves the data in memory as it was.
+    const d = structuredClone(await fileLoad());
     const out = await fn(d);
     const tmp = DB_FILE + ".tmp";
     await fs.writeFile(tmp, JSON.stringify(d));
     await fs.rename(tmp, DB_FILE);
+    store.data = d;
     return out;
   });
   store.queue = run.catch(() => undefined);

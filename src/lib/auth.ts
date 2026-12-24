@@ -1,11 +1,12 @@
 import "server-only";
 import crypto from "crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getData } from "./db";
 import { sessionStillValid } from "./permissions";
-import { tx, usePostgres } from "./pg";
+import { pool, ready, tx, usePostgres } from "./pg";
 import { PHONE_COOKIE, SESSION_COOKIE, SESSION_DAYS, sessionSecret, signPhoneProof, signSession, verifyPhoneProof, verifySession } from "./jwt";
+import { allow, clientIp } from "./rate-limit";
 import type { Data, Lang, Session } from "./types";
 
 /* ---------------- Language ---------------- */
@@ -76,11 +77,34 @@ export const isOwnerPhone = (phone: string) => ownerPhones().includes(phone);
  * With DATABASE_URL set, codes live in the otp_codes table so every server instance
  * sees them (needed on serverless hosts). Otherwise they are kept in process memory.
  * Only a keyed hash of each code is stored.
- * sendSms() only logs for now: connect an SMS gateway (e.g. Sparrow SMS or Aakash SMS) there.
+ * Each new code brings 5 new tries, so the number of codes is limited too: per phone number (stops
+ * guessing one person's code) and per IP address (stops running up the SMS bill). Demo mode skips
+ * these limits, because it shows the code on screen, sends no SMS and its sample accounts are shared.
  */
 const OTP_TTL = 5 * 60e3;
 const OTP_TRIES = 5;
 const OTP_RESEND = 30e3;
+const HOUR = 3600;
+const CODES_PER_PHONE_HOUR = 5;
+const CODES_PER_PHONE_DAY = 15;
+/** Higher than for a phone, because mobile users often share an IP address. */
+const CODES_PER_IP_HOUR = 30;
+
+async function mayRequestCode(phone: string): Promise<boolean> {
+  if (demoOtp()) return true;
+  const ip = clientIp(await headers());
+  // The IP address comes first, so someone over that limit can't also use up another person's codes.
+  if (ip && !(await allow(`otp:ip:${ip}`, CODES_PER_IP_HOUR, HOUR))) return false;
+  return (await allow(`otp:hour:${phone}`, CODES_PER_PHONE_HOUR, HOUR)) && (await allow(`otp:day:${phone}`, CODES_PER_PHONE_DAY, 24 * HOUR));
+}
+
+/** When the last code was sent to this number (ms), or null. */
+async function lastSentAt(phone: string): Promise<number | null> {
+  if (!usePostgres()) return otps.get(phone)?.sentAt ?? null;
+  await ready();
+  const { rows } = await pool().query<{ sent_at: Date }>("SELECT sent_at FROM otp_codes WHERE phone = $1", [phone]);
+  return rows[0]?.sent_at.getTime() ?? null;
+}
 
 type Otp = { hash: string; exp: number; tries: number; sentAt: number };
 const g = globalThis as unknown as { __melaOtp?: Map<string, Otp> };
@@ -94,7 +118,12 @@ export const demoOtp = () => (process.env.DEMO_OTP ?? (process.env.NODE_ENV === 
 export { asciiDigits, normalizePhone } from "./utils";
 export const validPhone = (p: string) => /^9[78]\d{8}$/.test(p);
 
-export async function createOtp(phone: string): Promise<{ code: string } | { wait: number }> {
+export async function createOtp(phone: string): Promise<{ code: string } | { wait: number } | { limited: true }> {
+  // Asking again too soon doesn't count towards the limits.
+  const last = await lastSentAt(phone);
+  if (last !== null && Date.now() - last < OTP_RESEND) return { wait: Math.max(1, Math.ceil((OTP_RESEND - (Date.now() - last)) / 1000)) };
+  if (!(await mayRequestCode(phone))) return { limited: true };
+
   const code = String(crypto.randomInt(0, 1e6)).padStart(6, "0");
   const hash = hashCode(phone, code);
   const now = Date.now();
@@ -117,8 +146,6 @@ export async function createOtp(phone: string): Promise<{ code: string } | { wai
     });
     if (sent !== null) return { wait: Math.max(1, Math.ceil((OTP_RESEND - (now - sent)) / 1000)) };
   } else {
-    const prev = otps.get(phone);
-    if (prev && now - prev.sentAt < OTP_RESEND) return { wait: Math.ceil((OTP_RESEND - (now - prev.sentAt)) / 1000) };
     otps.set(phone, { hash, exp: now + OTP_TTL, tries: 0, sentAt: now });
   }
 
@@ -153,6 +180,9 @@ export async function checkOtp(phone: string, code: string): Promise<boolean> {
 }
 
 async function sendSms(phone: string, text: string) {
-  // TODO: call your SMS provider's API here.
-  console.log(`[sms] to ${phone}: ${text}`);
+  if (demoOtp()) return; // The code is shown on the login page, so demo visitors never cost an SMS.
+  // TODO: call your SMS provider's API here (e.g. Sparrow SMS or Aakash SMS).
+  // Never log the text in production: anyone who can read the logs could log in with the code.
+  if (process.env.NODE_ENV === "production") console.error("[sms] No SMS gateway is connected, so the login code was not sent. See sendSms() in src/lib/auth.ts.");
+  else console.log(`[sms] to ${phone}: ${text}`);
 }

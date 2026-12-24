@@ -1,13 +1,15 @@
 import type { EventItem, EventStatus, Lang } from "./types";
 
 /* ---------------- Bikram Sambat ----------------
- * Month lengths checked against the published 2082 and 2083 patro
- * (Baisakh 1 = 14 Apr 2025 and 14 Apr 2026; Mangsir 1, 2083 = 17 Nov 2026; Magh 1, 2083 = 15 Jan 2027).
+ * Month lengths checked against the published 2082 and 2083 patro, and for 2084 against Hamro Patro
+ * (Baisakh 1 = 14 Apr 2025 and 14 Apr 2026; Mangsir 1, 2083 = 17 Nov 2026; Magh 1, 2083 = 15 Jan 2027;
+ * Baisakh 1, 2084 = 14 Apr 2027). Check 2084 again once the official patro is out.
  * Add each new year here before Baisakh starts. Dates outside the table fall back to AD.
  */
 export const BS_YEARS: Record<number, { start: string; m: number[] }> = {
   2082: { start: "2025-04-14", m: [31, 31, 32, 31, 31, 31, 30, 29, 30, 29, 30, 30] },
   2083: { start: "2026-04-14", m: [31, 31, 32, 31, 31, 31, 30, 29, 30, 29, 30, 30] },
+  2084: { start: "2027-04-14", m: [31, 31, 32, 31, 31, 30, 30, 30, 29, 30, 30, 30] },
 };
 
 export const BS_NE = ["बैशाख", "जेठ", "असार", "साउन", "भदौ", "असोज", "कात्तिक", "मंसिर", "पुस", "माघ", "फागुन", "चैत"];
@@ -25,6 +27,11 @@ export const toMs = (s: string) => {
   return Date.UTC(y, m - 1, d);
 };
 export const toIso = (ms: number) => new Date(ms).toISOString().slice(0, 10);
+
+/** A real calendar date written as YYYY-MM-DD (so not 2026-02-30). */
+export const isDate = (s: string) => /^\d{4}-\d{2}-\d{2}$/.test(s) && Number(s.slice(5, 7)) <= 12 && Number(s.slice(8)) <= 31 && toIso(toMs(s)) === s;
+/** A real time written as HH:MM (24-hour). */
+export const isTime = (s: string) => /^([01]\d|2[0-3]):[0-5]\d$/.test(s);
 
 /** Today's date in Nepal (UTC+5:45), as YYYY-MM-DD. */
 export function todayIso(now = new Date()): string {
