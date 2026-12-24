@@ -167,5 +167,5 @@ npm run db:reset    # restore the sample data (Postgres, uses DATABASE_URL)
 
 - Split the data document into proper tables (events, organizers, ads) as the data grows
 - Send login codes through a Nepali SMS gateway (e.g. Sparrow SMS)
-- Add the BS 2084 calendar and later years
+- Add the BS 2085 calendar and later years (before April 2028)
 - Let organizers upload banners (e.g. to Cloudflare R2)

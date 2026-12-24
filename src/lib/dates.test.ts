@@ -22,13 +22,18 @@ describe("adToBs (Bikram Sambat)", () => {
     ["2026-11-17", { y: 2083, m: 7, d: 1 }], // Mangsir 1
     ["2026-12-30", { y: 2083, m: 8, d: 15 }], // Poush 15
     ["2027-01-15", { y: 2083, m: 9, d: 1 }], // Magh 1 (Maghe Sankranti)
+    ["2027-04-13", { y: 2083, m: 11, d: 30 }], // last day of Chaitra 2083
+    ["2027-04-14", { y: 2084, m: 0, d: 1 }], // Baisakh 1, 2084 (new year)
+    ["2027-06-14", { y: 2084, m: 1, d: 31 }], // Jestha 31
+    ["2028-01-14", { y: 2084, m: 9, d: 1 }], // Magh 1
+    ["2028-04-12", { y: 2084, m: 11, d: 30 }], // last day of Chaitra 2084
   ])("converts %s", (ad, bs) => {
     expect(adToBs(toMs(ad))).toEqual(bs);
   });
 
   it("returns null outside the years in the table", () => {
     expect(adToBs(toMs("2025-04-13"))).toBeNull(); // before 2082
-    expect(adToBs(toMs("2027-04-14"))).toBeNull(); // 2084 is not added yet
+    expect(adToBs(toMs("2028-04-13"))).toBeNull(); // 2085 is not added yet
   });
 });
 
@@ -41,8 +46,8 @@ describe("bsYearOf", () => {
 
   it("estimates years outside the table from the AD date", () => {
     expect(bsYearOf("2024-12-01")).toBe(2081);
-    expect(bsYearOf("2027-05-01")).toBe(2084);
-    expect(bsYearOf("2028-01-10")).toBe(2084);
+    expect(bsYearOf("2028-05-01")).toBe(2085);
+    expect(bsYearOf("2029-01-10")).toBe(2085);
   });
 });
 
@@ -65,7 +70,7 @@ describe("formatting", () => {
   });
 
   it("falls back to AD when a date is outside the BS table", () => {
-    expect(dateMain({ start: "2027-05-01", end: "2027-05-01" }, "ne")).toBe("1 May 2027");
+    expect(dateMain({ start: "2028-05-01", end: "2028-05-01" }, "ne")).toBe("1 May 2028");
   });
 
   it("writes short dates", () => {
