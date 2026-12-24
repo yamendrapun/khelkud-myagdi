@@ -278,6 +278,7 @@ const ne = {
   tBadDate: "अन्तिम मिति सुरु मितिभन्दा अघि हुन सक्दैन",
   tBadRegDate: "दर्ताको अन्तिम मिति कार्यक्रम सुरु हुने मितिभन्दा पछि हुन सक्दैन",
   tRequired: "नाम, मिति र स्थान अनिवार्य छन्",
+  tTooLong: "कुनै एक ठाउँमा लेखिएको कुरा धेरै लामो भयो। छोटो बनाएर फेरि प्रयास गर्नुहोस्।",
   tBadScore: "स्कोर ० देखि ९९९ सम्मको पूर्ण सङ्ख्या हुनुपर्छ",
 
   /* Tie sheet editor */
@@ -635,6 +636,7 @@ const en: Dict = {
   tBadDate: "End date can't be before the start date",
   tBadRegDate: "The registration deadline can't be after the start date",
   tRequired: "Name, dates and place are required",
+  tTooLong: "Some of the text is too long. Shorten it and try again.",
   tBadScore: "Scores must be whole numbers from 0 to 999",
 
   tsTeams: "Teams (one per line)",

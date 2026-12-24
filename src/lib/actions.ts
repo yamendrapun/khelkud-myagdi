@@ -35,6 +35,11 @@ const lines = (s: string) => s.split("\n").map((x) => x.trim()).filter(Boolean);
 /** Text typed once is used for both languages until the English is filled in. */
 const both = (ne: string, en: string): Text => ({ ne: ne || en, en: en || ne });
 
+/** Longest text accepted per field. Fields not listed here are single lines. */
+const MAX_LINE = 300;
+const MAX_TEXT: Record<string, number> = { desc: 5000, descEn: 5000, sched: 5000, rules: 10_000, sponsors: 5000, contacts: 5000, teams: 5000, sheet: 20_000, bannerUrl: 2000, link: 2000 };
+const tooLong = (f: FormData) => [...f].some(([k, v]) => typeof v === "string" && v.length > (Object.hasOwn(MAX_TEXT, k) ? MAX_TEXT[k] : MAX_LINE));
+
 function refreshPublic() {
   revalidatePath("/", "layout");
 }
@@ -73,6 +78,7 @@ export async function verifyCode(_: LoginState, f: FormData): Promise<LoginState
 export async function registerOrg(_: LoginState, f: FormData): Promise<LoginState> {
   const phone = await getVerifiedPhone();
   if (!phone) return { step: "phone", error: "badCode" };
+  if (tooLong(f)) return { step: "register", phone, error: "tTooLong" };
   const name = both(str(f, "nameNe"), str(f, "nameEn"));
   if (!name.ne) return { step: "register", phone, error: "tRequired" };
   const org = await mutate((d) => {
@@ -153,6 +159,7 @@ function squadFrom(f: FormData) {
 
 export async function saveEvent(_: FormState, f: FormData): Promise<FormState> {
   const s = await needCan("event:create");
+  if (tooLong(f)) return { error: "tTooLong" };
   const id = Number(str(f, "id")) || 0;
   const cat = str(f, "cat") as Category;
   const start = str(f, "start");
@@ -246,6 +253,7 @@ export async function deleteEvent(id: number) {
 /* ---------------- Tie sheets ---------------- */
 export async function createBracket(eventId: number, _: FormState, f: FormData): Promise<FormState> {
   await needEvent(eventId);
+  if (tooLong(f)) return { error: "tTooLong" };
   const raw = lines(str(f, "teams"));
   const isBye = (l: string) => /^(bye|बाई|-|—)$/i.test(l);
   const names = raw.filter((l) => !isBye(l));
@@ -303,15 +311,17 @@ export async function setBestOf(eventId: number, bestOf: 3 | 5) {
  */
 export async function saveSheet(eventId: number, _: FormState, f: FormData): Promise<FormState> {
   await needEvent(eventId);
+  if (tooLong(f)) return { error: "tTooLong" };
   let input: { names?: unknown; slots?: unknown };
   try {
-    input = JSON.parse(str(f, "sheet"));
+    input = JSON.parse(str(f, "sheet")) ?? {};
   } catch {
     return { error: "forbidden" };
   }
   const names = Array.isArray(input.names) ? input.names.map((x) => String(x ?? "").trim()) : [];
   const slots = Array.isArray(input.slots) ? input.slots.map((x) => (x === null ? null : Number(x))) : [];
   if (names.some((n) => !n)) return { error: "tTeamName" };
+  if (names.some((n) => n.length > MAX_LINE)) return { error: "tTooLong" };
   try {
     return await mutate((d): FormState => {
       const e = d.events.find((x) => x.id === eventId)!;
@@ -333,6 +343,7 @@ export async function saveSheet(eventId: number, _: FormState, f: FormData): Pro
 
 export async function saveMatch(eventId: number, r: number, m: number, _: FormState, f: FormData): Promise<FormState> {
   await needEvent(eventId);
+  if (tooLong(f)) return { error: "tTooLong" };
   const date = str(f, "date");
   const time = str(f, "time");
   const noteTxt = str(f, "note");
@@ -407,6 +418,7 @@ export async function saveMatch(eventId: number, r: number, m: number, _: FormSt
 /* ---------------- Ads ---------------- */
 export async function saveAd(_: FormState, f: FormData): Promise<FormState> {
   await needCan("ad:manage");
+  if (tooLong(f)) return { error: "tTooLong" };
   const places = AD_PLACES.filter((p) => f.getAll("places").includes(p)) as AdPlace[];
   if (!places.length) return { error: "tNoPlace" };
   const biz = both(str(f, "bizNe"), str(f, "bizEn"));
@@ -462,6 +474,7 @@ const STAFF_ROLES: StaffMember["role"][] = ["admin", "editor"];
 
 export async function addStaff(_: FormState, f: FormData): Promise<FormState> {
   await needCan("team:manage");
+  if (tooLong(f)) return { error: "tTooLong" };
   const phone = normalizePhone(str(f, "phone"));
   const role = str(f, "role") as StaffMember["role"];
   const name = both(str(f, "name"), "");
