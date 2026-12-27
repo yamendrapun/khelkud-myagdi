@@ -6,7 +6,7 @@ A bilingual (Nepali / English) listings site for **melas, sports tournaments and
 
 Built with **Next.js 16 (App Router), React 19, Tailwind CSS v4** and shadcn/ui-style components, in TypeScript.
 
-**Live demo: [khelkud-myagdi.vercel.app](https://khelkud-myagdi.vercel.app)** (Vercel + Neon Postgres). To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. It's a shared demo, so other visitors may have changed the data.
+**Live demo: [khelkud-myagdi.vercel.app/en](https://khelkud-myagdi.vercel.app/en)** (Vercel + Neon Postgres). This link opens it in English; without `/en` it starts in Nepali. To try the dashboard, click **Organizers**, pick the admin account `9800000000` and enter the code shown on screen. It's a shared demo, so other visitors may have changed the data.
 
 ![Home page](docs/screenshots/home-en.png)
 
@@ -124,6 +124,7 @@ Set `SESSION_SECRET`, `POSTGRES_PASSWORD` and `NEXT_PUBLIC_SITE_URL` in the envi
 src/
   app/                 Routes (App Router)
     page.tsx           Home
+    en/                Opens the site in English, for shared links
     events/            Event list, event page, Open Graph image
     calendar/          Month calendar
     tiesheet/          Public tie sheets
